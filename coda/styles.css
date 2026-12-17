@@ -75,8 +75,8 @@ h1 { margin: 0; font-weight: 800; font-size: clamp(38px, 5.2vw, 82px); line-heig
   .bar { padding-top: 12px; grid-template-columns: auto 1fr auto; gap: 8px; }
   .mark img { width: 104px; } .call { justify-self: center; font-size: 14px; } .mailme { height: 38px; padding: 0 16px; font-size: 14px; }
   .lede { left: var(--pad); right: var(--pad); width: auto; top: 76px; font-size: 15px; }
-  .word { top: 31%; } .under { top: calc(31% + (100vw - var(--pad) * 2) * 0.25 + 10px); font-size: 14px; gap: 10px; }
-  .panel { top: calc((1 - var(--e)) * (100% - 120px)); }
+  .word { top: 28%; } .under { top: calc(28% + (100vw - var(--pad) * 2) * 0.25 + 10px); font-size: 14px; gap: 10px; }
+  .panel { top: calc((1 - var(--e)) * (100% - 215px)); }
   .ph1 { object-position: 50% 60%; }
   .k1 { right: auto; left: var(--pad); top: 15%; width: 32vw; } .k2 { right: var(--pad); top: 24%; width: 30vw; }
   .copy { bottom: 22px; width: auto; right: var(--pad); } h1 { font-size: clamp(34px, 10.4vw, 46px); } .sub { font-size: 15px; margin-top: 12px; } .acts { margin-top: 14px; } .btn { height: 42px; padding: 0 18px; font-size: 14px; } .hrs { font-size: 13.5px; margin-top: 12px; }
