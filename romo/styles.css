@@ -31,7 +31,7 @@ h1 { margin: 0; font-weight: 500; font-size: clamp(40px, min(6.6vw, 11vh), 100px
 .sticker { position: absolute; z-index: 3; margin: 0; width: min(15vw, 230px); aspect-ratio: 2 / 3; border: 6px solid var(--white); border-radius: 6px; overflow: hidden; background: var(--white); box-shadow: 0 18px 40px rgba(26,18,13,0.3); }
 .sticker img { width: 100%; height: 100%; object-fit: cover; }
 .s1 { left: 6vw; bottom: 16%; rotate: -6deg; } .s2 { left: 50%; margin-left: calc(min(15vw, 230px) / -2); bottom: 8%; rotate: 3deg; } .s3 { right: 6vw; bottom: 16%; rotate: 6deg; }
-.foot { position: absolute; z-index: 5; left: var(--pad); right: var(--pad); bottom: 16px; margin: 0; display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+.foot { position: absolute; z-index: 5; left: var(--pad); right: var(--pad); bottom: 16px; margin: 0; display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-weight: 500; font-size: 13px;   }
 .open { display: inline-flex; align-items: center; gap: 8px; } .open i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,250,240,0.5); } .open.is-open i { background: #6be68f; box-shadow: 0 0 0 4px rgba(107,230,143,0.25); }
 .below { height: 100vh; background: var(--ink); }
 @supports (animation-timeline: scroll()) {

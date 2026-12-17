@@ -37,12 +37,12 @@ h1 { margin: 0 auto; font-family: var(--disp); font-weight: 700; text-transform:
 
 .card { position: absolute; z-index: 4; margin: 0; width: clamp(150px, 17.5vw, 290px); aspect-ratio: 3 / 4; background: var(--paper); padding: 8px 8px 30px; box-shadow: 0 14px 34px rgba(5, 12, 40, 0.38); left: 50%; top: 50%; rotate: var(--r, 0deg); translate: -50% -50%; }
 .card img { width: 100%; height: 100%; object-fit: cover; }
-.card figcaption { position: absolute; left: 0; right: 0; bottom: 7px; text-align: center; font-family: var(--mono); font-weight: 600; font-size: 11px; letter-spacing: 0.1em;  color: var(--navy); }
+.card figcaption { position: absolute; left: 0; right: 0; bottom: 7px; text-align: center; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-weight: 600; font-size: 13px;   color: var(--navy); }
 .tape { position: absolute; left: 50%; top: -13px; width: 38%; height: 26px; translate: -50% 0; rotate: -3deg; background: rgba(255, 224, 140, 0.82); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); }
 .c1 { --r: -4deg; left: 50%; top: 88%; z-index: 4; }
 .c2 { --r: 5deg; left: 73%; top: 130%; } .c3 { --r: -3deg; left: 50%; top: 130%; } .c4 { --r: 4deg; left: 27%; top: 130%; }
 
-.foot { position: absolute; z-index: 7; left: var(--pad); right: var(--pad); bottom: 14px; margin: 0; display: flex; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 600; font-size: 12px; letter-spacing: 0.08em;  color: var(--paper); text-shadow: 0 1px 8px rgba(12, 26, 69, 0.9); }
+.foot { position: absolute; z-index: 7; left: var(--pad); right: var(--pad); bottom: 14px; margin: 0; display: flex; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-weight: 600; font-size: 13px;   color: var(--paper); text-shadow: 0 1px 8px rgba(12, 26, 69, 0.9); }
 .foot .addr:hover { text-decoration: underline; }
 .below { height: 100vh; background: var(--navy); }
 

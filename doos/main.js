@@ -32,8 +32,8 @@
     mx += (tx - mx) * 0.06; my += (ty - my) * 0.06;
     stage.style.setProperty("--p", cur.toFixed(4));
     const ph = (a, b) => clamp((cur - a) / (b - a)), ease = (t) => 1 - Math.pow(1 - t, 3);
-    stage.style.setProperty("--h", ease(ph(0.3, 0.58)).toFixed(4));  /* the headline shrinks and climbs */
-    stage.style.setProperty("--s", ease(ph(0.52, 0.72)).toFixed(4)); /* the details arrive */
+    stage.style.setProperty("--h", ease(ph(0.24, 0.5)).toFixed(4));  /* the headline shrinks and climbs */
+    stage.style.setProperty("--s", ease(ph(0.4, 0.62)).toFixed(4)); /* the details arrive */
     if (!reduced) { stage.style.setProperty("--mx", mx.toFixed(4)); stage.style.setProperty("--my", my.toFixed(4)); }
     requestAnimationFrame(tick);
   };

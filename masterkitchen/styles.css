@@ -31,7 +31,7 @@ img { display: block; }
 .nav { display: flex; gap: clamp(16px, 2vw, 30px); font-weight: 600; font-size: 15px; }
 .nav a { padding: 8px 0; border-bottom: 2px solid transparent; }
 .nav a:hover { border-color: var(--maroon); }
-.open { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12.5px; font-weight: 500; }
+.open { display: inline-flex; align-items: center; gap: 8px; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-size: 13px; font-weight: 500; }
 .open i { width: 9px; height: 9px; border-radius: 50%; background: var(--maroon); opacity: 0.5; }
 .open.is-open i { background: #1b8a3d; opacity: 1; box-shadow: 0 0 0 4px rgba(27, 138, 61, 0.25); }
 
@@ -43,7 +43,7 @@ img { display: block; }
 .btn--line:hover { background: var(--maroon); color: var(--sun); }
 
 .copy { position: absolute; left: var(--pad); top: clamp(80px, 13vh, 130px); width: min(64vw, 900px); z-index: 2; }
-.kick { margin: 0 0 16px; font-family: var(--mono); font-weight: 500; font-size: 13.5px; letter-spacing: 0.06em; text-transform: uppercase; }
+.kick { margin: 0 0 16px; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-weight: 500; font-size: 13.5px;   }
 h1 { margin: 0; font-family: var(--slab); font-weight: 400; text-transform: uppercase; font-size: clamp(44px, min(7.6vw, 13.2vh), 130px); line-height: 0.98; letter-spacing: -0.01em; }
 h1 .ln { display: block; overflow: hidden; padding: 0.02em 0 0.06em; }
 h1 .ln > span { display: inline-block; white-space: nowrap; }
@@ -59,7 +59,7 @@ h1 .blk { background: var(--maroon); color: var(--sun); padding: 0.02em 0.14em 0
 .st3 { right: 22vw; top: 64%; width: min(13vw, 220px); aspect-ratio: 3 / 2; border-radius: 16px; transform: rotate(-3deg); }
 
 .ticker { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: var(--red); color: #fff; overflow: hidden; display: flex; align-items: center; border-top: 3px solid var(--maroon); }
-.tk { display: flex; align-items: center; gap: 26px; white-space: nowrap; padding-left: 26px; font-family: var(--mono); font-weight: 500; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; animation: tick 38s linear infinite; will-change: transform; }
+.tk { display: flex; align-items: center; gap: 26px; white-space: nowrap; padding-left: 26px; font-family: var(--sans); text-transform: none; letter-spacing: normal; font-weight: 500; font-size: 14px;   animation: tick 38s linear infinite; will-change: transform; }
 .tk b { color: var(--sun); font-size: 15px; }
 @keyframes tick { to { transform: translateX(-50%); } }
 
