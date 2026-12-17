@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Birk Manufacturing: an automation concept</title>
+  <meta name="description" content="A concept for Birk Manufacturing: every quote request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b2238" />
+  <link rel="icon" href="/concepts/birk/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/birk/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/birk/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/birk/fonts/barlow-600.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/birk/styles.css" />
+</head>
+<body data-biz="Birk Manufacturing">
+  <p class="concept">A concept for Birk Manufacturing, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Birk Manufacturing</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Birk%20Manufacturing">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every quote request is sorted by industry and product stage and reaches the right person at Birk in a minute.</h1>
+      <p class="lede">A customer shares a name, a company, an industry and the stage of the product. The request goes to the right person, and a text and email with times for a quote call goes back at once.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request a quote</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Company</label><input id="f1" type="text" value="Example Co." /></div>
+          <div class="fld wide"><label for="f2">Industry</label><select id="f2"><option selected>Aerospace</option><option>Defense</option><option>Medical</option><option>Semiconductor</option><option>Security</option><option>Commercial &amp; Industrial</option></select></div>
+          <div class="fld wide"><label for="f3">What stage is the product in?</label><select id="f3"><option>Concept / Early Design</option><option selected>Prototyping / Testing / Pre-production</option><option>Production</option><option>Redesign</option><option>Legacy Part / Sourcing another vendor</option></select></div>
+          <div class="fld wide"><label for="f4">When are the parts needed by?</label><input id="f4" type="text" value="March 2027" /></div>
+        </div>
+        <button type="submit" class="send" id="send">Request my quote</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">B</span><div><p class="bn"><b>Birk Manufacturing</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">B</span><b>Birk Manufacturing</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Birk Manufacturing</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Quote call</p>
+        <p class="who">Birk Manufacturing</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Quote follow-up</b>If a quote has not been answered, a short note goes out so no request goes cold.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Feedback after delivery</b>A short thank-you goes out afterward, with a one-tap link to share feedback.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets an instant text with a link to request a quote.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Birk Manufacturing", "replyLine": "Your quote request is with the right person at Birk. Pick a time for a quote call:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 1:00 PM"], "submit": "Request my quote", "route": {"field": 2, "replies": {"Aerospace": "Your Aerospace quote request went straight to the right person at Birk. Pick a time for a quote call:", "Defense": "Your Defense quote request went straight to the right person at Birk. Pick a time for a quote call:", "Medical": "Your Medical quote request went straight to the right person at Birk. Pick a time for a quote call:", "Semiconductor": "Your Semiconductor quote request went straight to the right person at Birk. Pick a time for a quote call:", "Security": "Your Security quote request went straight to the right person at Birk. Pick a time for a quote call:", "Commercial & Industrial": "Your Commercial & Industrial quote request went straight to the right person at Birk. Pick a time for a quote call:"}, "cals": {"Aerospace": "Quote call, Aerospace", "Defense": "Quote call, Defense", "Medical": "Quote call, Medical", "Semiconductor": "Quote call, Semiconductor", "Security": "Quote call, Security", "Commercial & Industrial": "Quote call, Commercial & Industrial"}}};</script>
+  <script src="/concepts/birk/gsap.min.js"></script>
+  <script src="/concepts/birk/app.js"></script>
+  <script src="/concepts/birk/cursor.js" defer></script>
+</body>
+</html>

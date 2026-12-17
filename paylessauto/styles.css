@@ -1,0 +1,85 @@
+/* Payless Auto Repair concept. Structure after Casa Momo (casamomo.at, Awwwards Site of the Day 2026):
+   near-black ground, one large sentence set in a stepped block, and the words light up one by one as you scroll.
+   Their black-and-yellow shop sign sets the colours. Type: Archivo + DM Mono (OFL-1.1), self-hosted. */
+@font-face { font-family: "Archivo"; src: url("/concepts/paylessauto/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/paylessauto/assets/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  --ink: #0c0c0c; --lit: #f4f1e8; --dim: #4d4a43; --yel: #ffd23f; --bar: 36px; --pad: clamp(18px, 2.6vw, 40px);
+  --sans: "Archivo", "Helvetica Neue", Arial, sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace;
+  --ease: cubic-bezier(0.6, 0, 0.2, 1);
+  --dm-display: var(--sans); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #0c0c0c; --dm-fade: 12, 12, 12; --dm-text: #f4f1e8; --dm-muted: #a39e92; --dm-border: rgba(244, 241, 232, 0.22);
+  --dm-cta-bg: #ffd23f; --dm-cta-text: #0c0c0c; --dm-cta-hover: #ffdf70;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--lit); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--yel); color: var(--ink); line-height: 1.2; font-weight: 500; }
+
+.track { position: relative; height: 320vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; overflow: hidden; }
+
+.bar { position: relative; z-index: 3; display: flex; align-items: center; gap: 20px; padding: 20px var(--pad) 0; }
+.brand { font-family: var(--mono); font-weight: 500; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; margin-right: auto; }
+.brand b { color: var(--yel); font-weight: 500; }
+.open { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12.5px; font-weight: 500; color: #a39e92; }
+.open i { width: 9px; height: 9px; border-radius: 50%; background: #6a665c; }
+.open.is-open { color: var(--lit); }
+.open.is-open i { background: #4bd16b; box-shadow: 0 0 0 4px rgba(75, 209, 107, 0.22); }
+.call { height: 42px; display: inline-flex; align-items: center; padding: 0 20px; border: 1.5px solid rgba(244, 241, 232, 0.5); border-radius: 99px; font-weight: 600; font-size: 14.5px; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.call:hover { background: var(--yel); color: var(--ink); border-color: var(--yel); }
+
+.statement { position: absolute; left: var(--pad); right: var(--pad); top: clamp(92px, 16vh, 150px); margin: 0; font-weight: 500; font-stretch: 100%; font-size: clamp(30px, 5.1vw, 84px); line-height: 1.06; letter-spacing: -0.028em; z-index: 2; }
+.ln { display: block; }
+.l2 { padding-left: 3.5vw; } .l3 { padding-left: 7vw; } .l4 { padding-left: 10.5vw; } .l5 { padding-left: 14vw; }
+.w { color: var(--lit); transition: color 0.4s ease; }
+.l1 .w, .l1 .w.on { color: var(--yel); }
+
+.facts { position: absolute; left: var(--pad); bottom: calc(var(--pad) * 0.9); z-index: 3; max-width: 560px; }
+.hours { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-family: var(--mono); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--yel); }
+.addr { margin: 10px 0 16px; font-size: 16px; color: #c9c4b8; }
+.acts { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; font-weight: 700; font-size: 15px; border: 1.5px solid rgba(244, 241, 232, 0.55); transition: transform 0.2s var(--ease), background 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn--y { background: var(--yel); color: var(--ink); border-color: var(--yel); }
+
+.shop { position: absolute; right: var(--pad); top: 84px; margin: 0; width: min(13vw, 190px); aspect-ratio: 1; border-radius: 10px; overflow: hidden; z-index: 1; border: 1px solid rgba(244, 241, 232, 0.2); }
+.shop img { width: 100%; height: 100%; object-fit: cover; filter: saturate(1.05) contrast(1.02); }
+
+.below { height: 100vh; background: #080808; }
+
+/* words light up one by one with the scroll (browser's own scroll, nothing is hijacked) */
+@supports (animation-timeline: scroll()) {
+  .w:not(.on) { color: var(--dim); animation: lit linear both; animation-timeline: scroll(root); animation-range: calc(var(--s) * 1.9% - 6%) calc(var(--s) * 1.9% - 1%); }
+  @keyframes lit { from { color: var(--dim); } to { color: var(--lit); } }
+}
+
+.js .bar, .js .rv { opacity: 0; transition: opacity 0.9s ease 0.2s; }
+.js.go .bar, .js.go .rv { opacity: 1; }
+.js .statement { opacity: 0; transform: translateY(18px); transition: opacity 0.9s ease 0.1s, transform 1s var(--ease) 0.1s; }
+.js.go .statement { opacity: 1; transform: none; }
+
+@media (max-width: 860px) {
+  .open { display: none; }
+  .ln { display: inline; }
+  .l2, .l3, .l4, .l5 { padding-left: 0; }
+  .statement { font-size: clamp(27px, 8vw, 44px); top: 78px; letter-spacing: -0.02em; }
+  .shop { display: none; }
+  .facts { right: var(--pad); }
+  .hours { font-size: 12px; gap: 4px 14px; }
+  .btn { height: 46px; padding: 0 20px; }
+  .call { height: 38px; padding: 0 14px; font-size: 13.5px; white-space: nowrap; }
+  .brand { font-size: 12px; letter-spacing: 0.06em; white-space: nowrap; }
+}
+@media (max-height: 760px) and (min-width: 861px) { .shop { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .js .bar, .js .rv, .js .statement { opacity: 1; transform: none; transition: none; }
+  .w { animation: none !important; color: var(--lit); }
+  .l1 .w { color: var(--yel); }
+}

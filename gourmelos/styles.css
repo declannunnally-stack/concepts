@@ -1,0 +1,54 @@
+/* Gourmelos concept. Structure after Coquelicots (coquelicots.nl): a flat colour, the owners' plain voice on the left,
+   one tall arch-shaped photograph on the right with round photographs overlapping it and drifting as you scroll.
+   Colours are Aegean blue and lemon. Type: Playfair Display + Figtree + DM Mono (OFL-1.1), self-hosted. */
+@font-face { font-family: "Playfair Display"; src: url("/concepts/gourmelos/assets/fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("/concepts/gourmelos/assets/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/gourmelos/assets/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+:root { --blue: #1647c7; --deep: #0c2a82; --lemon: #ffe14d; --white: #fbfaf5; --bar: 36px; --pad: clamp(18px, 2.6vw, 40px);
+  --serif: "Playfair Display", Georgia, serif; --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace; --ease: cubic-bezier(0.6, 0, 0.2, 1);
+  --dm-display: var(--serif); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #0c2a82; --dm-fade: 12, 42, 130; --dm-text: #fbfaf5; --dm-muted: #b9c8f4; --dm-border: rgba(251, 250, 245, 0.28);
+  --dm-cta-bg: #ffe14d; --dm-cta-text: #0c2a82; --dm-cta-hover: #fff07f; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--blue); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--blue); color: var(--white); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--lemon); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--lemon); color: var(--deep); line-height: 1.2; font-weight: 600; }
+.track { position: relative; height: 220vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 640px; overflow: hidden; background: var(--blue); }
+.bar { position: relative; z-index: 4; display: flex; align-items: center; gap: 20px; padding: 18px var(--pad) 0; }
+.brand { font-family: var(--serif); font-weight: 800; font-size: clamp(24px, 2.4vw, 34px); letter-spacing: -0.02em; margin-right: auto; }
+.open { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-weight: 500; font-size: 12.5px; color: #d7e0fb; } .open i { width: 9px; height: 9px; border-radius: 50%; background: #6f88d6; }
+.open.is-open { color: var(--white); } .open.is-open i { background: #5be08a; box-shadow: 0 0 0 4px rgba(91, 224, 138, 0.25); }
+.call { height: 42px; display: inline-flex; align-items: center; padding: 0 20px; border: 1.5px solid rgba(251, 250, 245, 0.6); border-radius: 99px; font-weight: 700; font-size: 14.5px; transition: background 0.2s, color 0.2s; } .call:hover { background: var(--white); color: var(--deep); }
+.copy { position: absolute; z-index: 3; left: var(--pad); top: clamp(88px, 15vh, 140px); width: min(54vw, 760px); }
+.kick { margin: 0 0 16px; font-family: var(--mono); font-weight: 500; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lemon); }
+h1 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: clamp(38px, min(5.2vw, 9.4vh), 86px); line-height: 1.03; letter-spacing: -0.025em; }
+h1 .ln { display: block; overflow: hidden; padding: 0.04em 0 0.1em; } h1 .ln > span { display: block; } h1 em { font-style: italic; font-weight: 600; color: var(--lemon); }
+.lede { margin: clamp(14px, 2.6vh, 26px) 0 0; max-width: 520px; font-size: clamp(16px, 1.25vw, 19px); line-height: 1.5; color: #e4eafc; }
+.acts { margin-top: clamp(18px, 3vh, 30px); display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 24px; border-radius: 99px; font-weight: 700; font-size: 15px; border: 1.5px solid rgba(251, 250, 245, 0.6); transition: transform 0.2s var(--ease), background 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-2px); background: var(--white); color: var(--deep); } .btn--y { background: var(--lemon); border-color: var(--lemon); color: var(--deep); } .btn--y:hover { background: #fff07f; }
+.art { position: absolute; right: 0; top: 0; bottom: 0; width: 46vw; z-index: 1; }
+.arch { position: absolute; right: 7vw; bottom: 0; width: min(31vw, 460px); height: min(78%, 640px); margin: 0; border-radius: 999px 999px 0 0; overflow: hidden; background: var(--deep); border: 5px solid var(--lemon); border-bottom: 0; }
+.arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.dot { position: absolute; margin: 0; border-radius: 50%; overflow: hidden; border: 5px solid var(--white); box-shadow: 0 14px 34px rgba(5, 20, 80, 0.4); z-index: 2; } .dot img { width: 100%; height: 100%; object-fit: cover; }
+.d1 { right: 30vw; top: 17%; width: min(12vw, 190px); aspect-ratio: 1; } .d2 { right: 2.5vw; top: 26%; width: min(10vw, 160px); aspect-ratio: 1; } .d3 { right: 28vw; bottom: 9%; width: min(11vw, 170px); aspect-ratio: 1; }
+.foot { position: absolute; z-index: 4; left: var(--pad); right: var(--pad); bottom: 18px; margin: 0; display: flex; justify-content: space-between; gap: 18px; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #cdd8f7; }
+.below { height: 100vh; background: var(--deep); }
+@supports (animation-timeline: scroll()) {
+  .dot { animation: drift linear both; animation-timeline: scroll(root); animation-range: 0 100vh; } .d1 { --dy: -14vh; } .d2 { --dy: 10vh; } .d3 { --dy: -9vh; }
+  .arch img { animation: zoom linear both; animation-timeline: scroll(root); animation-range: 0 110vh; }
+  @keyframes drift { to { translate: 0 var(--dy); } } @keyframes zoom { from { scale: 1; } to { scale: 1.18; } }
+}
+.js h1 .ln > span { transform: translateY(105%); transition: transform 1s var(--ease); } .js h1 .ln:nth-child(2) > span { transition-delay: 0.1s; } .js h1 .ln:nth-child(3) > span { transition-delay: 0.2s; } .js.go h1 .ln > span { transform: none; }
+.js .rv, .js .bar, .js .art { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv, .js.go .bar, .js.go .art { opacity: 1; }
+@media (max-width: 860px) {
+  .bar { gap: 10px; padding-top: 14px; } .open { display: none; } .call { height: 38px; padding: 0 14px; font-size: 13.5px; white-space: nowrap; }
+  .copy { width: auto; right: var(--pad); top: 70px; } h1 { font-size: clamp(34px, 10.4vw, 52px); } .lede { font-size: 15.5px; max-width: none; } .btn { height: 44px; padding: 0 16px; font-size: 14px; }
+  .art { width: 100%; top: auto; height: 30%; } .arch { right: 8vw; width: 42vw; height: 100%; } .d1 { right: auto; left: 5vw; top: 10%; width: 28vw; } .d2 { display: none; } .d3 { right: auto; left: 22vw; bottom: 6%; width: 24vw; }
+  .foot { display: none; }
+}
+@media (max-height: 720px) and (min-width: 861px) { .lede { display: none; } }
+@media (prefers-reduced-motion: reduce) { .js h1 .ln > span, .js .rv, .js .bar, .js .art { transform: none; opacity: 1; transition: none; } .dot, .arch img { animation: none !important; } }

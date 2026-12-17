@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Niles Agency, Katonah: a website concept</title>
+  <meta name="description" content="A concept website for The Niles Agency, an independent insurance agency in Katonah, New York. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2d4a3e" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/img/building.jpg" as="image" />
+  <script>
+    (function () {
+      var r = document.documentElement, c = r.classList;
+      c.add("js");
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!calm) { c.add("anim"); if (!/[?&]intro=0\b/.test(location.search)) c.add("intro"); }
+      setTimeout(function () { if (!c.contains("ready")) { c.remove("anim"); c.remove("intro"); c.add("go"); } }, 4500);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/email-popup.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-biz="The Niles Agency">
+  <p class="concept">A concept for The Niles Agency, not their official site.</p>
+
+  <div class="track" data-dm-hero>
+    <section class="stage" id="top" aria-labelledby="hero-title">
+      <div class="slides">
+        <figure class="slide s1"><img class="pic" src="assets/img/building.jpg" width="1600" height="1068" style="--op:40% 38%" alt="The Niles Building in Katonah, a brick and white corner building with bay windows, a balcony and the agency sign." /></figure>
+        <figure class="slide s3"><img class="pic" src="assets/img/bruce.jpg" width="1024" height="683" style="--op:50% 30%" alt="An agent in a pink shirt and striped tie smiles at his desk in a wood-paneled office." /></figure>
+        <figure class="slide s2"><img class="pic" src="assets/img/griffin.jpg" width="1600" height="1068" style="--op:72% 50%" alt="A stone winged griffin statue against a cloudy sky with trees behind." /></figure>
+      </div>
+      <div class="shade"></div>
+
+      <header class="bar">
+        <span class="spacer" aria-hidden="true"></span>
+        <a class="pill" href="mailto:info@nilesagency.com?subject=Insurance%20quote">Get a quote</a>
+      </header>
+
+      <h1 class="word" id="hero-title" aria-label="The Niles Agency">
+        <span class="wd w-the" aria-hidden="true"><span>The</span></span>
+        <span class="wd w-niles" aria-hidden="true"><span>Niles</span></span>
+        <span class="wd w-agency" aria-hidden="true"><span>Agency</span></span>
+      </h1>
+      <div class="markslot" aria-hidden="true"><span class="ms m-the">The</span><span class="ms m-niles">Niles</span><span class="ms m-agency">Agency</span></div>
+
+      <div class="hero-copy">
+        <p class="head rv">Insuring the Tri-State area for over 85 years.</p>
+        <div class="row rv">
+          <a class="cta" href="mailto:info@nilesagency.com?subject=Insurance%20quote">Get a quote</a>
+          <span class="where">Katonah, New York</span>
+        </div>
+      </div>
+
+      <div class="thumbs" aria-hidden="true">
+        <span class="th t1 rv"><img src="assets/img/building.jpg" alt="" width="160" height="107" /><i></i></span>
+        <span class="th t2 rv"><img src="assets/img/griffin.jpg" alt="" width="160" height="107" /><i></i></span>
+      </div>
+
+      <p class="statement" aria-label="Independent, family run, and in Katonah since 1957.">
+        <span class="sw">Independent,</span> <span class="sw">family</span> <span class="sw">run,</span> <span class="sw">and</span> <span class="sw">in</span> <span class="sw">Katonah</span> <span class="sw">since</span> <span class="sw">1957.</span>
+      </p>
+
+      <div class="close">
+        <h2>Get a quote.</h2>
+        <p class="lede">Tell us what you need. As independent agents we shop the carriers we work with for the coverage that fits your needs and budget.</p>
+        <div class="row">
+          <a class="cta" href="mailto:info@nilesagency.com?subject=Insurance%20quote">Get a quote</a>
+          <span class="reach"><a href="mailto:info@nilesagency.com">info@nilesagency.com</a> <span class="sep">or</span> <a href="tel:+19142327711">(914) 232-7711</a></span>
+        </div>
+        <ul class="lines">
+          <li><b>Personal</b><span>Auto, Homeowners, Renters, Condo/Co-op, Flood, Valuable items, Umbrella, Boat, Motorcycle</span></li>
+          <li><b>Business</b><span>From small business owners to larger commercial policies</span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <div class="below" aria-hidden="true"></div>
+
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/ScrollTrigger.min.js"></script>
+  <script src="main.js" defer></script>
+  <script src="assets/email-popup.js" defer></script>
+  <script src="cursor.js" defer></script>
+</body>
+</html>

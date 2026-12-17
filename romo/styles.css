@@ -1,0 +1,56 @@
+/* Romo Dry Cleaners concept. Structure after Hex Pens (hexpens.com, Awwwards HM May 2026): a full-bleed photograph,
+   one short centred statement over it with two small buttons; scrolling shrinks the photograph into a framed card
+   on a flat colour. Orange is from their own storefront sign. Type: Instrument Sans + DM Mono (OFL-1.1), self-hosted. */
+@font-face { font-family: "Instrument Sans"; src: url("/concepts/romo/assets/fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/romo/assets/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+:root { --orange: #e9591f; --ink: #1a120d; --white: #fffaf0; --bar: 36px; --pad: clamp(18px, 2.6vw, 40px);
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace; --ease: cubic-bezier(0.6, 0, 0.2, 1);
+  --dm-display: var(--sans); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #1a120d; --dm-fade: 26, 18, 13; --dm-text: #fffaf0; --dm-muted: #cdb9ac; --dm-border: rgba(255, 250, 240, 0.26);
+  --dm-cta-bg: #e9591f; --dm-cta-text: #1a120d; --dm-cta-hover: #ff7440; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--orange); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--orange); color: var(--white); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--ink); color: var(--white); line-height: 1.2; }
+.track { position: relative; height: 230vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; overflow: hidden; background: var(--orange); }
+.photo { position: absolute; inset: 0; margin: 0; z-index: 0; transform-origin: 50% 46%; } .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; border-radius: inherit; }
+.veil { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(26,18,13,0.66) 0%, rgba(26,18,13,0.5) 40%, rgba(26,18,13,0.72) 100%); }
+.bar { position: relative; z-index: 5; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 20px var(--pad) 0; font-weight: 600; font-size: 14.5px; }
+.nav:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mark { font-weight: 700; font-size: 22px; letter-spacing: 0.34em; text-transform: uppercase; padding-left: 0.34em; }
+.call { justify-self: end; height: 42px; display: inline-flex; align-items: center; padding: 0 20px; border: 1.5px solid rgba(255,250,240,0.7); border-radius: 99px; transition: background 0.2s, color 0.2s; } .call:hover { background: var(--white); color: var(--ink); }
+.mid { position: absolute; z-index: 4; left: 50%; top: 44%; transform: translate(-50%, -50%); width: min(980px, calc(100% - 2 * var(--pad))); text-align: center; }
+h1 { margin: 0; font-weight: 500; font-size: clamp(40px, min(6.6vw, 11vh), 100px); line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
+.sub { margin: clamp(14px, 2.4vh, 24px) auto 0; max-width: 560px; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.45; color: #f6e8dc; }
+.acts { margin-top: clamp(18px, 3.2vh, 32px); display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 26px; border-radius: 4px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; border: 1.5px solid var(--white); transition: transform 0.2s var(--ease), background 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-2px); background: var(--white); color: var(--ink); } .btn--o { background: var(--orange); border-color: var(--orange); color: var(--ink); } .btn--o:hover { background: #ff7440; border-color: #ff7440; }
+.sticker { position: absolute; z-index: 3; margin: 0; width: min(15vw, 230px); aspect-ratio: 2 / 3; border: 6px solid var(--white); border-radius: 6px; overflow: hidden; background: var(--white); box-shadow: 0 18px 40px rgba(26,18,13,0.3); }
+.sticker img { width: 100%; height: 100%; object-fit: cover; }
+.s1 { left: 6vw; bottom: 16%; rotate: -6deg; } .s2 { left: 50%; margin-left: calc(min(15vw, 230px) / -2); bottom: 8%; rotate: 3deg; } .s3 { right: 6vw; bottom: 16%; rotate: 6deg; }
+.foot { position: absolute; z-index: 5; left: var(--pad); right: var(--pad); bottom: 16px; margin: 0; display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+.open { display: inline-flex; align-items: center; gap: 8px; } .open i { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,250,240,0.5); } .open.is-open i { background: #6be68f; box-shadow: 0 0 0 4px rgba(107,230,143,0.25); }
+.below { height: 100vh; background: var(--ink); }
+@supports (animation-timeline: scroll()) {
+  .photo { animation: shrink linear both; animation-timeline: scroll(root); animation-range: 0 90vh; }
+  .veil { animation: lift linear both; animation-timeline: scroll(root); animation-range: 0 90vh; }
+  .mid { animation: away linear both; animation-timeline: scroll(root); animation-range: 0 70vh; }
+  .sticker { animation: rise linear both; animation-timeline: scroll(root); animation-range: 10vh 110vh; }
+  .s2 { animation-range: 24vh 120vh; } .s3 { animation-range: 36vh 130vh; }
+  @keyframes shrink { to { scale: 0.62; translate: 0 -2vh; border-radius: 22px; } }
+  @keyframes lift { to { opacity: 0.18; } }
+  @keyframes away { to { opacity: 0; translate: 0 -30px; } }
+  @keyframes rise { from { translate: 0 60vh; opacity: 0; } 50% { opacity: 1; } }
+}
+.js .rv, .js .bar, .js .photo { opacity: 0; transition: opacity 0.9s ease 0.2s; } .js.go .rv, .js.go .bar, .js.go .photo { opacity: 1; }
+@media (max-width: 860px) {
+  .bar { grid-template-columns: auto 1fr; padding-top: 14px; } .nav { display: none; } .mark { font-size: 19px; padding-left: 0; } .call { height: 38px; padding: 0 14px; font-size: 13.5px; white-space: nowrap; }
+  .mid { top: 38%; } h1 { font-size: clamp(34px, 10.6vw, 54px); } .sub { font-size: 15.5px; } .btn { height: 44px; padding: 0 20px; }
+  .sticker { width: 29vw; border-width: 4px; } .s1 { left: 3vw; bottom: 12%; } .s2 { bottom: 6%; margin-left: -14.5vw; } .s3 { right: 3vw; bottom: 12%; } .s2 { display: block; }
+  .foot { font-size: 10.5px; justify-content: center; text-align: center; bottom: 10px; } .foot span:nth-child(2), .foot span:nth-child(3) { display: none; }
+}
+@media (max-height: 740px) and (min-width: 861px) { .sub { display: none; } }
+@media (prefers-reduced-motion: reduce) { .js .rv, .js .bar, .js .photo { opacity: 1; transition: none; } .photo, .veil, .mid, .sticker { animation: none !important; } }

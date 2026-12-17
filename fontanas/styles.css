@@ -1,0 +1,87 @@
+/* Fontana's of Brooklyn concept. Structure after Le Delizie del Tartufo (ledeliziedeltartufo.com, Awwwards Honorable Mention):
+   a full-bleed photograph, the headline low on the left and a small information card low on the right; scrolling darkens the
+   photograph into a deep field, the headline lifts away, a statement and two framed crops of the same room drift up beside it.
+   Colours are the room's own: the orange of the leather banquette and the dark wood. Photographs are the restaurant's own.
+   Type: Libre Caslon Display + Figtree (OFL-1.1). */
+@font-face { font-family: "Libre Caslon Display"; src: url("/concepts/fontanas/assets/fonts/libre-caslon-display.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("/concepts/fontanas/assets/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+:root { --wood: #1e0d07; --leather: #d9571f; --glow: #f0b78a; --text: #f7ece2; --bar: 36px; --pad: clamp(18px, 3vw, 48px);
+  --display: "Libre Caslon Display", Georgia, serif; --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --dm-display: var(--display); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #1e0d07; --dm-fade: 30, 13, 7; --dm-text: #f7ece2; --dm-head: #f7ece2; --dm-muted: #e0bca4; --dm-border: rgba(247, 236, 226, 0.28);
+  --dm-cta-bg: #e8641f; --dm-cta-text: #1e0d07; --dm-cta-hover: #f08040; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--wood); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--wood); color: var(--text); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--leather); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--leather); color: var(--wood); line-height: 1.2; font-weight: 700; }
+.track { position: relative; height: 420vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; overflow: hidden; background: var(--wood); }
+.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; transform-origin: 60% 60%; }
+.veil { position: absolute; inset: 0; z-index: 1; background: var(--wood); opacity: 0; }
+.scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(20, 8, 4, 0.86) 0%, rgba(20, 8, 4, 0.5) 32%, rgba(20, 8, 4, 0) 62%), linear-gradient(to bottom, rgba(20, 8, 4, 0.55), rgba(20, 8, 4, 0) 22%); }
+
+.bar { position: absolute; z-index: 6; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 14px var(--pad) 0; }
+.brand img { width: clamp(120px, 11vw, 168px); height: auto;  }
+.call { font-weight: 700; font-size: 16px; letter-spacing: 0.02em; padding: 11px 20px; border: 1px solid rgba(247, 236, 226, 0.55); border-radius: 999px; transition: background 0.2s, color 0.2s; } .call:hover { background: var(--text); color: var(--wood); }
+
+.head { position: absolute; z-index: 3; left: var(--pad); bottom: clamp(48px, 9vh, 96px); max-width: min(940px, 62vw); }
+h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(46px, min(6.6vw, 12vh), 110px); line-height: 1.0; letter-spacing: -0.02em; text-wrap: balance; }
+.sub { margin: clamp(10px, 2vh, 20px) 0 0; font-weight: 500; font-size: clamp(17px, 1.5vw, 22px); color: var(--glow); }
+
+.card { position: absolute; z-index: 3; right: var(--pad); bottom: clamp(48px, 9vh, 96px); width: min(330px, 40vw); padding: 20px 22px; background: rgba(247, 236, 226, 0.96); color: var(--wood); border-radius: 4px; font-size: 15px; line-height: 1.45; }
+.card p { margin: 0 0 8px; } .card p:last-child { margin: 0; } .card-t { font-family: var(--display); font-size: 25px; line-height: 1.1; margin-bottom: 8px !important; }
+
+.say { position: absolute; z-index: 4; left: var(--pad); top: 50%; width: min(620px, 44vw); translate: 0 -50%; opacity: 0; }
+.say p { margin: 0; font-family: var(--display); font-size: clamp(32px, min(3.6vw, 6vh), 58px); line-height: 1.12; letter-spacing: -0.01em; text-wrap: balance; }
+.pic { position: absolute; z-index: 4; margin: 0; overflow: hidden; border-radius: 3px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); opacity: 0; }
+.pic img { width: 100%; height: 100%; object-fit: cover; }
+.pa { right: 24%; top: 12%; width: clamp(180px, 21vw, 330px); aspect-ratio: 11 / 15; }
+.pb { right: var(--pad); top: 36%; width: clamp(200px, 24vw, 380px); aspect-ratio: 11 / 10; }
+
+.fin { position: absolute; z-index: 5; left: 0; right: 0; top: 50%; translate: 0 -50%; text-align: center; padding: 0 var(--pad); opacity: 0; }
+.fin h2 { margin: 0 auto; max-width: 920px; font-family: var(--display); font-weight: 400; font-size: clamp(34px, min(4.8vw, 8vh), 76px); line-height: 1.04; letter-spacing: -0.015em; text-wrap: balance; }
+.big { display: inline-block; margin-top: clamp(14px, 3vh, 30px); font-family: var(--display); font-size: clamp(44px, min(8vw, 13vh), 128px); line-height: 1; color: var(--leather); letter-spacing: -0.02em; } .big:hover { color: var(--glow); }
+.hrs span { display: block; }
+.hrs { margin: 6px 0 0; font-weight: 500; font-size: clamp(14px, 1.2vw, 17px); color: var(--text); opacity: 0.85; }
+.where { margin: 10px 0 0; font-weight: 500; font-size: clamp(15px, 1.3vw, 19px); color: var(--glow); }
+.below { height: 80vh; background: var(--wood); }
+
+@supports (animation-timeline: scroll()) {
+  .photo { animation: zoom linear both; animation-timeline: scroll(root); animation-range: 0vh 260vh; }
+  .veil { animation: veil linear both; animation-timeline: scroll(root); animation-range: 30vh 120vh; }
+  .head { animation: headout linear both; animation-timeline: scroll(root); animation-range: 25vh 95vh; }
+  .card { animation: cardout linear both; animation-timeline: scroll(root); animation-range: 25vh 85vh; }
+  .say { animation: sayio linear both; animation-timeline: scroll(root); animation-range: 100vh 245vh; }
+  .pa { animation: pa linear both; animation-timeline: scroll(root); animation-range: 110vh 280vh; }
+  .pb { animation: pb linear both; animation-timeline: scroll(root); animation-range: 130vh 300vh; }
+  .fin { animation: finin linear both; animation-timeline: scroll(root); animation-range: 250vh 300vh; }
+  @keyframes zoom { from { scale: 1; } to { scale: 1.18; } }
+  @keyframes veil { from { opacity: 0; } to { opacity: 0.84; } }
+  @keyframes headout { 0% { opacity: 1; translate: 0 0; } 100% { opacity: 0; translate: 0 -10vh; } }
+  @keyframes cardout { 0% { opacity: 1; translate: 0 0; } 100% { opacity: 0; translate: 0 -6vh; } }
+  @keyframes sayio { 0% { opacity: 0; translate: 0 calc(-50% + 40px); } 18% { opacity: 1; translate: 0 -50%; } 78% { opacity: 1; translate: 0 -50%; } 100% { opacity: 0; translate: 0 calc(-50% - 40px); } }
+  @keyframes pa { 0% { opacity: 0; translate: 0 70vh; } 22% { opacity: 1; } 70% { opacity: 1; } 100% { opacity: 0; translate: 0 -75vh; } }
+  @keyframes pb { 0% { opacity: 0; translate: 0 85vh; } 22% { opacity: 1; } 70% { opacity: 1; } 100% { opacity: 0; translate: 0 -85vh; } }
+  @keyframes finin { from { opacity: 0; translate: 0 calc(-50% + 24px); } to { opacity: 1; translate: 0 -50%; } }
+}
+@supports not (animation-timeline: scroll()) {
+  .veil { opacity: 0.55; } .say, .pic, .fin { display: none; }
+}
+.js .rv { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv { opacity: 1; }
+@media (max-width: 860px) {
+  .head { max-width: 90vw; bottom: 190px; } h1 { font-size: clamp(42px, 12.5vw, 64px); }
+  .sub { font-size: 17px; }
+  .card { left: var(--pad); right: var(--pad); width: auto; bottom: 28px; padding: 16px 18px; font-size: 14px; } .card-t { font-size: 22px; }
+  .photo { object-position: 58% 50%; }
+  .say { width: auto; right: var(--pad); top: 24%; translate: 0 -50%; }
+  .say p { font-size: clamp(28px, 8vw, 38px); }
+  .pa { right: auto; left: var(--pad); top: 46%; width: 42vw; }
+  .pb { right: var(--pad); top: 58%; width: 46vw; }
+  .call { padding: 9px 14px; font-size: 15px; }
+  .say { animation-range: 100vh 200vh; } .pa { animation-range: 130vh 270vh; } .pb { animation-range: 150vh 290vh; }
+  @keyframes sayio { 0% { opacity: 0; translate: 0 calc(-50% + 30px); } 18% { opacity: 1; translate: 0 -50%; } 78% { opacity: 1; translate: 0 -50%; } 100% { opacity: 0; translate: 0 calc(-50% - 30px); } }
+}
+@media (max-height: 760px) and (min-width: 861px) { .sub { display: none; } .card { width: 300px; font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transition: none; } .head, .photo, .veil, .card, .say, .pic, .fin { animation: none !important; } .veil { opacity: 0.5; } .say, .pic, .fin { display: none; } }

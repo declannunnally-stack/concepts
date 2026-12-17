@@ -1,0 +1,9 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/compare.png
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300

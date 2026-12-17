@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Harbor Freight Transport: an automation concept</title>
+  <meta name="description" content="A concept for Harbor Freight Transport: every rate request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#21135f" />
+  <link rel="icon" href="/concepts/harborfreight/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/harborfreight/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/harborfreight/styles.css" />
+</head>
+<body data-biz="Harbor Freight Transport">
+  <p class="concept">A concept for Harbor Freight Transport, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Harbor Freight Transport</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Harbor%20Freight%20Transport">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every rate request gets an instant reply and goes to the right person at Harbor Freight by service.</h1>
+      <p class="lede">A shipper shares a name, a company, the cargo and the service needed. The request goes to the right person for that service, and a text and email with times for a rate call goes back at once.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request a rate</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Company</label><input id="f1" type="text" value="Example Co." /></div>
+          <div class="fld wide"><label for="f2">Service needed</label><select id="f2"><option>OOG Cargo</option><option>Warehousing</option><option selected>Trucking</option><option>Transload / CFS</option><option>Export Boxing</option><option>Brokerage</option></select></div>
+          <div class="fld wide"><label for="f3">Cargo</label><input id="f3" type="text" value="Machinery" /></div>
+        </div>
+        <button type="submit" class="send" id="send">Request my rate</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">H</span><div><p class="bn"><b>Harbor Freight Transport</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">H</span><b>Harbor Freight Transport</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Harbor Freight Transport</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Rate call</p>
+        <p class="who">Harbor Freight Transport</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Quote follow-up</b>If a rate quote has not been answered, a short note goes out so no request goes cold.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Feedback after delivery</b>A short thank-you goes out afterward, with a one-tap link to share feedback.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets an instant text with a link to request a rate.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Harbor Freight Transport", "replyLine": "Your rate request is with the right person at Harbor Freight. Pick a time for a rate call:", "slots": ["Tue 10:00 AM", "Wed 1:00 PM", "Thu 3:00 PM"], "submit": "Request my rate", "route": {"field": 2, "replies": {"OOG Cargo": "Your rate request for oversize and overweight cargo went straight to the right person at Harbor Freight. Pick a time for a rate call:", "Warehousing": "Your rate request for warehousing went straight to the right person at Harbor Freight. Pick a time for a rate call:", "Trucking": "Your rate request for trucking went straight to the right person at Harbor Freight. Pick a time for a rate call:", "Transload / CFS": "Your rate request for transload and CFS services went straight to the right person at Harbor Freight. Pick a time for a rate call:", "Export Boxing": "Your rate request for export boxing and crating went straight to the right person at Harbor Freight. Pick a time for a rate call:", "Brokerage": "Your rate request for brokerage went straight to the right person at Harbor Freight. Pick a time for a rate call:"}, "cals": {"OOG Cargo": "Rate call, OOG cargo", "Warehousing": "Rate call, warehousing", "Trucking": "Rate call, trucking", "Transload / CFS": "Rate call, transload / CFS", "Export Boxing": "Rate call, export boxing", "Brokerage": "Rate call, brokerage"}}};</script>
+  <script src="/concepts/harborfreight/gsap.min.js"></script>
+  <script src="/concepts/harborfreight/app.js"></script>
+  <script src="/concepts/harborfreight/cursor.js" defer></script>
+</body>
+</html>

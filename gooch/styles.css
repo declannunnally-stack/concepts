@@ -1,0 +1,71 @@
+/* Mike Gooch Productions concept. Structure after Almira Kho (almirakho.com, Awwwards Honorable Mention): one big photograph pinned
+   on the left with a heavy statement under it, while a column of full-width photographs scrolls up the right-hand side with a title on each.
+   Colours are the navy, orange and grey of Mike's own X banner (#LFGM). Type: Alfa Slab One for the slab headings (his banner is slab
+   lettering), Barlow and Barlow Condensed (OFL-1.1). Photographs are Mike's own, from his public X and Facebook pages. */
+@font-face { font-family: "Alfa Slab One"; src: url("/concepts/gooch/assets/fonts/alfa-slab-one.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/concepts/gooch/assets/fonts/barlow-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/concepts/gooch/assets/fonts/barlow-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("/concepts/gooch/assets/fonts/barlow-condensed-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+:root { --navy: #032a6e; --orange: #f85810; --grey: #8c8d8f; --white: #ffffff; --ink: #02163a; --bar: 36px; --pad: clamp(16px, 2vw, 32px); --split: 58vw;
+  --slab: "Alfa Slab One", "Barlow", system-ui, sans-serif; --cond: "Barlow Condensed", "Barlow", system-ui, sans-serif; --sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --dm-display: var(--cond); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #032a6e; --dm-fade: 3, 42, 110; --dm-text: #ffffff; --dm-muted: #c9d3ea; --dm-border: rgba(255, 255, 255, 0.28);
+  --dm-cta-bg: #f85810; --dm-cta-text: #1a0a02; --dm-cta-hover: #ff7a3a; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--navy); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--navy); color: var(--white); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.concept { position: fixed; z-index: 30; left: 0; right: 0; top: 0; margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 13px; background: var(--white); color: var(--ink); line-height: 1.2; font-weight: 600; }
+
+.track { position: relative; height: 520vh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 620px; overflow: hidden; background: var(--navy); color: var(--white); }
+
+/* left: pinned photograph + statement */
+.hero { position: absolute; left: 0; top: 0; bottom: 0; width: var(--split); overflow: hidden; background: var(--ink); }
+.photo { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - var(--sayh, 30vh)); object-fit: cover; object-position: 50% 40%; transform-origin: 50% 40%; will-change: transform; }
+.cred { position: absolute; left: 0; bottom: calc(var(--sayh, 30vh)); margin: 0; padding: 8px var(--pad) 8px; background: var(--navy); border-top-right-radius: 0; font-family: var(--cond); font-weight: 700; font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; }
+.say { position: absolute; left: 0; right: 0; bottom: 0; height: var(--sayh, 30vh); background: var(--navy); padding: clamp(14px, 2.4vh, 28px) var(--pad) 0; display: flex; align-items: center; }
+.say h1 { margin: 0; font-family: var(--cond); font-weight: 700; text-transform: uppercase; font-size: clamp(30px, min(3.9vw, 7vh), 64px); line-height: 0.98; letter-spacing: 0.005em; text-wrap: balance; max-width: 15em; }
+
+.bar { position: absolute; z-index: 6; left: 0; right: 0; top: var(--bar); display: flex; justify-content: space-between; align-items: center; padding: 16px var(--pad) 0; pointer-events: none; }
+.bar a, .bar span { pointer-events: auto; }
+.brand { font-family: var(--slab); font-size: clamp(16px, 1.35vw, 21px); letter-spacing: 0.01em; text-shadow: 0 1px 16px rgba(0, 0, 0, 0.55); } .brand span { color: var(--white); }
+.handle { font-family: var(--cond); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; font-size: 15px; padding: 8px 14px; border-radius: 999px; background: var(--orange); color: #1a0a02; }
+
+/* right: the column of photographs */
+.rail { position: absolute; z-index: 3; left: var(--split); right: 0; top: 0; bottom: 0; overflow: hidden; background: var(--navy); }
+.col { position: absolute; left: 0; right: 0; top: 0; transform: translate3d(0, var(--y, 0px), 0); will-change: transform; padding-top: var(--bar); }
+.tile { position: relative; margin: 0; height: 58vh; min-height: 380px; overflow: hidden; background: var(--ink); }
+.tile img { width: 100%; height: 100%; object-fit: cover; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(2, 22, 58, 0.82), rgba(2, 22, 58, 0) 55%); }
+.tile figcaption { position: absolute; z-index: 2; left: 0; right: 0; bottom: clamp(18px, 4vh, 40px); padding: 0 var(--pad); text-align: center; font-family: var(--slab); font-size: clamp(26px, min(3.1vw, 6vh), 50px); line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; text-wrap: balance; }
+.tile:nth-child(even) figcaption { color: var(--white); }
+.tile figcaption::after { content: ""; display: block; width: 52px; height: 5px; margin: 14px auto 0; background: var(--orange); }
+
+/* closing frame: a navy sheet rises over the whole stage */
+.fin { position: absolute; z-index: 8; inset: 0; background: var(--navy); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 var(--pad) 14vh; transform: translate3d(0, var(--fy, 101%), 0); }
+.kicker { margin: 0; font-family: var(--cond); font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; font-size: clamp(16px, 1.6vw, 22px); color: var(--white); }
+.tagline { margin: 10px 0 0; font-family: var(--slab); color: var(--orange); font-size: clamp(36px, min(8.4vw, 17vh), 150px); line-height: 0.98; letter-spacing: -0.005em; text-wrap: balance; }
+.line { margin: clamp(18px, 4vh, 40px) 0 0; font-family: var(--cond); font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; font-size: clamp(15px, 1.4vw, 20px); color: var(--white); }
+
+.below { height: 100vh; background: var(--navy); }
+.js .rv { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv { opacity: 1; }
+
+@media (max-width: 860px) {
+  :root { --split: 100vw; --sayh: 31svh; }
+  .hero { width: 100%; }
+  .photo { object-position: 50% 30%; }
+  .say h1 { font-size: clamp(30px, 9.2vw, 46px); }
+  .cred { font-size: 13px; }
+  .handle { display: none; }
+  .bar { padding-top: 12px; }
+  .brand { font-size: 16px; }
+  .rail { left: 0; background: transparent; pointer-events: none; }
+  .col { padding-top: 0; }
+  .tile { height: 64svh; min-height: 0; }
+  .tile figcaption { font-size: clamp(26px, 8vw, 38px); }
+  .tagline { font-size: clamp(38px, 12.5vw, 72px); }
+}
+@media (max-height: 700px) and (min-width: 861px) { .tile figcaption { font-size: clamp(22px, 2.6vw, 36px); } }
+@media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transition: none; } .photo, .col, .fin { will-change: auto; } }

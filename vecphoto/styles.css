@@ -1,0 +1,74 @@
+/* John Vecchiolla Photography concept. Structure and motion after Mathilde De Chiara Portfolio (mathildedechiara.com, Awwwards HM):
+   a wall of photographs set on a 45 degree diamond lattice that unfolds as you scroll and leaves one picture large.
+   Their images, words and code are not used. Colour: petrol teal field, pale mint text, coral for the button only.
+   Type: Bricolage Grotesque + Instrument Sans (OFL-1.1). */
+@font-face { font-family: "Bricolage Grotesque"; src: url("/concepts/vecphoto/assets/fonts/bricolage-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("/concepts/vecphoto/assets/fonts/bricolage-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("/concepts/vecphoto/assets/fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+:root { --teal: #0e4a4b; --deep: #08302f; --mint: #e6f0ee; --mist: #a9c8c4; --coral: #ff7b59; --bar: 36px; --pad: clamp(18px, 2.8vw, 44px);
+  --display: "Bricolage Grotesque", "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dm-display: var(--display); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #08302f; --dm-fade: 8, 48, 47; --dm-head: #e6f0ee; --dm-text: #e6f0ee; --dm-muted: #a9c8c4; --dm-border: rgba(230, 240, 238, 0.28);
+  --dm-cta-bg: #ff7b59; --dm-cta-text: #08302f; --dm-cta-hover: #ff9a7e; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--teal); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--teal); color: var(--mint); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--mint); color: var(--deep); line-height: 1.2; font-weight: 500; }
+
+/* ---- base layout (no animation: reduced motion, or scripts failed): copy, then one large photograph ---- */
+.track { position: relative; }
+.stage { position: relative; background: var(--teal); padding: 0 var(--pad) 40px; display: grid; gap: 28px 40px; grid-template-columns: 1fr; align-items: center; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0 0; position: relative; z-index: 4; }
+.mark { font-family: var(--display); font-weight: 600; font-size: 18px; letter-spacing: -0.01em; }
+.mail { font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(230, 240, 238, 0.5); }
+.copy { position: relative; z-index: 3; max-width: 600px; }
+.kick { margin: 0 0 clamp(12px, 2vh, 20px); font-size: 16px; color: var(--mist); font-weight: 500; }
+h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(46px, min(5.7vw, 9.4vh), 98px); line-height: 0.96; letter-spacing: -0.035em; }
+h1 .ln { display: block; overflow: hidden; padding: 0.05em 0 0.1em; margin-bottom: -0.06em; } h1 .ln > span { display: block; }
+.lede { margin: clamp(16px, 2.6vh, 26px) 0 0; max-width: 470px; font-size: clamp(16px, 1.2vw, 18.5px); line-height: 1.5; color: #d3e4e1; }
+.cta { display: inline-flex; align-items: center; height: 50px; margin-top: clamp(18px, 3vh, 30px); padding: 0 28px; border-radius: 99px; background: var(--coral); color: var(--deep); font-weight: 700; font-size: 16px; transition: background 0.2s, transform 0.2s; }
+.cta:hover { background: #ff9a7e; transform: translateY(-2px); }
+.wall { position: relative; z-index: 1; }
+.tile { margin: 0; }
+.tile:not(.hero-tile) { display: none; }
+.hero-tile { width: min(86%, 420px); aspect-ratio: 3 / 4; margin: 0 auto; border-radius: 6px; overflow: hidden; }
+.tile .in { display: block; width: 100%; height: 100%; }
+.tile img { width: 100%; height: 100%; object-fit: cover; object-position: var(--op, 50% 30%); }
+.below { height: 100vh; background: var(--deep); }
+@media (min-width: 861px) {
+  .stage { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); min-height: calc(100svh - var(--bar)); padding-bottom: 60px; }
+  .bar { grid-column: 1 / -1; align-self: start; }
+  .hero-tile { width: min(100%, 460px); margin: 0 0 0 auto; }
+}
+
+/* ---- animated layout: pinned stage, wall placed by main.js ---- */
+.anim .track { height: 230vh; }
+.anim .stage { position: sticky; top: 0; display: block; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 600px; overflow: hidden; padding: 0; }
+.anim .bar { position: absolute; left: 0; right: 0; top: 0; padding: 22px var(--pad) 0; }
+.anim .copy { position: absolute; left: var(--pad); top: clamp(86px, 15vh, 150px); width: min(560px, 42vw); max-width: none; }
+.anim .wall { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.anim .tile { position: absolute; left: 0; top: 0; }
+.anim .tile:not(.hero-tile) { display: block; }
+.anim .hero-tile { width: auto; aspect-ratio: auto; margin: 0; z-index: 5; border-radius: 0; overflow: visible; }
+.anim:not(.ready) .wall { visibility: hidden; }
+.anim .tile .in { opacity: 0; transform: scale(0.55); }
+.anim.noanimintro .tile .in { opacity: 1; transform: none; }
+.js h1 .ln > span { transform: translateY(108%); transition: transform 1.05s var(--ease); }
+.js h1 .ln:nth-child(2) > span { transition-delay: 0.08s; } .js h1 .ln:nth-child(3) > span { transition-delay: 0.16s; } .js h1 .ln:nth-child(4) > span { transition-delay: 0.24s; }
+.js.go h1 .ln > span { transform: none; }
+.js .rv, .js .bar { opacity: 0; transition: opacity 0.9s ease 0.35s; } .js.go .rv, .js.go .bar { opacity: 1; }
+.js .more { display: inline; }
+
+@media (max-width: 860px) {
+  .mark { font-size: 16px; } .mail { display: none; }
+  .anim .bar { padding-top: 18px; }
+  .anim .copy { left: var(--pad); right: var(--pad); width: auto; top: 62px; }
+  .kick { font-size: 14.5px; margin-bottom: 8px; }
+  h1 { font-size: clamp(36px, 11.6vw, 66px); }
+  .lede { margin-top: 12px; font-size: 15.5px; } .more { display: none !important; }
+  .cta { height: 44px; padding: 0 22px; font-size: 15px; margin-top: 14px; }
+}
+@media (max-height: 700px) and (min-width: 861px) { .more { display: none !important; } }
+@media (prefers-reduced-motion: reduce) { .js h1 .ln > span, .js .rv, .js .bar { transform: none; opacity: 1; transition: none; } }

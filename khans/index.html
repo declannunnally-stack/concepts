@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Khan's Tutorial: an automation concept</title>
+  <meta name="description" content="A concept for Khan's Tutorial: every family inquiry gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#112954" />
+  <link rel="icon" href="/concepts/khans/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/khans/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/khans/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/khans/styles.css" />
+</head>
+<body data-biz="Khan's Tutorial">
+  <p class="concept">A concept for Khan's Tutorial, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Khan's Tutorial</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Khan%27s%20Tutorial">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every family inquiry reaches the nearest Khan’s Tutorial location in a minute, with consultation times to pick.</h1>
+      <p class="lede">A parent shares a name, a phone number, the program and the nearest location. The inquiry goes to that location, and a text and email with times for the free consultation goes back at once.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Start with a free consultation</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Program</label><select id="f2"><option>NY State Exam Prep</option><option selected>SHSAT Prep</option><option>Hunter Exam Prep</option><option>Regents Prep</option><option>SAT Class</option><option>College Admissions</option></select></div>
+          <div class="fld wide"><label for="f3">Nearest location</label><select id="f3"><option selected>Jackson Heights</option><option>Jamaica</option><option>Hillside-Parsons</option><option>Astoria</option><option>Ozone Park</option><option>Bellerose</option><option>Brooklyn</option><option>Bronx</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request my consultation</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">K</span><div><p class="bn"><b>Khan's Tutorial</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">K</span><b>Khan's Tutorial</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Khan's Tutorial</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Free consultation</p>
+        <p class="who">Khan's Tutorial</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Visit reminders</b>A reminder goes out the day before, so the consultation stays on the calendar.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Thank-you after the visit</b>A short thank-you goes out afterward, with a one-tap link to leave a review.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets an instant text with a link to book a free consultation.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Khan's Tutorial", "replyLine": "Your inquiry is with the nearest location. Pick a time for your free consultation:", "slots": ["Tue 4:00 PM", "Wed 5:00 PM", "Thu 6:00 PM"], "submit": "Request my consultation", "route": {"field": 3, "replies": {"Jackson Heights": "Your inquiry went straight to the Jackson Heights location. Pick a time for your free consultation:", "Jamaica": "Your inquiry went straight to the Jamaica location. Pick a time for your free consultation:", "Hillside-Parsons": "Your inquiry went straight to the Hillside-Parsons location. Pick a time for your free consultation:", "Astoria": "Your inquiry went straight to the Astoria location. Pick a time for your free consultation:", "Ozone Park": "Your inquiry went straight to the Ozone Park location. Pick a time for your free consultation:", "Bellerose": "Your inquiry went straight to the Bellerose location. Pick a time for your free consultation:", "Brooklyn": "Your inquiry went straight to the Brooklyn location. Pick a time for your free consultation:", "Bronx": "Your inquiry went straight to the Bronx location. Pick a time for your free consultation:"}, "cals": {"Jackson Heights": "Free consultation, Jackson Heights", "Jamaica": "Free consultation, Jamaica", "Hillside-Parsons": "Free consultation, Hillside-Parsons", "Astoria": "Free consultation, Astoria", "Ozone Park": "Free consultation, Ozone Park", "Bellerose": "Free consultation, Bellerose", "Brooklyn": "Free consultation, Brooklyn", "Bronx": "Free consultation, Bronx"}}};</script>
+  <script src="/concepts/khans/gsap.min.js"></script>
+  <script src="/concepts/khans/app.js"></script>
+  <script src="/concepts/khans/cursor.js" defer></script>
+</body>
+</html>

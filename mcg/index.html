@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shaun McG, Ocean City: a website concept</title>
+  <meta name="description" content="A concept homepage for Shaun McGinty (McG), Realtor with The Quintin Group in Ocean City, New Jersey. Not his official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2ab0d5" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/img/shaun.jpg" as="image" />
+  <script>
+    (function () {
+      var r = document.documentElement, c = r.classList;
+      c.add("js");
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!calm) { c.add("anim"); if (!/[?&]intro=0\b/.test(location.search)) c.add("intro"); }
+      setTimeout(function () { if (!c.contains("ready")) { c.remove("anim"); c.remove("intro"); c.add("go"); } }, 4500);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/email-popup.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-biz="Shaun McG">
+  <p class="concept">A concept for McG, not his official site.</p>
+
+  <div class="track" data-dm-hero>
+    <section class="stage" id="top" aria-labelledby="hero-title">
+      <div class="ground" aria-hidden="true"><i></i></div>
+
+      <header class="bar">
+        <p class="id">Shaun McG, Realtor, The Quintin Group</p>
+        <a class="tag" href="mailto:Shaun@thequintingroup.com?subject=Hello%20McG"><span class="hole" aria-hidden="true"></span>Get in touch</a>
+      </header>
+
+      <h1 class="big" id="hero-title" aria-label="Shaun McG has your keys">
+        <span class="ln l1" aria-hidden="true"><span class="tx"><span>SHAUN McG</span></span></span>
+        <span class="ln l2" aria-hidden="true"><span class="tx"><span>HAS YOUR</span></span></span>
+        <span class="ln l3" aria-hidden="true">
+          <span class="tx"><span>KEYS</span></span>
+          <span class="keyw"><svg class="key" viewBox="0 0 120 280" aria-hidden="true" focusable="false">
+            <path class="kb" d="M60 8c26 0 46 19 46 44s-20 44-46 44S14 77 14 52 34 8 60 8Zm0 26a18 18 0 1 0 0 36 18 18 0 0 0 0-36Z" fill-rule="evenodd"/>
+            <path class="kb" d="M48 92h24v172l-12 12-12-12v-22h12v-14H48v-14h12v-14H48V92Z"/>
+            <path class="kh" d="M30 40c4-9 13-15 22-16" />
+          </svg></span>
+        </span>
+      </h1>
+
+      <div class="pw">
+        <figure class="pf">
+          <img src="assets/img/shaun.jpg" width="1000" height="1500" alt="Shaun McGinty smiling, in a periwinkle shirt and a bright paisley tie, with a soft sunset sky behind him." />
+          <i class="strip" aria-hidden="true"></i>
+        </figure>
+      </div>
+
+      <div class="intro-copy">
+        <p class="rv">Realtor with The Quintin Group in Ocean City, NJ. I help people buy, sell, and rent in South Jersey and along the Jersey Shore.</p>
+        <div class="row rv">
+          <a class="cta" href="mailto:Shaun@thequintingroup.com?subject=Hello%20McG">Get in touch</a>
+          <a class="phone" href="tel:+16094649397">609-464-9397</a>
+        </div>
+      </div>
+
+      <p class="statement" aria-label="Shaun, Shawn, or Sean? You've found the right McGinty.">
+        <span class="sw">SHAUN,</span> <span class="sw">SHAWN,</span> <span class="sw">OR</span> <span class="sw">SEAN?</span> <span class="sw">YOU'VE</span> <span class="sw">FOUND</span> <span class="sw">THE</span> <span class="sw">RIGHT</span> <span class="sw">McGINTY.</span>
+      </p>
+      <aside class="note"><p>Around here, I'm the singing salesman.</p></aside>
+
+      <div class="close">
+        <h2>GET IN TOUCH.</h2>
+        <p class="lede">Buying, selling, or renting in Ocean City or anywhere in South Jersey? Call, text, or email, and I'll answer.</p>
+        <div class="row">
+          <a class="cta" href="mailto:Shaun@thequintingroup.com?subject=Hello%20McG">Email McG</a>
+          <span class="reach"><a href="tel:+16094649397">609-464-9397</a> <span class="sep">or</span> <a href="mailto:Shaun@thequintingroup.com">Shaun@thequintingroup.com</a></span>
+        </div>
+        <p class="towns">Ocean City, Somers Point, Marmora, Egg Harbor Township, Bridgeton, Millville, Vineland, and nearby.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="below" aria-hidden="true"></div>
+
+  <script src="assets/gsap.min.js"></script>
+  <script src="assets/ScrollTrigger.min.js"></script>
+  <script src="main.js" defer></script>
+  <script src="assets/email-popup.js" defer></script>
+  <script src="cursor.js" defer></script>
+</body>
+</html>

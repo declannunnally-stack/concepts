@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sunray Services: an automation concept</title>
+  <meta name="description" content="A concept for Sunray Services: every service request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#011e39" />
+  <link rel="icon" href="/concepts/sunray/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/sunray/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/sunray/styles.css" />
+</head>
+<body data-biz="Sunray Services">
+  <p class="concept">A concept for Sunray Services, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Sunray Services</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Sunray%20Services">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every service request gets an instant reply and a time to pick for the right visit.</h1>
+      <p class="lede">A homeowner picks heating, cooling, water heaters or indoor air quality on one form. A text and email with times goes back at once, worded for that service.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Schedule a service</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">First name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Last name</label><input id="f1" type="text" value="Sample" /></div>
+          <div class="fld"><label for="f2">Email</label><input id="f2" type="text" value="sam@example.com" /></div>
+          <div class="fld"><label for="f3">Phone</label><input id="f3" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f4">Select services</label><select id="f4"><option selected>Heating</option><option>Cooling</option><option>Water Heaters</option><option>Indoor Air Quality</option><option>Hybrid Heating</option></select></div>
+          <div class="fld wide"><label for="f5">Message</label><textarea id="f5" rows="2">The system is not keeping up.</textarea></div>
+        </div>
+        <button type="submit" class="send" id="send">Send message</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">S</span><div><p class="bn"><b>Sunray Services</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">S</span><b>Sunray Services</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Sunray Services</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Service visit</p>
+        <p class="who">Sunray Services</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Quote follow-up</b>If a quote has not been answered after a few days, a friendly follow-up goes out by text and email.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Review request after the job</b>When the work is done, a short thank-you goes out with a one-tap link to leave a review.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets an instant text with a link to schedule a service.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Sunray Services", "replyLine": "Your request is in. Pick a time:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 3:30 PM"], "submit": "Send message", "route": {"field": 4, "replies": {"Heating": "Your heating request is in. Pick a time for a service visit:", "Cooling": "Your cooling request is in. Pick a time for a service visit:", "Water Heaters": "Your water heater request is in. Pick a time for a service visit:", "Indoor Air Quality": "Your indoor air quality request is in. Pick a time to talk it through:", "Hybrid Heating": "Your hybrid heating request is in. Pick a time to talk it through:"}, "cals": {"Heating": "Heating service visit", "Cooling": "Cooling service visit", "Water Heaters": "Water heater service visit", "Indoor Air Quality": "Indoor air quality call", "Hybrid Heating": "Hybrid heating call"}}};</script>
+  <script src="/concepts/sunray/gsap.min.js"></script>
+  <script src="/concepts/sunray/app.js"></script>
+</body>
+</html>

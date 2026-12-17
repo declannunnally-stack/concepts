@@ -1,0 +1,48 @@
+/* WJJ Auto Body concept. Structure after Forge Automotive (forgeautomotive.co.uk, Awwwards SOTD Oct 2026): black, a tiny centred
+   mark, one large centred statement, and a row of three cars across the bottom. Here each car is the shop's own before/after
+   photograph and scrolling slides it from the damage to the repair. Red is from the shop's own sign. Type: Archivo + DM Mono (OFL-1.1). */
+@font-face { font-family: "Archivo"; src: url("/concepts/wjj/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/wjj/assets/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+:root { --ink: #0b0b0b; --paper: #f2f0ec; --red: #e03b2e; --bar: 36px; --pad: clamp(18px, 2.6vw, 40px);
+  --sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace; --ease: cubic-bezier(0.6, 0, 0.2, 1);
+  --dm-display: var(--sans); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #0b0b0b; --dm-fade: 11, 11, 11; --dm-text: #f2f0ec; --dm-muted: #a8a49c; --dm-border: rgba(242, 240, 236, 0.24);
+  --dm-cta-bg: #e03b2e; --dm-cta-text: #ffffff; --dm-cta-hover: #f5574a; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--red); color: #fff; line-height: 1.2; font-weight: 600; }
+.track { position: relative; height: 230vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 640px; overflow: hidden; background: var(--ink); }
+.bar { position: relative; z-index: 5; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 16px var(--pad) 0; font-family: var(--mono); font-weight: 500; font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+.nav:hover { color: var(--red); } .nav.r { justify-self: end; }
+.mark img { width: 52px; height: auto; border-radius: 50%; }
+.head { position: absolute; z-index: 3; left: 0; right: 0; top: clamp(88px, 14vh, 130px); text-align: center; padding: 0 var(--pad); }
+h1 { margin: 0 auto; max-width: 15ch; font-weight: 500; font-size: clamp(40px, min(6.4vw, 11vh), 100px); line-height: 1; letter-spacing: -0.035em; text-wrap: balance; } h1 em { font-style: normal; color: var(--red); }
+.sub { margin: clamp(12px, 2vh, 20px) auto 0; max-width: 520px; font-size: clamp(15px, 1.2vw, 18px); line-height: 1.45; color: #c9c5bc; }
+.acts { margin-top: clamp(16px, 2.8vh, 26px); display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; height: 46px; padding: 0 24px; border-radius: 2px; font-weight: 600; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; border: 1.5px solid rgba(242, 240, 236, 0.55); transition: transform 0.2s var(--ease), background 0.2s, color 0.2s, border-color 0.2s; }
+.btn:hover { transform: translateY(-2px); background: var(--paper); color: var(--ink); } .btn--r { background: var(--red); border-color: var(--red); color: #fff; } .btn--r:hover { background: #f5574a; border-color: #f5574a; color: #fff; }
+.row { position: absolute; z-index: 2; left: var(--pad); right: var(--pad); bottom: 54px; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 1.4vw, 22px); align-items: end; }
+.car { margin: 0; } .pair { overflow: hidden; aspect-ratio: 16 / 11; background: #1a1a1a; border-radius: 3px; }
+.pair img { width: 200%; max-width: none; height: 100%; object-fit: cover; }
+.car:nth-child(1) .pair img { object-position: 0 62%; } .car:nth-child(2) .pair img { object-position: 0 55%; } .car:nth-child(3) .pair img { object-position: 0 55%; }
+.car figcaption { margin-top: 8px; display: flex; justify-content: space-between; font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #8d897f; }
+.foot { position: absolute; z-index: 5; left: var(--pad); right: var(--pad); bottom: 16px; margin: 0; display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #bdb9b0; }
+.below { height: 100vh; background: #050505; }
+@supports (animation-timeline: scroll()) {
+  .pair img { animation: slide linear both; animation-timeline: scroll(root); animation-range: 15vh 120vh; }
+  .car:nth-child(2) .pair img { animation-range: 25vh 130vh; } .car:nth-child(3) .pair img { animation-range: 35vh 140vh; }
+  @keyframes slide { from { translate: 0 0; } to { translate: -50% 0; } }
+}
+.js .rv, .js .bar, .js .row { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv, .js.go .bar, .js.go .row { opacity: 1; }
+@media (max-width: 860px) {
+  .bar { padding-top: 12px; } .nav:not(.r) { font-size: 11.5px; } .mark img { width: 44px; }
+  .head { top: 78px; } h1 { font-size: clamp(34px, 10.4vw, 52px); } .sub { font-size: 15px; } .btn { height: 44px; padding: 0 18px; font-size: 13px; }
+  .row { grid-template-columns: 1fr; gap: 6px; bottom: 44px; } .car:nth-child(3) { display: none; } .car figcaption { margin-top: 4px; } .pair { aspect-ratio: 16 / 8; }
+  .foot { font-size: 10.5px; bottom: 10px; } .foot span:nth-child(2) { display: none; }
+}
+@media (max-height: 760px) and (min-width: 861px) { .sub { display: none; } }
+@media (prefers-reduced-motion: reduce) { .js .rv, .js .bar, .js .row { opacity: 1; transition: none; } .pair img { animation: none !important; } }

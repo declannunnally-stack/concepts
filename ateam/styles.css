@@ -1,0 +1,99 @@
+/* A-Team Gas Heat concept. Structure after Garcy Studio (garcy.studio, Awwwards Site of the Day 2026):
+   a black frame around one full-bleed moving picture, tiny monospace captions, nothing else on screen.
+   Here the picture is the gas flame from their own site, and the frame opens out as you scroll.
+   Type: Barlow Condensed + Barlow + DM Mono (OFL-1.1), self-hosted. */
+@font-face { font-family: "Barlow Condensed"; src: url("/concepts/ateam/assets/fonts/barlow-condensed-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/concepts/ateam/assets/fonts/barlow-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/concepts/ateam/assets/fonts/barlow-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/ateam/assets/fonts/dm-mono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Mono"; src: url("/concepts/ateam/assets/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+
+:root {
+  --ink: #070a12; --paper: #f3f6ff; --blue: #5b8dff; --red: #e23b2e; --bar: 36px; --pad: clamp(18px, 2.6vw, 40px); --gap: 16px;
+  --cond: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: "DM Mono", ui-monospace, Menlo, monospace;
+  --ease: cubic-bezier(0.6, 0, 0.2, 1);
+  --dm-display: var(--cond); --dm-font: var(--sans); --dm-accent: var(--cond);
+  --dm-bg: #0b0f1a; --dm-fade: 11, 15, 26; --dm-text: #f3f6ff; --dm-muted: #9aa6c4; --dm-border: rgba(243, 246, 255, 0.22);
+  --dm-cta-bg: #e23b2e; --dm-cta-text: #ffffff; --dm-cta-hover: #f05a4c;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+img { display: block; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--red); color: #fff; line-height: 1.2; font-weight: 600; }
+
+.track { position: relative; height: 260vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; background: var(--ink); overflow: hidden; }
+
+.win { position: absolute; inset: var(--gap); border-radius: 28px; overflow: hidden; background: #02040a; isolation: isolate; }
+.flame { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; transform: scale(1.12); filter: saturate(1.15) brightness(1.15); z-index: -2; }
+.shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(2, 4, 10, 0.55) 0%, rgba(2, 4, 10, 0.1) 30%, rgba(2, 4, 10, 0) 60%, rgba(2, 4, 10, 0.55) 100%); }
+
+.bar { display: flex; align-items: center; gap: 20px; padding: 22px clamp(18px, 2.4vw, 36px) 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--cond); font-weight: 700; font-size: clamp(24px, 2.2vw, 32px); text-transform: uppercase; letter-spacing: 0.02em; line-height: 1; white-space: nowrap; }
+.brand i { width: 8px; height: 1.05em; background: var(--red); border-radius: 2px; }
+.brand span { color: var(--blue); }
+.area { margin: 0 auto 0 12px; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #aab6d6; }
+.call { height: 42px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 99px; background: rgba(243, 246, 255, 0.12); border: 1.5px solid rgba(243, 246, 255, 0.45); font-weight: 600; font-size: 14.5px; backdrop-filter: blur(6px); transition: background 0.2s, color 0.2s; }
+.call:hover { background: var(--paper); color: var(--ink); }
+
+.mid { position: absolute; left: 0; right: 0; top: 47%; transform: translateY(-50%); text-align: center; padding: 0 var(--pad); }
+.cap { margin: 0 0 clamp(14px, 2.6vh, 26px); font-family: var(--mono); font-weight: 400; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: #cfd8f2; }
+h1 { margin: 0; font-family: var(--cond); font-weight: 700; text-transform: uppercase; font-size: clamp(52px, 9.4vw, 152px); line-height: 0.92; letter-spacing: -0.005em; }
+h1 .ln { display: block; overflow: hidden; padding: 0.05em 0 0.07em; }
+h1 .ln > span { display: block; }
+h1 em { font-style: normal; color: var(--blue); }
+.acts { margin-top: clamp(18px, 3.4vh, 34px); display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; height: 50px; padding: 0 24px; border-radius: 99px; font-weight: 600; font-size: 15.5px; border: 1.5px solid rgba(243, 246, 255, 0.55); background: rgba(7, 10, 18, 0.4); backdrop-filter: blur(6px); transition: transform 0.2s var(--ease), background 0.2s, color 0.2s; }
+.btn:hover { transform: translateY(-2px); background: var(--paper); color: var(--ink); }
+.btn--r { background: var(--red); border-color: var(--red); color: #fff; }
+.btn--r:hover { background: #f05a4c; color: #fff; }
+.btn--t { border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 4px; padding: 0 12px; }
+.btn--t:hover { background: transparent; color: var(--blue); }
+
+.trust { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 0 clamp(18px, 2.4vw, 36px) 24px; list-style: none; display: flex; justify-content: space-between; gap: 10px 24px; flex-wrap: wrap; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.06em; text-transform: uppercase; color: #cfd8f2; }
+.trust li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 10px; border-radius: 50%; background: var(--red); vertical-align: 1px; }
+
+.below { height: 100vh; background: #05070d; }
+
+/* the frame opens out and the flame settles as you scroll */
+@supports (animation-timeline: scroll()) {
+  .win { animation: open linear both; animation-timeline: scroll(root); animation-range: 0 90vh; }
+  .flame { animation: settle linear both; animation-timeline: scroll(root); animation-range: 0 140vh; }
+  @keyframes open { to { inset: 0; border-radius: 0; } }
+  @keyframes settle { to { transform: scale(1); } }
+}
+@supports not (animation-timeline: scroll()) { .flame { animation: breathe 6s ease-in-out infinite; } }
+@keyframes breathe { 0%, 100% { transform: scale(1.1); } 50% { transform: scale(1.15); } }
+
+.js h1 .ln > span { transform: translateY(105%); transition: transform 1s var(--ease); }
+.js h1 .ln:nth-child(2) > span { transition-delay: 0.12s; }
+.js.go h1 .ln > span { transform: none; }
+.js .rv, .js .bar { opacity: 0; transform: translateY(12px); transition: opacity 0.9s ease 0.4s, transform 0.9s var(--ease) 0.4s; }
+.js .bar { transform: none; transition-delay: 0.1s; }
+.js.go .rv, .js.go .bar { opacity: 1; transform: none; }
+
+@media (max-width: 860px) {
+  :root { --gap: 10px; }
+  .win { border-radius: 22px; }
+  .area { display: none; }
+  .bar { padding-top: 16px; }
+  .call { margin-left: auto; height: 36px; padding: 0 12px; font-size: 13.5px; white-space: nowrap; }
+  .brand { font-size: 22px; }
+  .bar { gap: 8px; }
+  .mid { top: 46%; }
+  h1 { font-size: clamp(46px, 15.5vw, 84px); }
+  .cap { font-size: 11.5px; letter-spacing: 0.06em; padding: 0 6px; }
+  .btn { height: 46px; padding: 0 18px; font-size: 14.5px; }
+  .btn:nth-child(2) { display: none; }
+  .trust { font-size: 11.5px; gap: 6px 14px; padding-bottom: 18px; justify-content: flex-start; }
+  .trust li:nth-child(4) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js h1 .ln > span, .js .rv, .js .bar { transform: none; opacity: 1; transition: none; }
+  .win, .flame { animation: none !important; }
+  .flame { transform: scale(1.05); }
+}

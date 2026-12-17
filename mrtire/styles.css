@@ -1,0 +1,81 @@
+/* Mr. Tire concept. Structure after Sweet Tape (sweet-tape.com, Awwwards SOTD): one giant condensed statement on a flat colour with a
+   curved ground rising from below; scrolling lifts the ground over the page and photographs are taped down onto it at angles.
+   Here the statement is the shop's own line ("We Do Every Thing."), the colours are its yellow and blue sign, and the taped
+   photographs are its own. Type: Barlow Condensed + Barlow (OFL-1.1), DM Mono (OFL-1.1). */
+@font-face { font-family: "Barlow Condensed"; src: url("/concepts/mrtire/assets/fonts/barlow-condensed-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("/concepts/mrtire/assets/fonts/barlow-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+:root { --yel: #ffc928; --navy: #15307a; --ink: #0c1a45; --paper: #fff8e0; --bar: 36px; --pad: clamp(16px, 2.6vw, 40px);
+  --disp: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; --sans: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: var(--sans);
+  --dm-display: var(--disp); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #15307a; --dm-fade: 21, 48, 122; --dm-text: #fff8e0; --dm-muted: #c3cbe6; --dm-border: rgba(255, 248, 224, 0.3);
+  --dm-cta-bg: #ffc928; --dm-cta-text: #0c1a45; --dm-cta-hover: #ffd85a; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--navy); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--navy); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--ink); color: #fff8e0; line-height: 1.2; font-weight: 600; }
+.track { position: relative; height: 330vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; overflow: hidden; background: var(--yel); --h: calc(100svh - var(--bar)); }
+
+.tag { position: absolute; z-index: 6; left: var(--pad); top: 16px; margin: 0; font-family: var(--disp); font-weight: 700; font-size: 17px; line-height: 1.05; text-transform: uppercase; letter-spacing: 0.01em; color: var(--navy); }
+.brand { position: absolute; z-index: 6; left: 50%; top: 14px; transform: translateX(-50%); font-family: var(--disp); font-weight: 700; font-size: clamp(26px, 2.6vw, 38px); line-height: 1; text-transform: uppercase; color: var(--navy); white-space: nowrap; }
+.brand i { font-style: normal; font-size: 0.5em; vertical-align: top; position: relative; top: 0.15em; }
+.pull { position: absolute; z-index: 6; right: var(--pad); top: 0; width: clamp(120px, 11vw, 150px); padding: 18px 10px 26px; background: var(--paper); color: var(--navy); text-align: center; font-family: var(--disp); text-transform: uppercase; clip-path: polygon(0 0, 100% 0, 100% 86%, 88% 100%, 76% 86%, 64% 100%, 52% 86%, 40% 100%, 28% 86%, 16% 100%, 4% 86%, 0 100%); transition: transform 0.25s cubic-bezier(0.6, 0, 0.2, 1); }
+.pull::before { content: ""; position: absolute; left: 8px; right: 8px; top: 6px; border-top: 3px dotted var(--navy); }
+.pull span { display: block; font-weight: 700; font-size: 15px; letter-spacing: 0.04em; } .pull b { display: block; font-weight: 700; font-size: 21px; line-height: 1.1; }
+.pull:hover { transform: translateY(6px); }
+
+.head { position: absolute; z-index: 3; left: 0; right: 0; top: clamp(62px, 9vh, 92px); text-align: center; padding: 0 var(--pad); }
+h1 { margin: 0 auto; font-family: var(--disp); font-weight: 700; text-transform: uppercase; color: var(--navy); font-size: clamp(64px, min(15vw, 29vh), 270px); line-height: 0.84; letter-spacing: -0.012em; }
+.sub { margin: clamp(10px, 2vh, 20px) auto 0; max-width: 560px; font-weight: 600; font-size: clamp(15px, 1.25vw, 19px); line-height: 1.4; color: var(--ink); }
+
+.arc { position: absolute; z-index: 2; left: -35%; width: 170%; top: 72%; height: 170%; background: var(--navy); border-radius: 50% 50% 0 0 / 22% 22% 0 0; }
+.used { position: absolute; z-index: 3; left: 0; right: 0; top: clamp(70px, 11vh, 110px); text-align: center; color: var(--paper); padding: 0 var(--pad); opacity: 0; }
+.used h2 { margin: 0; font-family: var(--disp); font-weight: 700; text-transform: uppercase; font-size: clamp(54px, min(9vw, 15vh), 160px); line-height: 0.88; color: var(--yel); }
+.used p { margin: 10px auto 0; max-width: 480px; font-weight: 600; font-size: clamp(15px, 1.3vw, 20px); line-height: 1.35; }
+
+.card { position: absolute; z-index: 4; margin: 0; width: clamp(150px, 17.5vw, 290px); aspect-ratio: 3 / 4; background: var(--paper); padding: 8px 8px 30px; box-shadow: 0 14px 34px rgba(5, 12, 40, 0.38); left: 50%; top: 50%; rotate: var(--r, 0deg); translate: -50% -50%; }
+.card img { width: 100%; height: 100%; object-fit: cover; }
+.card figcaption { position: absolute; left: 0; right: 0; bottom: 7px; text-align: center; font-family: var(--mono); font-weight: 600; font-size: 11px; letter-spacing: 0.1em;  color: var(--navy); }
+.tape { position: absolute; left: 50%; top: -13px; width: 38%; height: 26px; translate: -50% 0; rotate: -3deg; background: rgba(255, 224, 140, 0.82); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); }
+.c1 { --r: -4deg; left: 50%; top: 88%; z-index: 4; }
+.c2 { --r: 5deg; left: 73%; top: 130%; } .c3 { --r: -3deg; left: 50%; top: 130%; } .c4 { --r: 4deg; left: 27%; top: 130%; }
+
+.foot { position: absolute; z-index: 7; left: var(--pad); right: var(--pad); bottom: 14px; margin: 0; display: flex; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 600; font-size: 12px; letter-spacing: 0.08em;  color: var(--paper); text-shadow: 0 1px 8px rgba(12, 26, 69, 0.9); }
+.foot .addr:hover { text-decoration: underline; }
+.below { height: 100vh; background: var(--navy); }
+
+@supports (animation-timeline: scroll()) {
+  .arc { animation: arc linear both; animation-timeline: scroll(root); animation-range: 30vh 140vh; }
+  .head { animation: headup linear both; animation-timeline: scroll(root); animation-range: 20vh 120vh; }
+  .tag, .brand { animation: tagink linear both; animation-timeline: scroll(root); animation-range: 80vh 115vh; }
+  .used { animation: usedin linear both; animation-timeline: scroll(root); animation-range: 80vh 125vh; }
+  .c1 { animation: c1 linear both; animation-timeline: scroll(root); animation-range: 40vh 190vh; }
+  .c2 { animation: c2 linear both; animation-timeline: scroll(root); animation-range: 80vh 190vh; }
+  .c3 { animation: c3 linear both; animation-timeline: scroll(root); animation-range: 70vh 180vh; }
+  .c4 { animation: c4 linear both; animation-timeline: scroll(root); animation-range: 70vh 190vh; }
+  @keyframes arc { from { translate: 0 0; } to { translate: 0 -100svh; } }
+  @keyframes headup { 0% { translate: 0 0; opacity: 1; } 35% { opacity: 1; } 65% { opacity: 0; } 100% { translate: 0 -30svh; opacity: 0; } }
+  @keyframes tagink { from { color: var(--navy); } to { color: var(--paper); } }
+  @keyframes usedin { from { opacity: 0; translate: 0 20px; } to { opacity: 1; translate: 0 0; } }
+  @keyframes c1 { from { left: 50%; top: 88%; rotate: -4deg; } to { left: 15%; top: 68%; rotate: -6deg; } }
+  @keyframes c2 { from { left: 73%; top: 130%; } to { left: 85%; top: 68%; rotate: 5deg; } }
+  @keyframes c3 { from { left: 50%; top: 130%; } to { left: 62%; top: 68%; rotate: -3deg; } }
+  @keyframes c4 { from { left: 27%; top: 130%; } to { left: 38%; top: 68%; rotate: 4deg; } }
+}
+.js .rv { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv { opacity: 1; }
+@media (max-width: 860px) {
+  .tag { font-size: 14px; top: 12px; } .brand { display: none; } .pull { width: 104px; padding: 14px 8px 22px; } .pull span { font-size: 13px; } .pull b { font-size: 16px; }
+  .head { top: 74px; } h1 { font-size: clamp(74px, 26vw, 140px); line-height: 0.82; } .sub { font-size: 15px; max-width: 340px; }
+  .arc { top: 78%; } .used { top: 70px; } .used h2 { font-size: clamp(54px, 18vw, 90px); }
+  .card { width: 35vw; padding: 5px 5px 22px; } .card figcaption { font-size: 9px; bottom: 5px; } .tape { height: 18px; top: -9px; }
+  .c1 { left: 50%; top: 90%; }
+  @keyframes c1 { from { left: 50%; top: 90%; rotate: -4deg; } to { left: 25%; top: 53%; rotate: -6deg; } }
+  @keyframes c2 { from { left: 73%; top: 130%; } to { left: 75%; top: 53%; rotate: 5deg; } }
+  @keyframes c3 { from { left: 50%; top: 130%; } to { left: 27%; top: 79%; rotate: -3deg; } }
+  @keyframes c4 { from { left: 27%; top: 130%; } to { left: 73%; top: 79%; rotate: 4deg; } }
+  .foot { font-size: 10.5px; } .foot .hrs { display: none; }
+}
+@media (max-height: 760px) and (min-width: 861px) { .sub { display: none; } }
+@media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transition: none; } .arc, .head, .tag, .brand, .foot, .used, .card { animation: none !important; } }

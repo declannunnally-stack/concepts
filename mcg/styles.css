@@ -1,0 +1,112 @@
+/* Concept for Shaun McG. Structure and motion after Sweet Tape (sweet-tape.com, Awwwards SOTD Nov 2026):
+   a flat colour screen filled with huge stacked condensed type, a curved horizon, one object arriving on it;
+   scrolling lifts the headline away, the horizon rises to fill the screen and the object moves into the next scene.
+   Their images, words and code are not used. Colours come from Shaun's own photo: the cyan of his tie, the periwinkle of his shirt.
+   Type: Anton + Figtree (both OFL-1.1). */
+@font-face { font-family: "Anton"; src: url("assets/fonts/anton.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("assets/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+:root { --cyan: #2ab0d5; --peri: #878be4; --ink: #1a1347; --coral: #ff5d73; --coral-hi: #ff7a8c; --sun: #ffd23f; --white: #ffffff; --bar: 36px; --pad: clamp(18px, 3vw, 46px);
+  --display: "Anton", Impact, "Arial Narrow Bold", sans-serif; --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dm-display: var(--display); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #1a1347; --dm-fade: 26, 19, 71; --dm-head: #ffffff; --dm-text: #ffffff; --dm-muted: #c9cbf5; --dm-border: rgba(255, 255, 255, 0.28);
+  --dm-cta-bg: #ff5d73; --dm-cta-text: #1a1347; --dm-cta-hover: #ff7a8c; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--peri); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--peri); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; } figure { margin: 0; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 13px; background: var(--ink); color: #fff; line-height: 1.2; font-weight: 600; }
+
+/* ---- base layout (no animation: reduced motion, or scripts failed): scenes stacked ---- */
+.track { position: relative; }
+.stage { position: relative; display: flex; flex-direction: column; background: var(--cyan); }
+.ground { display: none; }
+.bar { position: relative; z-index: 6; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 14px var(--pad) 0; }
+.id { margin: 4px 0 0; font-weight: 700; font-size: 15px; max-width: 14em; line-height: 1.3; }
+.tag { position: relative; display: block; margin-right: 6px; padding: 28px 20px 14px; border-radius: 0 0 14px 14px; background: var(--coral); color: var(--ink); font-weight: 800; font-size: 16px; line-height: 1.1; text-align: center; transition: background 0.2s, transform 0.3s var(--ease); transform-origin: 50% 0; }
+.tag:hover { background: var(--coral-hi); transform: rotate(-3deg); }
+.hole { position: absolute; left: 50%; top: 9px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--ink); }
+.big { margin: 0; padding: 18px var(--pad) 8px; font-family: var(--display); font-weight: 400; line-height: 0.9; color: var(--ink); font-size: clamp(60px, 22vw, 190px); letter-spacing: 0.005em; }
+.ln { display: block; position: relative; }
+.tx { display: block; overflow: hidden; padding: 0.04em 0 0.06em; } .tx > span { display: block; }
+.l3 { display: flex; align-items: flex-end; gap: 0.1em; }
+.l3 .tx { font-size: 1.3em; }
+.keyw { display: block; width: 0.5em; margin-bottom: 0.05em; margin-left: 0.16em; transform-origin: 50% 6%; }
+.key { display: block; width: 100%; height: auto; overflow: visible; transform: rotate(18deg); transform-origin: 50% 6%; }
+.kb { fill: var(--coral); stroke: var(--ink); stroke-width: 7; stroke-linejoin: round; } .kh { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; opacity: 0.9; }
+.pw { padding: 6px var(--pad) 0; display: flex; justify-content: center; }
+.pf { position: relative; width: min(64vw, 320px); border: 7px solid var(--ink); border-radius: 18px; background: #fff; transform: rotate(4deg); box-shadow: 8px 10px 0 var(--ink); }
+.pf img { width: 100%; height: auto; border-radius: 10px; }
+.strip { position: absolute; left: -9%; top: 6px; width: 34%; height: 36px; background: var(--sun); transform: rotate(-38deg); opacity: 0.94; box-shadow: 0 2px 0 rgba(26, 19, 71, 0.18); }
+.intro-copy { padding: 26px var(--pad) 40px; background: var(--peri); margin-top: -4px; }
+.intro-copy p { margin: 0; max-width: 29em; font-size: 18px; line-height: 1.5; font-weight: 500; }
+.row { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-top: 20px; }
+.cta { display: inline-flex; align-items: center; height: 54px; padding: 0 30px; border-radius: 99px; background: var(--coral); color: var(--ink); font-weight: 800; font-size: 17px; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); transition: background 0.2s, transform 0.2s, box-shadow 0.2s; }
+.cta:hover { background: var(--coral-hi); transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.phone, .reach a { font-weight: 700; font-size: 18px; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.statement { margin: 0; padding: 44px var(--pad) 8px; background: var(--peri); font-family: var(--display); font-weight: 400; font-size: clamp(40px, 9vw, 84px); line-height: 1.02; }
+.note { padding: 18px var(--pad) 30px; background: var(--peri); }
+.note p { display: inline-block; margin: 0; padding: 16px 20px; background: var(--sun); font-weight: 700; font-size: 19px; line-height: 1.3; transform: rotate(-2deg); box-shadow: 4px 5px 0 var(--ink); border: 3px solid var(--ink); }
+.close { padding: 24px var(--pad) 56px; background: var(--peri); }
+.close h2 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(60px, 14vw, 120px); line-height: 0.95; }
+.lede { margin: 16px 0 0; max-width: 28em; font-size: 19px; line-height: 1.5; font-weight: 500; }
+.reach { font-size: 17px; } .reach .sep { margin: 0 4px; }
+.towns { margin: 22px 0 0; max-width: 34em; font-size: 16px; line-height: 1.5; font-weight: 500; }
+.below { height: 100vh; background: var(--ink); }
+
+/* ---- animated layout: one pinned stage, everything placed by css, moved by main.js ---- */
+.anim .track { height: 330vh; }
+.anim .stage { position: sticky; top: 0; display: block; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 560px; overflow: hidden; background: var(--cyan); }
+.anim .ground { display: block; position: absolute; z-index: 1; left: -40vw; right: -40vw; top: 72%; height: 270%; will-change: transform; }
+.anim .ground i { display: block; width: 100%; height: 100%; background: var(--peri); border-radius: 50% 50% 0 0 / 15vw 15vw 0 0; }
+.anim .bar { position: absolute; z-index: 8; left: 0; right: 0; top: 0; padding: 0 var(--pad); }
+.anim .id { margin-top: 16px; }
+.anim .tag { margin-right: 0; }
+.anim .big { position: absolute; z-index: 4; left: var(--pad); top: clamp(60px, 8.5vh, 92px); padding: 0; font-size: min(11.3vw, 20.5vh); will-change: transform; }
+.anim .ln { will-change: transform; }
+.anim .pw { position: absolute; z-index: 5; right: 6.5vw; bottom: 5.5vh; padding: 0; display: block; width: min(24vw, 37vh); will-change: transform; transform-origin: 50% 50%; }
+.anim .pf { width: 100%; border-width: 6px; box-shadow: 7px 9px 0 var(--ink); }
+.anim .intro-copy { position: absolute; z-index: 5; left: var(--pad); bottom: clamp(24px, 5.5vh, 52px); width: min(34vw, 560px); padding: 0; background: none; margin: 0; }
+.anim .intro-copy p { font-size: clamp(16px, 1.3vw, 21px); }
+.anim .statement { position: absolute; z-index: 4; left: 47vw; right: var(--pad); top: 50%; padding: 0; background: none; visibility: hidden; font-size: clamp(44px, min(5.6vw, 11vh), 96px); }
+.anim .sw { display: inline-block; opacity: 0.2; }
+.anim .note { position: absolute; z-index: 5; right: var(--pad); bottom: 9vh; padding: 0; background: none; opacity: 0; visibility: hidden; }
+.anim .note p { max-width: 14em; }
+.anim .close { position: absolute; z-index: 5; left: 47vw; top: 50%; width: min(700px, 48vw); padding: 0; background: none; opacity: 0; }
+.anim .close h2 { font-size: clamp(60px, min(8.2vw, 15vh), 130px); }
+.anim .lede { font-size: clamp(16px, 1.35vw, 21px); }
+.js .tx > span { transform: translateY(108%); transition: transform 1.1s var(--ease); }
+.js .l2 .tx > span { transition-delay: 0.1s; } .js .l3 .tx > span { transition-delay: 0.2s; }
+.js.go .tx > span { transform: none; }
+.js .key { opacity: 0; transform: translateY(-140%) rotate(18deg); transition: transform 1.3s cubic-bezier(0.34, 1.5, 0.64, 1) 0.7s, opacity 0.3s ease 0.7s; }
+.js.go .key { opacity: 1; transform: rotate(18deg); }
+.js .pf { opacity: 0; transform: translateY(34%) rotate(14deg) scale(0.72); transition: transform 1.3s cubic-bezier(0.34, 1.4, 0.64, 1) 0.45s, opacity 0.4s ease 0.45s; }
+.js.go .pf { opacity: 1; transform: rotate(4deg); }
+.js .ground i { transform: translateY(26%); transition: transform 1.4s var(--ease) 0.05s; } .js.go .ground i { transform: none; }
+.js .rv, .js .bar { opacity: 0; transition: opacity 0.9s ease 0.9s; } .js.go .rv, .js.go .bar { opacity: 1; }
+.noanimintro .tx > span, .noanimintro .key, .noanimintro .pf, .noanimintro .ground i { transition: none !important; }
+
+@media (max-width: 860px) {
+  .anim .id { font-size: 13px; max-width: 11em; }
+  .anim .big { top: 70px; font-size: min(20.6vw, 13svh); }
+  .anim .pw { --pww: min(60vw, 30svh); right: auto; left: 50%; margin-left: calc(var(--pww) / -2); bottom: 98px; width: var(--pww); }
+  .anim .intro-copy { left: var(--pad); right: var(--pad); width: auto; bottom: 22px; }
+  .anim .intro-copy p { display: none; }
+  .anim .intro-copy .row { margin-top: 0; }
+  .anim .ground { top: 79%; }
+  .anim .ground i { border-radius: 50% 50% 0 0 / 22vw 22vw 0 0; }
+  .anim .statement { left: var(--pad); right: var(--pad); top: auto; font-size: clamp(36px, 11vw, 52px); }
+  .anim .note { right: var(--pad); left: var(--pad); bottom: 22px; }
+  .anim .note p { max-width: none; font-size: 17px; }
+  .anim .close { left: var(--pad); right: var(--pad); width: auto; top: auto; }
+  .anim .close h2 { font-size: clamp(54px, 18vw, 80px); }
+  .anim .lede { font-size: 15.5px; margin-top: 8px; line-height: 1.4; }
+  .anim .towns { display: none; }
+  .anim .row { gap: 10px 16px; margin-top: 14px; }
+  .anim .cta { height: 50px; padding: 0 24px; font-size: 16px; }
+  .phone, .reach a { font-size: 17px; }
+  .reach { display: flex; flex-direction: column; gap: 6px; } .reach .sep { display: none; }
+  .anim .note { bottom: auto; }
+}
+@media (max-width: 860px) and (max-height: 700px) { .anim .lede { display: none; } .anim .pw { --pww: min(56vw, 21svh); bottom: 90px; } }
+@media (prefers-reduced-motion: reduce) { .js .tx > span, .js .key, .js .pf, .js .ground i, .js .rv, .js .bar { opacity: 1; transform: none; transition: none; } .js .key { transform: rotate(18deg); } .js .pf { transform: rotate(4deg); } }

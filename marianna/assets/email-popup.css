@@ -1,0 +1,186 @@
+/* Email popup + bottom fade (from the supashot demo's DM popup).
+   Per-site fonts come from --dm-display / --dm-font / --dm-accent (set in each site's styles.css). */
+:root {
+  --cutoff: 76%;
+  --fade-start: 38%;
+  --popup-top: 30%;
+  --slide-duration: 650ms;
+  --slide-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --dm-text: #e8e8e8;
+  --dm-muted: #9a9a9a;
+  --dm-border: rgba(255, 255, 255, 0.14);
+  --dm-bg: #0b0b0b;
+  --dm-fade: 0, 0, 0;
+  --dm-head: #fff;
+  --dm-cta-bg: #fff;
+  --dm-cta-text: #000;
+  --dm-cta-hover: #e6e6e6;
+}
+
+/* Fixed fade-to-black toward the bottom. Opacity is ramped by dm-popup.js with scroll,
+   so the hero is untouched at the top of the page. */
+.dm-fade {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+  opacity: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(var(--dm-fade), 0) 0%,
+    rgba(var(--dm-fade), 0) var(--fade-start),
+    rgba(var(--dm-fade), 0.18) calc(var(--fade-start) + (var(--cutoff) - var(--fade-start)) * 0.35),
+    rgba(var(--dm-fade), 0.55) calc(var(--fade-start) + (var(--cutoff) - var(--fade-start)) * 0.7),
+    rgba(var(--dm-fade), 0.85) calc(var(--fade-start) + (var(--cutoff) - var(--fade-start)) * 0.9),
+    rgb(var(--dm-fade)) var(--cutoff),
+    rgb(var(--dm-fade)) 100%
+  );
+}
+
+/* Bottom-sheet popup: tall sheet whose top edge is at --popup-top */
+.dm-sheet-wrap {
+  position: fixed;
+  left: 0; right: 0;
+  top: var(--popup-top);
+  bottom: 0;
+  z-index: 910;
+  display: flex;
+  justify-content: center;
+  padding: 0 8px calc(8px + env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+.dm-sheet {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 560px;
+  height: 100%;
+  background: var(--dm-bg);
+  color: var(--dm-text);
+  border: 1px solid var(--dm-border);
+  border-radius: 24px;
+  padding: 28px 22px 28px;
+  box-shadow: 0 -10px 60px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(255, 255, 255, 0.02) inset, 0 30px 80px rgba(0, 0, 0, 0.8);
+  transform: translateY(calc(100% + 48px));
+  opacity: 0;
+  transition: transform var(--slide-duration) var(--slide-easing), opacity calc(var(--slide-duration) * 0.7) ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: var(--dm-font, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+.dm-sheet *, .dm-sheet *::before, .dm-sheet *::after { box-sizing: border-box; }
+.dm-sheet.visible { transform: translateY(0); opacity: 1; }
+.dm-sheet:not(.visible) { visibility: hidden; transition: transform var(--slide-duration) var(--slide-easing), opacity calc(var(--slide-duration) * 0.7) ease, visibility 0s linear var(--slide-duration); }
+
+.dm-sheet-inner {
+  width: 100%;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dm-sheet h2 {
+  font-family: var(--dm-display, var(--dm-font, system-ui, sans-serif));
+  font-size: clamp(28px, 7.5vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 12px 0;
+  color: var(--dm-head);
+  letter-spacing: -0.02em;
+  text-transform: none;
+  font-stretch: normal;
+}
+.dm-sheet p.dm-sub {
+  font-family: var(--dm-accent, var(--dm-font, system-ui, sans-serif));
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 0 0 28px;
+  color: var(--dm-muted);
+}
+.dm-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: 14px;
+  background: var(--dm-cta-bg);
+  color: var(--dm-cta-text);
+  font-family: var(--dm-font, system-ui, sans-serif);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 150ms ease, background 150ms ease;
+}
+.dm-cta:hover { background: var(--dm-cta-hover); }
+.dm-cta:active { transform: scale(0.98); }
+.dm-cta svg { width: 18px; height: 18px; flex: none; }
+
+.dm-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 36px; height: 36px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  border: 1px solid var(--dm-border);
+  background: transparent;
+  color: #cfcfcf;
+  font-family: var(--dm-font, system-ui, sans-serif);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.dm-close:hover { background: rgba(255, 255, 255, 0.08); }
+
+.dm-sheet .dm-close:focus-visible,
+.dm-sheet .dm-cta:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.85);
+  outline-offset: 3px;
+}
+
+/* Desktop / laptop: wide sheet */
+@media (min-width: 768px) {
+  .dm-sheet-wrap { padding: 0 24px 16px; }
+  .dm-sheet {
+    max-width: 1240px;
+    border-radius: 32px;
+    padding: 40px 48px;
+  }
+  .dm-sheet-inner { max-width: 960px; }
+  .dm-sheet h2 { font-size: clamp(36px, 4vw, 52px); margin: 0 0 16px 0; }
+  .dm-sheet p.dm-sub { font-size: 22px; margin: 0 0 36px; }
+  .dm-cta { width: auto; min-width: 380px; font-size: 22px; padding: 20px 40px; border-radius: 18px; gap: 12px; }
+  .dm-cta svg { width: 22px; height: 22px; }
+  .dm-close { top: 22px; right: 22px; width: 46px; height: 46px; font-size: 28px; }
+}
+
+/* Scroll lock while the popup is open */
+/* (The proto's global scrollbar-gutter is replaced by a lock-time padding in dm-popup.js,
+   so the demos' heroes keep their full width.) */
+html.locked { overflow: hidden; overscroll-behavior: none; }
+html.locked body { overscroll-behavior: none; touch-action: none; }
+
+/* Sites with a custom cursor (e.g. a lens with cursor:none): while the popup is open,
+   hide the custom cursor and bring back the normal one so the sheet stays usable. */
+html.dm-open.lens-live, html.dm-open.lens-live * { cursor: auto !important; }
+html.dm-open.lens-live .dm-close, html.dm-open.lens-live .dm-cta { cursor: pointer !important; }
+html.dm-open .glass--cursor { opacity: 0 !important; visibility: hidden !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dm-sheet, .dm-sheet:not(.visible) { transition-duration: 1ms; transition-delay: 0s; }
+}
+
+.dm-sheet p.dm-addr { margin: 14px 0 0; font-size: 15px; color: var(--dm-muted); letter-spacing: 0.01em; }
+.dm-sheet p.dm-fine { margin: 26px 0 0; font-size: 13px; color: var(--dm-muted); opacity: 0.8; }

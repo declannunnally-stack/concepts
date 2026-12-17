@@ -1,0 +1,79 @@
+/* Dogs World Grooming concept. Structure after Dirty Dog Beauty Club (dirtydogbeautyclub.com, Awwwards Honorable Mention):
+   a full-bleed photograph with a big headline low on the left, then a wavy band of flat colour rises over it and carries a
+   centred statement. The colour is the red of the Dalmatian's own collar; the photographs are the shop's own.
+   Type: Archivo + Figtree + DM Mono (OFL-1.1). */
+@font-face { font-family: "Archivo"; src: url("/concepts/dogsworld/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url("/concepts/dogsworld/assets/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
+:root { --red: #e8503a; --ink: #1b1412; --white: #ffffff; --bar: 36px; --pad: clamp(16px, 2.4vw, 36px);
+  --display: "Archivo", system-ui, sans-serif; --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; --mono: var(--sans);
+  --dm-display: var(--display); --dm-font: var(--sans); --dm-accent: var(--sans);
+  --dm-bg: #e8503a; --dm-fade: 232, 80, 58; --dm-text: #1b1412; --dm-muted: #5a2a22; --dm-border: rgba(27, 20, 18, 0.35);
+  --dm-cta-bg: #1b1412; --dm-cta-text: #ffffff; --dm-cta-hover: #3a2a26; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--red); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--red); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; } img { display: block; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.concept { margin: 0; height: var(--bar); display: grid; place-items: center; padding: 0 var(--pad); text-align: center; font-size: 12.5px; background: var(--ink); color: #fff; line-height: 1.2; font-weight: 600; }
+.track { position: relative; height: 330vh; }
+.stage { position: sticky; top: 0; height: calc(100vh - var(--bar)); height: calc(100svh - var(--bar)); min-height: 620px; overflow: hidden; background: var(--ink); color: var(--white); }
+.photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; }
+.scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(20, 10, 8, 0.78) 0%, rgba(20, 10, 8, 0.38) 34%, rgba(20, 10, 8, 0) 60%), linear-gradient(to bottom, rgba(20, 10, 8, 0.45), rgba(20, 10, 8, 0) 18%); }
+
+.bar { position: absolute; z-index: 6; left: 0; right: 0; top: 0; display: flex; justify-content: space-between; align-items: center; padding: 16px var(--pad) 0; }
+.brand { font-family: var(--display); font-weight: 800; font-size: clamp(17px, 1.6vw, 22px); letter-spacing: -0.01em; } .brand span { font-weight: 500; }
+.pill { display: inline-block; padding: 11px 20px; border-radius: 999px; background: var(--white); color: var(--ink); font-weight: 800; font-size: 15px; transition: background 0.2s; } .pill:hover { background: #ffd9d1; }
+
+.head { position: absolute; z-index: 3; left: var(--pad); bottom: clamp(54px, 9vh, 90px); max-width: min(1000px, 86vw); }
+h1 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(48px, min(9vw, 15vh), 150px); line-height: 0.92; letter-spacing: -0.035em; text-wrap: balance; }
+.sub { margin: clamp(12px, 2vh, 22px) 0 0; max-width: 560px; font-weight: 500; font-size: clamp(15px, 1.3vw, 19px); line-height: 1.45; }
+
+.wave { position: absolute; z-index: 4; left: 0; right: 0; top: 100%; }
+.wave svg { display: block; width: 100%; height: 22vh; margin-bottom: -1px; } .wave path { fill: var(--red); }
+.wave .fill { height: 100vh; height: 100svh; background: var(--red); }
+.mid { position: absolute; z-index: 5; left: 50%; top: 30%; width: min(760px, 88vw); transform: translateX(-50%); text-align: center; color: var(--ink); opacity: 0; }
+.mid h2 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(34px, min(5vw, 8.4vh), 76px); line-height: 0.98; letter-spacing: -0.03em; text-wrap: balance; }
+.mid p { margin: clamp(12px, 2vh, 20px) auto 0; max-width: 560px; font-weight: 500; font-size: clamp(15px, 1.25vw, 18px); line-height: 1.5; }
+
+.card { position: absolute; z-index: 5; margin: 0; width: clamp(140px, 16vw, 250px); left: 50%; top: 50%; translate: -50% -50%; rotate: var(--r, 0deg); border-radius: 22px; overflow: hidden; border: 5px solid var(--white); box-shadow: 0 18px 40px rgba(60, 20, 10, 0.35); background: #fff; }
+.card img { width: 100%; height: auto; }
+.a { --r: -6deg; left: 12%; top: 150%; } .b { --r: 5deg; left: 88%; top: 160%; }
+
+.fin { position: absolute; z-index: 5; left: 0; right: 0; bottom: clamp(52px, 9vh, 88px); text-align: center; color: var(--ink); opacity: 0; padding: 0 var(--pad); }
+.kind { margin: 0; font-family: var(--mono); font-weight: 600; font-size: 12.5px;   }
+.big { display: inline-block; margin-top: 4px; font-family: var(--display); font-weight: 800; font-size: clamp(46px, min(9vw, 14vh), 140px); line-height: 1; letter-spacing: -0.035em; } .big:hover { color: #fff; }
+
+.foot { position: absolute; z-index: 7; left: var(--pad); right: var(--pad); bottom: 14px; margin: 0; display: flex; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; font-family: var(--mono); font-weight: 600; font-size: 12px;   color: #fff; }
+.below { height: 100vh; background: var(--red); }
+
+@supports (animation-timeline: scroll()) {
+  .head { animation: headout linear both; animation-timeline: scroll(root); animation-range: 20vh 90vh; }
+  .photo { animation: zoom linear both; animation-timeline: scroll(root); animation-range: 0vh 120vh; }
+  .wave { animation: rise linear both; animation-timeline: scroll(root); animation-range: 25vh 135vh; }
+  .bar .brand, .foot { animation: ink linear both; animation-timeline: scroll(root); animation-range: 110vh 140vh; }
+  .mid { animation: midin linear both; animation-timeline: scroll(root); animation-range: 105vh 145vh; }
+  .a { animation: ca linear both; animation-timeline: scroll(root); animation-range: 120vh 215vh; }
+  .b { animation: cb linear both; animation-timeline: scroll(root); animation-range: 130vh 225vh; }
+  .fin { animation: finin linear both; animation-timeline: scroll(root); animation-range: 190vh 225vh; }
+  @keyframes headout { 0% { opacity: 1; translate: 0 0; } 60% { opacity: 1; } 100% { opacity: 0; translate: 0 -6svh; } }
+  @keyframes zoom { from { scale: 1; } to { scale: 1.12; } }
+  @keyframes rise { from { translate: 0 0; } to { translate: 0 calc(-100% + 2px); } }
+  @keyframes ink { from { color: inherit; } to { color: #1b1412; } }
+  @keyframes midin { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+  @keyframes ca { from { left: 12%; top: 150%; rotate: -9deg; } to { left: 12%; top: 60%; rotate: -6deg; } }
+  @keyframes cb { from { left: 88%; top: 160%; rotate: 8deg; } to { left: 88%; top: 58%; rotate: 5deg; } }
+  @keyframes finin { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+}
+.js .rv { opacity: 0; transition: opacity 0.9s ease 0.3s; } .js.go .rv { opacity: 1; }
+@media (max-width: 860px) {
+  .brand span { display: none; } .pill { padding: 10px 16px; font-size: 14px; }
+  h1 { font-size: clamp(46px, 14vw, 72px); } .sub { font-size: 15px; }
+  .photo { object-position: 50% 24%; }
+  .card { width: 38vw; border-width: 4px; border-radius: 16px; }
+  .mid { top: 15%; }
+  @keyframes ca { from { left: 26%; top: 150%; rotate: -9deg; } to { left: 27%; top: 67%; rotate: -6deg; } }
+  @keyframes cb { from { left: 74%; top: 160%; rotate: 8deg; } to { left: 73%; top: 64%; rotate: 5deg; } }
+  .kind { font-size: 10.5px; } .fin { bottom: 58px; } .foot { font-size: 10.5px; } .foot .hrs { display: none; }
+}
+@media (max-height: 760px) and (min-width: 861px) { .sub { display: none; } }
+@media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transition: none; } .head, .photo, .wave, .bar .brand, .foot, .mid, .card, .fin { animation: none !important; } }

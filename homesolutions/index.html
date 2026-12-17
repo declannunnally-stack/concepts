@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Home Solutions Contracting Corp., NYC: a website concept</title>
+  <meta name="description" content="A concept website for Home Solutions Contracting Corp. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#e4571b" />
+  <link rel="icon" href="/concepts/homesolutions/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/homesolutions/assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/homesolutions/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="/concepts/homesolutions/assets/img/weld.jpg" />
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="/concepts/homesolutions/assets/email-popup.css" />
+  <link rel="stylesheet" href="/concepts/homesolutions/styles.css" />
+</head>
+<body data-biz="Home Solutions Contracting Corp.">
+  <p class="concept">A concept for Home Solutions Contracting Corp., not their official site.</p>
+
+  <div class="top" data-dm-hero>
+    <a class="strip" href="tel:+17189133857">Free estimates &middot; Available 24/7 &middot; Call 1-718-913-3857 <span aria-hidden="true">&rarr;</span></a>
+
+    <header class="head">
+      <nav class="nav nav--l" aria-label="Primary">
+        <a href="#top">Services</a><a href="#top">Areas</a>
+      </nav>
+      <a class="brand" href="#top" aria-label="Home Solutions Contracting Corp."><span class="mark" aria-hidden="true">H</span><span class="word">Home Solutions<small>Contracting Corp.</small></span></a>
+      <nav class="nav nav--r" aria-label="Contact">
+        <a href="mailto:Homesolutioscontractingcorp@gmail.com?subject=Free%20estimate">Free estimate</a><a class="call" href="tel:+17189133857">Call now</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="slides" aria-hidden="true">
+          <img class="slide on" src="/concepts/homesolutions/assets/img/weld.jpg" width="1400" height="787" alt="" fetchpriority="high" />
+          <img class="slide" src="/concepts/homesolutions/assets/img/lumber.jpg" width="1400" height="933" alt="" />
+        </div>
+        <div class="shade" aria-hidden="true"></div>
+
+        <div class="center">
+          <h1 id="hero-title"><span class="ln"><span>Doing the job right</span></span><span class="ln"><span>the first time.</span></span></h1>
+        </div>
+        <div class="row rv">
+          <p>Remodeling, carpentry, electrical, plumbing, painting, concrete and more for homes across all five boroughs, New Jersey and Connecticut.</p>
+          <a class="more" href="tel:+17189133857">Call 1-718-913-3857</a>
+        </div>
+
+        <div class="chapters rv" role="tablist" aria-label="Their work">
+          <button type="button" role="tab" aria-selected="true" class="on"><i></i><span>On the job</span></button>
+          <button type="button" role="tab" aria-selected="false"><i></i><span>Framing &amp; carpentry</span></button>
+        </div>
+      </section>
+
+      <ul class="stats rv" aria-label="From their site">
+        <li><b>19</b><span>years affiliated with the NYC District Council of Carpenters</span></li>
+        <li><b>5</b><span>boroughs served, plus NJ and CT</span></li>
+        <li><b>24/7</b><span>available</span></li>
+        <li><b>Free</b><span>estimates</span></li>
+      </ul>
+    </main>
+  </div>
+
+  <div class="below" aria-hidden="true"></div>
+
+  <script src="/concepts/homesolutions/main.js" defer></script>
+  <script>
+    (function () {
+      var slides = document.querySelectorAll(".slide"), tabs = document.querySelectorAll(".chapters button"), cur = 0, timer;
+      function show(n) {
+        cur = n;
+        slides.forEach(function (s, i) { s.classList.toggle("on", i === n); });
+        tabs.forEach(function (t, i) { t.classList.remove("on"); t.setAttribute("aria-selected", i === n); });
+        void tabs[0].offsetWidth;
+        tabs[n].classList.add("on");
+      }
+      function start() { clearInterval(timer); if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(function () { show((cur + 1) % slides.length); }, 6000); }
+      tabs.forEach(function (t, i) { t.addEventListener("click", function () { show(i); start(); }); });
+      start();
+    })();
+  </script>
+  <script src="/concepts/homesolutions/assets/email-popup.js" defer></script>
+  <script src="/concepts/homesolutions/cursor.js" defer></script>
+</body>
+</html>
