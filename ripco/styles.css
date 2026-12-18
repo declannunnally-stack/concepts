@@ -2,18 +2,18 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "DM Sans"; src: url("/concepts/ripco/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 :root {
-  --bg: #091d35;
+  --bg: #0f2545;
   --ink: #ffffff;
   --muted: #c6d0de;
-  --accent: #dc3232;
+  --accent: #e0404a;
   --accent-ink: #ffffff;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #091d35;
+  --form-ink: #0f2545;
   --input-bg: #f3f5f9;
   --input-ink: #091d35;
   --input-line: #d0d6e2;
-  --btn-bg: #dc3232;
+  --btn-bg: #e0404a;
   --btn-ink: #ffffff;
   --radius: 6px;
   --input-radius: 4px;

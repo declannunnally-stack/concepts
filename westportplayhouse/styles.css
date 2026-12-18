@@ -1,28 +1,28 @@
 /* Automation concept (reusable). Branded per prospect through the variables in :root, which make.py writes from configs/<slug>.json.
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
-@font-face { font-family: "Playfair Display"; src: url("/concepts/westportplayhouse/fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow Condensed"; src: url("/concepts/westportplayhouse/fonts/barlow-condensed-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "Figtree"; src: url("/concepts/westportplayhouse/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #17383d;
+  --bg: #1b1b1b;
   --ink: #ffffff;
-  --muted: #cfe2e0;
-  --accent: #f0795a;
-  --accent-ink: #2e0f07;
+  --muted: #d8d4d0;
+  --accent: #d84a24;
+  --accent-ink: #ffffff;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #17383d;
-  --input-bg: #f2f7f6;
+  --form-ink: #1b1b1b;
+  --input-bg: #f5f3f1;
   --input-ink: #17383d;
-  --input-line: #cfdedc;
-  --btn-bg: #f0795a;
-  --btn-ink: #2e0f07;
+  --input-line: #d9d5d0;
+  --btn-bg: #d84a24;
+  --btn-ink: #ffffff;
   --radius: 6px;
   --input-radius: 4px;
   --btn-radius: 4px;
-  --display: "Playfair Display", Georgia, serif;
+  --display: "Barlow Condensed", Arial, sans-serif;
   --body: "Figtree", Arial, sans-serif;
   --dw: 700;
-  --dcase: none;
+  --dcase: uppercase;
   --bar: 36px; --pad: clamp(18px, 3vw, 44px);
   --ease: cubic-bezier(0.22, 0.8, 0.2, 1);
 }

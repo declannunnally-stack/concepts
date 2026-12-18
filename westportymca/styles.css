@@ -2,19 +2,19 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "Figtree"; src: url("/concepts/westportymca/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #1f5e99;
+  --bg: #7b2a86;
   --ink: #ffffff;
-  --muted: #e6e6f2;
-  --accent: #9bca3e;
-  --accent-ink: #1a2a05;
+  --muted: #ecd9f0;
+  --accent: #29a9e8;
+  --accent-ink: #04243a;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #122f4d;
-  --input-bg: #f5f6fa;
+  --form-ink: #3a1340;
+  --input-bg: #f8f1fa;
   --input-ink: #122f4d;
-  --input-line: #d3d6e4;
-  --btn-bg: #9bca3e;
-  --btn-ink: #1a2a05;
+  --input-line: #e2cfe8;
+  --btn-bg: #29a9e8;
+  --btn-ink: #04243a;
   --radius: 14px;
   --input-radius: 8px;
   --btn-radius: 999px;

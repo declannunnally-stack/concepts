@@ -2,19 +2,19 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "Figtree"; src: url("/concepts/newcanaanymca/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #2f4a7a;
+  --bg: #0b6ea8;
   --ink: #ffffff;
-  --muted: #e6e6f2;
-  --accent: #bd2426;
-  --accent-ink: #ffffff;
+  --muted: #d6e8f3;
+  --accent: #17b3a3;
+  --accent-ink: #04201d;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #1b2b4a;
-  --input-bg: #f5f6fa;
+  --form-ink: #0a3350;
+  --input-bg: #f0f7fb;
   --input-ink: #1b2b4a;
-  --input-line: #d3d6e4;
-  --btn-bg: #bd2426;
-  --btn-ink: #ffffff;
+  --input-line: #c9dde8;
+  --btn-bg: #17b3a3;
+  --btn-ink: #04201d;
   --radius: 14px;
   --input-radius: 8px;
   --btn-radius: 999px;
