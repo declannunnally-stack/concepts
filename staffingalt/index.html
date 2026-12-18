@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Staffing Alternatives: an automation concept</title>
+  <meta name="description" content="A concept for Staffing Alternatives: every staffing request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#ff5e14" />
+  <link rel="icon" href="/concepts/staffingalt/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/staffingalt/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/staffingalt/styles.css" />
+</head>
+<body data-biz="Staffing Alternatives">
+  <p class="concept">A concept for Staffing Alternatives, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Staffing Alternatives</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Staffing%20Alternatives">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every staffing request gets a confirmation in minutes and goes to the branch nearest the job.</h1>
+      <p class="lede">Roles, headcount and start date are captured once, and applicants answer a short pre-screen instead of filling branch inboxes.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request staff</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Contact name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld wide"><label for="f1">Roles and headcount</label><input id="f1" type="text" value="4 warehouse associates" /></div>
+          <div class="fld wide"><label for="f2">Type of work</label><select id="f2"><option selected>Temporary</option><option>Temp-to-hire</option><option>Direct hire</option></select></div>
+          <div class="fld wide"><label for="f3">Start date</label><input id="f3" type="text" value="Jan 11" /></div>
+        </div>
+        <button type="submit" class="send" id="send">Send my request</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">S</span><div><p class="bn"><b>Staffing Alternatives</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">S</span><b>Staffing Alternatives</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Staffing Alternatives</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Call with your branch</p>
+        <p class="who">Staffing Alternatives</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Routed to the nearest branch</b>Each request goes to the branch closest to the job.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Confirmation in minutes</b>By text or email, so you know it was received.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>An applicant pre-screen</b>Applicants answer a short pre-screen, so branch inboxes stay clear.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Staffing Alternatives", "replyLine": "Your request for {f1}, starting {f3}, is confirmed and on its way to the nearest branch. Pick a time for a quick call:", "slots": ["Mon 9:30 AM", "Tue 1:00 PM", "Thu 10:00 AM"], "submit": "Send my request"};</script>
+  <script src="/concepts/staffingalt/gsap.min.js"></script>
+  <script src="/concepts/staffingalt/app.js"></script>
+  <script src="/concepts/staffingalt/cursor.js" defer></script>
+</body>
+</html>
