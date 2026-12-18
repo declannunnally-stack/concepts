@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Baldwin School: an automation concept</title>
+  <meta name="description" content="A concept for The Baldwin School: every visit request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#14305c" />
+  <link rel="icon" href="/concepts/baldwinschool/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/baldwinschool/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/baldwinschool/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/baldwinschool/styles.css" />
+</head>
+<body data-biz="The Baldwin School">
+  <p class="concept">A concept for The Baldwin School, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">The Baldwin School</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20The%20Baldwin%20School">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every request for information gets visit dates and a gentle follow-up.</h1>
+      <p class="lede">Families ask about Pre-K through Upper School. Each request gets an instant reply with the next visit dates and a booking link, a reminder before the visit, a thank-you with next steps, and a check-in afterward.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request information</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">I am asking about</label><select id="f2"><option selected>Pre-K and Kindergarten</option><option>Lower School</option><option>Middle School</option><option>Upper School</option><option>Relocating Families</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request information</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">B</span><div><p class="bn"><b>The Baldwin School</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">B</span><b>The Baldwin School</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> The Baldwin School</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">School visit</p>
+        <p class="who">The Baldwin School</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder before the visit</b>A note the day before with where to park and who to ask for.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Thank-you with next steps</b>After the visit, what to do next.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Gentle check-in</b>Families who visited but have not applied hear from the team.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "The Baldwin School", "replyLine": "Here are the next visit dates. Pick one:", "slots": ["Tue 9:00 AM", "Thu 10:30 AM", "Fri 1:00 PM"], "submit": "Request information", "route": {"field": 2, "replies": {"Pre-K and Kindergarten": "Here are the next visit dates for Pre-K and Kindergarten. Pick one:", "Lower School": "Here are the next visit dates for Lower School. Pick one:", "Middle School": "Here are the next visit dates for Middle School. Pick one:", "Upper School": "Here are the next visit dates for Upper School. Pick one:", "Relocating Families": "Here are the next visit dates for Relocating Families. Pick one:"}, "cals": {"Pre-K and Kindergarten": "Pre-K and Kindergarten visit", "Lower School": "Lower School visit", "Middle School": "Middle School visit", "Upper School": "Upper School visit", "Relocating Families": "Relocating Families visit"}}};</script>
+  <script src="/concepts/baldwinschool/gsap.min.js"></script>
+  <script src="/concepts/baldwinschool/app.js"></script>
+  <script src="/concepts/baldwinschool/cursor.js" defer></script>
+</body>
+</html>
