@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>DCR Companies: an automation concept</title>
+  <meta name="description" content="A concept for DCR Companies: every estimate request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="/concepts/dcr/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/dcr/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/dcr/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/dcr/styles.css" />
+</head>
+<body data-biz="DCR Companies">
+  <p class="concept">A concept for DCR Companies, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">DCR Companies</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20DCR%20Companies">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every estimate request gets an answer in a minute, and a site visit on the calendar.</h1>
+      <p class="lede">A property manager or homeowner asks for an estimate. An instant text and email goes back with times to pick for a site visit.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request an estimate</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Property address</label><input id="f2" type="text" value="Metuchen, NJ" /></div>
+          <div class="fld wide"><label for="f3">Service</label><select id="f3"><option selected>Asphalt paving</option><option>Concrete</option><option>Drainage and catch basins</option><option>Excavation</option><option>Retaining walls</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request estimate</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">D</span><div><p class="bn"><b>DCR Companies</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">D</span><b>DCR Companies</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> DCR Companies</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Site visit</p>
+        <p class="who">DCR Companies</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Estimate follow-up</b>A friendly nudge goes out if an estimate has not been answered.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Reviews after the job</b>When the work is done, a review request goes out with a one-tap link.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with times for a site visit.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "DCR Companies", "replyLine": "Your estimate request is in. Pick a time for a site visit:", "slots": ["Tue 8:30 AM", "Wed 1:00 PM", "Thu 10:30 AM"], "submit": "Request estimate"};</script>
+  <script src="/concepts/dcr/gsap.min.js"></script>
+  <script src="/concepts/dcr/app.js"></script>
+  <script src="/concepts/dcr/cursor.js" defer></script>
+</body>
+</html>
