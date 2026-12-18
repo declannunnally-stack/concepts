@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>New Canaan YMCA: an automation concept</title>
+  <meta name="description" content="A concept for New Canaan YMCA: every program sign-up gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2f4a7a" />
+  <link rel="icon" href="/concepts/newcanaanymca/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/newcanaanymca/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/newcanaanymca/styles.css" />
+</head>
+<body data-biz="New Canaan YMCA">
+  <p class="concept">A concept for New Canaan YMCA, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">New Canaan YMCA</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20New%20Canaan%20YMCA">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every camp and swim sign-up gets a confirmation, a reminder and a renewal note.</h1>
+      <p class="lede">Families sign up for camp, swim, diving, gymnastics or a birthday party. Each one gets an instant confirmation, a reminder before the first day, and a renewal note at the end of the season.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Sign up for a program</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Interested in</label><select id="f2"><option selected>Camp Mini</option><option>Camp Y-Ki</option><option>Summer Camp</option><option>Swim Lessons</option><option>Caimans Swim Team</option><option>Whirlwind Diving Team</option><option>Bouncing Bears Gymnastics</option><option>Birthday Parties</option><option>Membership</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Sign me up</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">N</span><div><p class="bn"><b>New Canaan YMCA</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">N</span><b>New Canaan YMCA</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> New Canaan YMCA</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Tour the Y</p>
+        <p class="who">New Canaan YMCA</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder before the first session</b>A note before the first day with what to bring.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Renewal nudge</b>At the end of each session, families hear about the next one first.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>New-family tour reply</b>Anyone who asks about membership gets a tour time right away.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "New Canaan YMCA", "replyLine": "You are on the list. Pick a time to tour the Y or talk it through:", "slots": ["Mon 4:30 PM", "Wed 5:00 PM", "Sat 9:30 AM"], "submit": "Sign me up", "route": {"field": 2, "replies": {"Camp Mini": "Your Camp Mini sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Camp Y-Ki": "Your Camp Y-Ki sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Summer Camp": "Your Summer Camp sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Swim Lessons": "Your Swim Lessons sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Caimans Swim Team": "Your Caimans Swim Team sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Whirlwind Diving Team": "Your Whirlwind Diving Team sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Bouncing Bears Gymnastics": "Your Bouncing Bears Gymnastics sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Birthday Parties": "Your Birthday Parties sign-up is confirmed. Pick a time to tour the Y or talk it through:", "Membership": "Your Membership sign-up is confirmed. Pick a time to tour the Y or talk it through:"}, "cals": {"Camp Mini": "Camp Mini welcome visit", "Camp Y-Ki": "Camp Y-Ki welcome visit", "Summer Camp": "Summer Camp welcome visit", "Swim Lessons": "Swim Lessons welcome visit", "Caimans Swim Team": "Caimans Swim Team welcome visit", "Whirlwind Diving Team": "Whirlwind Diving Team welcome visit", "Bouncing Bears Gymnastics": "Bouncing Bears Gymnastics welcome visit", "Birthday Parties": "Birthday Parties welcome visit", "Membership": "Membership welcome visit"}}};</script>
+  <script src="/concepts/newcanaanymca/gsap.min.js"></script>
+  <script src="/concepts/newcanaanymca/app.js"></script>
+  <script src="/concepts/newcanaanymca/cursor.js" defer></script>
+</body>
+</html>
