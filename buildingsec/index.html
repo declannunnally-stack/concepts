@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Building Security Services: an automation concept</title>
+  <meta name="description" content="A concept for Building Security Services: every quote request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#12274a" />
+  <link rel="icon" href="/concepts/buildingsec/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/buildingsec/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/buildingsec/styles.css" />
+</head>
+<body data-biz="Building Security Services">
+  <p class="concept">A concept for Building Security Services, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Building Security Services</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Building%20Security%20Services">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>A security quote request is routed by service and office, and answered within a minute.</h1>
+      <p class="lede">The form asks for the office and the service. The reply names the right team and offers times for a site visit.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request a free quote</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld"><label for="f2">Office</label><select id="f2"><option selected>New Jersey</option><option>New York City</option></select></div>
+          <div class="fld"><label for="f3">Service</label><select id="f3"><option selected>Unarmed Guards</option><option>Concierge / Doorman</option><option>Site Patrol</option><option>Armed Guards</option><option>Access Control</option><option>Video Surveillance &amp; Cameras</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request a free quote</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">B</span><div><p class="bn"><b>Building Security Services</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">B</span><b>Building Security Services</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Building Security Services</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Site visit</p>
+        <p class="who">Building Security Services</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Follow-up on open quotes</b>A quote request with no answer gets a friendly follow-up.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Routed by office</b>New Jersey and New York City requests go to their own offices.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with site visit times.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Building Security Services", "replyLine": "Pick a time for a site visit:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 3:30 PM"], "submit": "Request a free quote", "route": {"field": 3, "replies": {"Unarmed Guards": "Your unarmed guards request went to our {f2} team. Pick a time for a site visit:", "Concierge / Doorman": "Your concierge / doorman request went to our {f2} team. Pick a time for a site visit:", "Site Patrol": "Your site patrol request went to our {f2} team. Pick a time for a site visit:", "Armed Guards": "Your armed guards request went to our {f2} team. Pick a time for a site visit:", "Access Control": "Your access control request went to our {f2} team. Pick a time for a site visit:", "Video Surveillance & Cameras": "Your video surveillance & cameras request went to our {f2} team. Pick a time for a site visit:"}, "cals": {"Unarmed Guards": "Site visit: unarmed guards", "Concierge / Doorman": "Site visit: concierge / doorman", "Site Patrol": "Site visit: site patrol", "Armed Guards": "Site visit: armed guards", "Access Control": "Site visit: access control", "Video Surveillance & Cameras": "Site visit: video surveillance & cameras"}}};</script>
+  <script src="/concepts/buildingsec/gsap.min.js"></script>
+  <script src="/concepts/buildingsec/app.js"></script>
+  <script src="/concepts/buildingsec/cursor.js" defer></script>
+</body>
+</html>

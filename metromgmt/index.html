@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Metro Management Development: an automation concept</title>
+  <meta name="description" content="A concept for Metro Management Development: every proposal request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#003e53" />
+  <link rel="icon" href="/concepts/metromgmt/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/metromgmt/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/metromgmt/styles.css" />
+</head>
+<body data-biz="Metro Management Development">
+  <p class="concept">A concept for Metro Management Development, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Metro Management</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Metro%20Management%20Development">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>A proposal request goes to the right Metro team and is acknowledged within a minute.</h1>
+      <p class="lede">Each request is sorted by the service chosen, answered at once, and a call with that team is set up on the spot.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request a proposal</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Service requested</label><select id="f2"><option>Residential Management Services (Condo/Coop/Condop)</option><option selected>Mitchell-Lama Management</option><option>Commercial Management</option><option>Apartment/Rental Management</option><option>Capital Project Management</option><option>Brokerage Services</option><option>Energy Services</option><option>Insurance &amp; Risk Management</option><option>Procurement</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request a proposal</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">M</span><div><p class="bn"><b>Metro Management Development</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">M</span><b>Metro Management Development</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Metro Management Development</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Proposal call</p>
+        <p class="who">Metro Management Development</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Follow-up if there is no reply</b>A request that goes unanswered gets a friendly follow-up.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Details gathered up front</b>The first reply asks for the property name and type, so the call starts prepared.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with the same call times.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Metro Management Development", "replyLine": "Pick a time for a call:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 3:30 PM"], "submit": "Request a proposal", "route": {"field": 2, "replies": {"Residential Management Services (Condo/Coop/Condop)": "Your request went to our residential management team. Pick a time for a call:", "Mitchell-Lama Management": "Your request went to our Mitchell-Lama management team. Pick a time for a call:", "Commercial Management": "Your request went to our commercial management team. Pick a time for a call:", "Apartment/Rental Management": "Your request went to our apartment and rental management team. Pick a time for a call:", "Capital Project Management": "Your request went to our capital project management team. Pick a time for a call:", "Brokerage Services": "Your request went to our brokerage team. Pick a time for a call:", "Energy Services": "Your request went to our energy services team. Pick a time for a call:", "Insurance & Risk Management": "Your request went to our insurance and risk management team. Pick a time for a call:", "Procurement": "Your request went to our procurement team. Pick a time for a call:"}, "cals": {"Residential Management Services (Condo/Coop/Condop)": "Proposal call: residential management", "Mitchell-Lama Management": "Proposal call: Mitchell-Lama management", "Commercial Management": "Proposal call: commercial management", "Apartment/Rental Management": "Proposal call: apartment and rental management", "Capital Project Management": "Proposal call: capital project management", "Brokerage Services": "Proposal call: brokerage", "Energy Services": "Proposal call: energy services", "Insurance & Risk Management": "Proposal call: insurance and risk management", "Procurement": "Proposal call: procurement"}}};</script>
+  <script src="/concepts/metromgmt/gsap.min.js"></script>
+  <script src="/concepts/metromgmt/app.js"></script>
+  <script src="/concepts/metromgmt/cursor.js" defer></script>
+</body>
+</html>

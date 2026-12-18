@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>T.U.C.S Cleaning Service: an automation concept</title>
+  <meta name="description" content="A concept for T.U.C.S Cleaning Service: every quote request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#112c5e" />
+  <link rel="icon" href="/concepts/tucs/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/tucs/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/tucs/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/tucs/styles.css" />
+</head>
+<body data-biz="T.U.C.S Cleaning Service">
+  <p class="concept">A concept for T.U.C.S Cleaning Service, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">T.U.C.S Cleaning</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20T.U.C.S%20Cleaning%20Service">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>A free-quote request is qualified in a minute and a walkthrough lands on the calendar.</h1>
+      <p class="lede">The form asks for the facility type and size. The reply comes right away with the next question and times to pick for a free walkthrough.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Get a free quote</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld"><label for="f2">Size (sq ft)</label><input id="f2" type="text" value="12,000" /></div>
+          <div class="fld"><label for="f3">Facility type</label><select id="f3"><option>Commercial Real Estate</option><option>Multi-Tenant Buildings</option><option selected>Corporate Offices</option><option>Transportation Hubs</option><option>K-12</option><option>Charter Schools</option><option>Higher Education</option><option>Business Improvement Districts (BID)</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Get a free quote</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">T</span><div><p class="bn"><b>T.U.C.S Cleaning Service</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">T</span><b>T.U.C.S Cleaning Service</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> T.U.C.S Cleaning Service</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Free walkthrough</p>
+        <p class="who">T.U.C.S Cleaning Service</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Follow-up on open quotes</b>If a quote request goes quiet, a friendly follow-up goes out.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Qualified up front</b>Facility type and size are in hand before anyone makes the call.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with walkthrough times.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "T.U.C.S Cleaning Service", "replyLine": "Pick a time for a free walkthrough:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 3:30 PM"], "submit": "Get a free quote", "route": {"field": 3, "replies": {"Commercial Real Estate": "For your Commercial Real Estate quote, how often would you like service? Pick a time for a free walkthrough:", "Multi-Tenant Buildings": "For your Multi-Tenant Buildings quote, how often would you like service? Pick a time for a free walkthrough:", "Corporate Offices": "For your Corporate Offices quote, how often would you like service? Pick a time for a free walkthrough:", "Transportation Hubs": "For your Transportation Hubs quote, how often would you like service? Pick a time for a free walkthrough:", "K-12": "For your K-12 quote, how often would you like service? Pick a time for a free walkthrough:", "Charter Schools": "For your Charter Schools quote, how often would you like service? Pick a time for a free walkthrough:", "Higher Education": "For your Higher Education quote, how often would you like service? Pick a time for a free walkthrough:", "Business Improvement Districts (BID)": "For your Business Improvement Districts (BID) quote, how often would you like service? Pick a time for a free walkthrough:"}, "cals": {"Commercial Real Estate": "Free walkthrough: Commercial Real Estate", "Multi-Tenant Buildings": "Free walkthrough: Multi-Tenant Buildings", "Corporate Offices": "Free walkthrough: Corporate Offices", "Transportation Hubs": "Free walkthrough: Transportation Hubs", "K-12": "Free walkthrough: K-12", "Charter Schools": "Free walkthrough: Charter Schools", "Higher Education": "Free walkthrough: Higher Education", "Business Improvement Districts (BID)": "Free walkthrough: Business Improvement Districts (BID)"}}};</script>
+  <script src="/concepts/tucs/gsap.min.js"></script>
+  <script src="/concepts/tucs/app.js"></script>
+  <script src="/concepts/tucs/cursor.js" defer></script>
+</body>
+</html>
