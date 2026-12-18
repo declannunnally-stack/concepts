@@ -2,19 +2,19 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "Figtree"; src: url("/concepts/rcpmgmt/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #1f3a4d;
+  --bg: #731e32;
   --ink: #ffffff;
-  --muted: #cfdbe3;
-  --accent: #e0a458;
-  --accent-ink: #2b1b05;
+  --muted: #e9cfd5;
+  --accent: #ffffff;
+  --accent-ink: #731e32;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #1f3a4d;
-  --input-bg: #f2f6f8;
-  --input-ink: #1f3a4d;
-  --input-line: #d0dbe2;
-  --btn-bg: #e0a458;
-  --btn-ink: #2b1b05;
+  --form-ink: #731e32;
+  --input-bg: #f8f1f2;
+  --input-ink: #731e32;
+  --input-line: #e6d3d7;
+  --btn-bg: #ffffff;
+  --btn-ink: #731e32;
   --radius: 10px;
   --input-radius: 6px;
   --btn-radius: 6px;

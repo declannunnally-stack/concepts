@@ -3,19 +3,19 @@
 @font-face { font-family: "Playfair Display"; src: url("/concepts/baldwinschool/fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Figtree"; src: url("/concepts/baldwinschool/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #14305c;
+  --bg: #004979;
   --ink: #ffffff;
-  --muted: #d3dcea;
-  --accent: #f1c24a;
-  --accent-ink: #2a1f03;
+  --muted: #cfe0ec;
+  --accent: #489cc9;
+  --accent-ink: #00243d;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #14305c;
-  --input-bg: #f2f5fa;
-  --input-ink: #14305c;
-  --input-line: #d0d9e8;
-  --btn-bg: #f1c24a;
-  --btn-ink: #2a1f03;
+  --form-ink: #004979;
+  --input-bg: #eef4f8;
+  --input-ink: #004979;
+  --input-line: #cddbe6;
+  --btn-bg: #489cc9;
+  --btn-ink: #00243d;
   --radius: 8px;
   --input-radius: 4px;
   --btn-radius: 4px;

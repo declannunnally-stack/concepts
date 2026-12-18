@@ -2,18 +2,18 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "DM Sans"; src: url("/concepts/naihanson/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 :root {
-  --bg: #2c2d33;
+  --bg: #3d3d3f;
   --ink: #ffffff;
-  --muted: #d4d5db;
-  --accent: #d13138;
+  --muted: #d4d4d6;
+  --accent: #e2392e;
   --accent-ink: #ffffff;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #2c2d33;
-  --input-bg: #f4f4f6;
-  --input-ink: #2c2d33;
-  --input-line: #d6d7dd;
-  --btn-bg: #d13138;
+  --form-ink: #3d3d3f;
+  --input-bg: #f4f4f4;
+  --input-ink: #3d3d3f;
+  --input-line: #d9d9d9;
+  --btn-bg: #e2392e;
   --btn-ink: #ffffff;
   --radius: 6px;
   --input-radius: 4px;

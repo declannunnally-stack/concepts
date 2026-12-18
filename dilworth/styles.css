@@ -3,19 +3,19 @@
 @font-face { font-family: "Playfair Display"; src: url("/concepts/dilworth/fonts/playfair-display.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Figtree"; src: url("/concepts/dilworth/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-style: normal; font-display: swap; }
 :root {
-  --bg: #1c2a47;
+  --bg: #0b2651;
   --ink: #ffffff;
-  --muted: #cdd5e6;
-  --accent: #4db3c4;
-  --accent-ink: #06262c;
+  --muted: #c8d3e4;
+  --accent: #2ab7ca;
+  --accent-ink: #05252b;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #1c2a47;
-  --input-bg: #f2f5fa;
-  --input-ink: #1c2a47;
-  --input-line: #d0d8e8;
-  --btn-bg: #4db3c4;
-  --btn-ink: #06262c;
+  --form-ink: #0b2651;
+  --input-bg: #f1f5fa;
+  --input-ink: #0b2651;
+  --input-line: #d0d9e8;
+  --btn-bg: #2ab7ca;
+  --btn-ink: #05252b;
   --radius: 6px;
   --input-radius: 4px;
   --btn-radius: 4px;

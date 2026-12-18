@@ -3,19 +3,19 @@
 @font-face { font-family: "Libre Baskerville"; src: url("/concepts/georgiancourt/fonts/libre-baskerville.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
 @font-face { font-family: "DM Sans"; src: url("/concepts/georgiancourt/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 :root {
-  --bg: #1a3a6b;
+  --bg: #1b4398;
   --ink: #ffffff;
-  --muted: #d2dbea;
-  --accent: #e9b949;
-  --accent-ink: #2b1f03;
+  --muted: #cbd6ee;
+  --accent: #f4ea03;
+  --accent-ink: #0c1f4d;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #1a3a6b;
-  --input-bg: #f2f5fa;
-  --input-ink: #1a3a6b;
-  --input-line: #d0d9e8;
-  --btn-bg: #e9b949;
-  --btn-ink: #2b1f03;
+  --form-ink: #1b4398;
+  --input-bg: #f0f3fa;
+  --input-ink: #1b4398;
+  --input-line: #d0d9ee;
+  --btn-bg: #f4ea03;
+  --btn-ink: #0c1f4d;
   --radius: 8px;
   --input-radius: 4px;
   --btn-radius: 4px;

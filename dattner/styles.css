@@ -2,19 +2,19 @@
    Fonts are the prospect's own families, self-hosted. No status dots, no monospace labels. */
 @font-face { font-family: "DM Sans"; src: url("/concepts/dattner/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 800; font-style: normal; font-display: swap; }
 :root {
-  --bg: #1c1c1c;
+  --bg: #000000;
   --ink: #ffffff;
-  --muted: #d6d3cf;
-  --accent: #c07a56;
-  --accent-ink: #1d0e06;
+  --muted: #cecdcc;
+  --accent: #ffffff;
+  --accent-ink: #000000;
   --line: rgba(255,255,255,0.22);
   --form-bg: #ffffff;
-  --form-ink: #1c1c1c;
+  --form-ink: #000000;
   --input-bg: #f4f3f1;
-  --input-ink: #1c1c1c;
+  --input-ink: #000000;
   --input-line: #d9d6d2;
-  --btn-bg: #c07a56;
-  --btn-ink: #1d0e06;
+  --btn-bg: #ffffff;
+  --btn-ink: #000000;
   --radius: 2px;
   --input-radius: 2px;
   --btn-radius: 2px;
