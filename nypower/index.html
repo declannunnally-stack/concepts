@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>New York Power Solutions: an automation concept</title>
+  <meta name="description" content="A concept for New York Power Solutions: every estimate request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#001652" />
+  <link rel="icon" href="/concepts/nypower/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/nypower/fonts/heebo.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/nypower/styles.css" />
+</head>
+<body data-biz="New York Power Solutions">
+  <p class="concept">A concept for New York Power Solutions, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">New York Power Solutions</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20New%20York%20Power%20Solutions">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every solar estimate request gets a reply and a consultation time to pick.</h1>
+      <p class="lede">Home or commercial solar, battery backup or a generator: the request is sorted, and the customer gets a text and an email with times to tap.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Get my free estimate</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Roof address</label><input id="f2" type="text" value="12 Maple Lane, Scarsdale, NY" /></div>
+          <div class="fld wide"><label for="f3">I am interested in</label><select id="f3"><option selected>Home solar</option><option>Commercial solar</option><option>Battery backup</option><option>Backup generator</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Send my estimate request</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">N</span><div><p class="bn"><b>New York Power Solutions</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">N</span><b>New York Power Solutions</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> New York Power Solutions</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Solar consultation</p>
+        <p class="who">New York Power Solutions</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Follow-up if there is no answer</b>An estimate request with no consultation booked gets a friendly follow-up.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Details travel with it</b>The team gets the name, phone, roof address and what was asked about.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with the same consultation times.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "New York Power Solutions", "replyLine": "Your estimate request is in. Pick a time for a consultation:", "slots": ["Tue 11:00 AM", "Wed 2:00 PM", "Thu 3:30 PM"], "submit": "Send my estimate request", "route": {"field": 3, "replies": {"Home solar": "Your solar estimate request is in. Pick a time for a consultation:", "Commercial solar": "Your commercial solar request is in. Pick a time for a consultation:", "Battery backup": "Your battery backup request is in. Pick a time for a consultation:", "Backup generator": "Your generator request is in. Pick a time for a consultation:"}, "cals": {"Home solar": "Solar consultation", "Commercial solar": "Commercial solar consultation", "Battery backup": "Battery backup consultation", "Backup generator": "Generator consultation"}}};</script>
+  <script src="/concepts/nypower/gsap.min.js"></script>
+  <script src="/concepts/nypower/app.js"></script>
+  <script src="/concepts/nypower/cursor.js" defer></script>
+</body>
+</html>
