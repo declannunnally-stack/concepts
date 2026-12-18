@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Union Settlement: an automation concept</title>
-  <meta name="description" content="A concept for Union Settlement: every room request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="description" content="A concept for Union Settlement: every space request gets an instant reply and a time to pick. Not their official site." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#4e4a46" />
   <link rel="icon" href="/concepts/unionsettlement/favicon.svg" type="image/svg+xml" />
@@ -20,14 +20,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every room request gets a calendar hold and a confirmation the moment it is sent.</h1>
-      <p class="lede">Neighbors and groups ask for a room or event space on one form. The date is held on the calendar, a confirmation goes out, and a reminder arrives the day before.</p>
+      <h1>Every space request gets a calendar hold and a confirmation the moment it is sent.</h1>
+      <p class="lede">Groups ask to rent space for a luncheon, meeting, conference or seminar on one form. The date is held on the calendar, a confirmation goes out, and a reminder arrives the day before.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
-        <h2>Request a room</h2>
+        <h2>Request space</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Contact name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Group</label><input id="f1" type="text" value="Community group" /></div>
-          <div class="fld wide"><label for="f2">Space</label><select id="f2"><option selected>Meeting room</option><option>Event space</option><option>Classroom</option></select></div>
+          <div class="fld wide"><label for="f2">Event type</label><select id="f2"><option>Luncheon</option><option selected>Meeting</option><option>Conference</option><option>Seminar</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -64,7 +64,7 @@
       <article class="card cal" id="cal" aria-label="Calendar booking">
         <div class="calbar">Booked &#10003;</div>
         <p class="when" id="calWhen"></p>
-        <p class="what">Room hold</p>
+        <p class="what">Space hold</p>
         <p class="who">Union Settlement</p>
         <p class="rem">A reminder goes out the day before.</p>
       </article>
@@ -79,7 +79,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder the day before</b>A reminder goes out the day before the booking.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Union Settlement", "replyLine": "Your date is held on the calendar. Pick a time to confirm:", "slots": ["Mon 6:00 PM", "Thu 10:00 AM", "Sat 1:00 PM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Meeting room": "Your meeting room request is held on the calendar. Pick a time to confirm:", "Event space": "Your event space request is held on the calendar. Pick a time to confirm:", "Classroom": "Your classroom request is held on the calendar. Pick a time to confirm:"}, "cals": {"Meeting room": "Meeting room hold", "Event space": "Event space hold", "Classroom": "Classroom hold"}}};</script>
+  <script>window.DEMO = {"biz": "Union Settlement", "replyLine": "Your date is held on the calendar. Pick a time to confirm:", "slots": ["Mon 10:00 AM", "Wed 2:00 PM", "Thu 10:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Luncheon": "Your luncheon request is held on the calendar. Pick a time to confirm:", "Meeting": "Your meeting request is held on the calendar. Pick a time to confirm:", "Conference": "Your conference request is held on the calendar. Pick a time to confirm:", "Seminar": "Your seminar request is held on the calendar. Pick a time to confirm:"}, "cals": {"Luncheon": "Luncheon hold", "Meeting": "Meeting hold", "Conference": "Conference hold", "Seminar": "Seminar hold"}}};</script>
   <script src="/concepts/unionsettlement/gsap.min.js"></script>
   <script src="/concepts/unionsettlement/app.js"></script>
   <script src="/concepts/unionsettlement/cursor.js" defer></script>

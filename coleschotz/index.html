@@ -22,14 +22,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every inquiry gets a first reply written for who is asking, and the right partner is alerted.</h1>
-      <p class="lede">A business, a lender and an individual each get a different first note. The partner who fits sees the inquiry at once, with a nudge if nobody has been in touch after a day.</p>
+      <h1>Every inquiry gets a first reply written for what it is about, and the right partner is alerted.</h1>
+      <p class="lede">Each practice area gets a different first note. The partner who fits sees the inquiry at once, with a nudge if nobody has been in touch after a day.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Start a conversation</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Email</label><input id="f1" type="text" value="sam@example.com" /></div>
-          <div class="fld wide"><label for="f2">I am reaching out as</label><select id="f2"><option selected>A business</option><option>A lender or investor</option><option>An individual</option><option>An in-house legal team</option></select></div>
+          <div class="fld wide"><label for="f2">Practice area</label><select id="f2"><option selected>Corporate Transactions</option><option>Real Estate</option><option>Litigation</option><option>Employment</option><option>Tax, Trusts &amp; Estates</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send inquiry</button>
       </form>
@@ -77,11 +77,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudge if no contact in 24 hours</b>If nobody has reached out after a day, the partner gets a reminder.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A first reply for each client type</b>A business, a lender and an individual each get wording that fits them.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A first reply for each practice area</b>Each practice area gets wording that fits it.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Right partner alerted</b>The partner who fits is told the moment an inquiry arrives.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Cole Schotz", "replyLine": "Your inquiry is in. Pick a time to talk:", "slots": ["Tue 9:30 AM", "Wed 1:00 PM", "Thu 4:00 PM"], "submit": "Send inquiry", "route": {"field": 2, "replies": {"A business": "Here is what to expect for a business inquiry. The right partner has been alerted. Pick a time to talk:", "A lender or investor": "Here is what to expect for a lender or investor inquiry. The right partner has been alerted. Pick a time to talk:", "An individual": "Here is what to expect for an individual inquiry. The right partner has been alerted. Pick a time to talk:", "An in-house legal team": "Here is what to expect for an in-house legal team inquiry. The right partner has been alerted. Pick a time to talk:"}, "cals": {"A business": "Call with a partner", "A lender or investor": "Call with a partner", "An individual": "Call with a partner", "An in-house legal team": "Call with a partner"}}};</script>
+  <script>window.DEMO = {"biz": "Cole Schotz", "replyLine": "Your inquiry is in. Pick a time to talk:", "slots": ["Tue 9:30 AM", "Wed 1:00 PM", "Thu 4:00 PM"], "submit": "Send inquiry", "route": {"field": 2, "replies": {"Corporate Transactions": "Here is what to expect for your corporate transactions inquiry. The right partner has been alerted. Pick a time to talk:", "Real Estate": "Here is what to expect for your real estate inquiry. The right partner has been alerted. Pick a time to talk:", "Litigation": "Here is what to expect for your litigation inquiry. The right partner has been alerted. Pick a time to talk:", "Employment": "Here is what to expect for your employment inquiry. The right partner has been alerted. Pick a time to talk:", "Tax, Trusts & Estates": "Here is what to expect for your tax, trusts & estates inquiry. The right partner has been alerted. Pick a time to talk:"}, "cals": {"Corporate Transactions": "Call with a partner", "Real Estate": "Call with a partner", "Litigation": "Call with a partner", "Employment": "Call with a partner", "Tax, Trusts & Estates": "Call with a partner"}}};</script>
   <script src="/concepts/coleschotz/gsap.min.js"></script>
   <script src="/concepts/coleschotz/app.js"></script>
   <script src="/concepts/coleschotz/cursor.js" defer></script>

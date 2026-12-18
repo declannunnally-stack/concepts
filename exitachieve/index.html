@@ -22,13 +22,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every home question reaches the next free agent by text, with a follow-up if nobody has answered.</h1>
-      <p class="lede">Whether someone wants a home valuation or a home search, the request goes straight to the next agent who is free. If there is no reply in 15 minutes, a follow-up goes out.</p>
+      <p class="lede">Whether someone is buying or selling, the request goes straight to the next agent who is free. If there is no reply in 15 minutes, a follow-up goes out.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Ask an agent</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">I would like</label><select id="f2"><option selected>A home valuation</option><option>A home search</option><option>To join the team</option></select></div>
+          <div class="fld wide"><label for="f2">I'm interested in</label><select id="f2"><option>Buying</option><option selected>Selling</option><option>Join Our Office</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -80,7 +80,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Recruiting form books a call</b>Agents who want to join send one form and land on a call.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "EXIT Realty Achieve", "replyLine": "Your request is with the next free agent. Pick a time for a quick call:", "slots": ["Tue 5:30 PM", "Wed 12:15 PM", "Sat 10:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"A home valuation": "Your valuation request has been texted to the next free agent. Pick a time for a quick call:", "A home search": "Your home search request has been texted to the next free agent. Pick a time for a quick call:", "To join the team": "Your note has gone to our recruiting team. Pick a time for a short call:"}, "cals": {"A home valuation": "Home valuation call", "A home search": "Home search call", "To join the team": "Recruiting call"}}};</script>
+  <script>window.DEMO = {"biz": "EXIT Realty Achieve", "replyLine": "Your request is with the next free agent. Pick a time for a quick call:", "slots": ["Tue 5:30 PM", "Wed 12:15 PM", "Thu 4:00 PM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Buying": "Your buying request has been texted to the next free agent. Pick a time for a quick call:", "Selling": "Your selling request has been texted to the next free agent. Pick a time for a quick call:", "Join Our Office": "Your request to join the office is with the team. Pick a time for a quick call:"}, "cals": {"Buying": "Home buying call", "Selling": "Home selling call", "Join Our Office": "Join the office call"}}};</script>
   <script src="/concepts/exitachieve/gsap.min.js"></script>
   <script src="/concepts/exitachieve/app.js"></script>
   <script src="/concepts/exitachieve/cursor.js" defer></script>

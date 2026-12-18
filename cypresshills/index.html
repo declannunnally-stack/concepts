@@ -21,13 +21,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every family that signs up for a program gets an instant confirmation and a reminder the day before.</h1>
-      <p class="lede">Families sign up for community-center programs in one place. The confirmation is instant, a reminder goes out the day before, and a waitlist message follows when a class fills.</p>
+      <p class="lede">Families sign up for community-center programs in one place. The confirmation is instant, a reminder goes out the day before, and a waitlist message follows when a program fills.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Sign up for a program</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Parent name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">Program</label><select id="f2"><option selected>Youth program</option><option>Adult class</option><option>Family event</option></select></div>
+          <div class="fld wide"><label for="f2">Program</label><select id="f2"><option>Early Learning Center</option><option selected>After School Programs</option><option>Summer Programs</option><option>Workshops</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Sign up</button>
       </form>
@@ -76,10 +76,10 @@
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Instant confirmation</b>Every family is confirmed right after signing up.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder the day before</b>A reminder goes out so families arrive ready.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Waitlist message</b>When a class fills, families on the list hear right away.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Waitlist message</b>When a program fills, families on the list hear right away.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Cypress Hills LDC", "replyLine": "You are signed up. Pick a time to start:", "slots": ["Mon 4:00 PM", "Wed 5:30 PM", "Sat 11:00 AM"], "submit": "Sign up", "route": {"field": 2, "replies": {"Youth program": "You are signed up for a youth program. Pick a time to start:", "Adult class": "You are signed up for an adult class. Pick a time to start:", "Family event": "You are signed up for a family event. Pick a time to attend:"}, "cals": {"Youth program": "Youth program", "Adult class": "Adult class", "Family event": "Family event"}}};</script>
+  <script>window.DEMO = {"biz": "Cypress Hills LDC", "replyLine": "You are signed up. Pick a time to start:", "slots": ["Mon 4:00 PM", "Wed 5:30 PM", "Sat 11:00 AM"], "submit": "Sign up", "route": {"field": 2, "replies": {"Early Learning Center": "You are signed up for the Early Learning Center. Pick a time to start:", "After School Programs": "You are signed up for an after school program. Pick a time to start:", "Summer Programs": "You are signed up for a summer program. Pick a time to start:", "Workshops": "You are signed up for a workshop. Pick a time to attend:"}, "cals": {"Early Learning Center": "Early Learning Center", "After School Programs": "After school program", "Summer Programs": "Summer program", "Workshops": "Workshop"}}};</script>
   <script src="/concepts/cypresshills/gsap.min.js"></script>
   <script src="/concepts/cypresshills/app.js"></script>
   <script src="/concepts/cypresshills/cursor.js" defer></script>

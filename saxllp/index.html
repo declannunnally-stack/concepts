@@ -21,14 +21,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every webinar or podcast listener gets a personal follow-up from the practice lead who knows their industry.</h1>
-      <p class="lede">Listeners are tagged by industry and routed to the right lead, with a reminder if nobody has replied in a day.</p>
+      <h1>Every webinar or podcast listener gets a personal follow-up from the practice leader who knows their industry.</h1>
+      <p class="lede">Listeners are tagged by industry and routed to the right practice leader, with a reminder if nobody has replied in a day.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Follow up with SAX</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
-          <div class="fld wide"><label for="f1">I found SAX through</label><select id="f1"><option selected>Webinar</option><option>Podcast</option></select></div>
-          <div class="fld wide"><label for="f2">My industry</label><select id="f2"><option selected>Manufacturing</option><option>Real estate</option><option>Healthcare</option><option>Nonprofit</option><option>Technology</option></select></div>
+          <div class="fld wide"><label for="f1">I found SAX through</label><select id="f1"><option selected>Webinars</option><option>Podcasts &amp; Vlogs</option></select></div>
+          <div class="fld wide"><label for="f2">My industry</label><select id="f2"><option selected>Construction</option><option>Real Estate</option><option>Healthcare</option><option>Nonprofit</option><option>Financial Services</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Follow up with me</button>
       </form>
@@ -65,7 +65,7 @@
       <article class="card cal" id="cal" aria-label="Calendar booking">
         <div class="calbar">Booked &#10003;</div>
         <p class="when" id="calWhen"></p>
-        <p class="what">Call with a practice lead</p>
+        <p class="what">Call with a practice leader</p>
         <p class="who">SAX</p>
         <p class="rem">A reminder goes out the day before.</p>
       </article>
@@ -76,11 +76,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Tagged by industry</b>Each listener is tagged by industry, so the right person reaches out.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Routed to the right lead</b>Every follow-up goes to the practice lead for that industry.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A nudge after a day</b>If nobody has replied within a day, the lead gets a reminder.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Routed to the practice leader</b>Every follow-up goes to the practice leader for that industry.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A nudge after a day</b>If nobody has replied within a day, the practice leader gets a reminder.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "SAX", "replyLine": "You are tagged by industry and routed to the right practice lead. Pick a time to talk:", "slots": ["Mon 11:00 AM", "Tue 3:00 PM", "Thu 10:30 AM"], "submit": "Follow up with me", "route": {"field": 2, "replies": {"Manufacturing": "You are tagged under manufacturing and routed to the practice lead for that industry. Pick a time to talk:", "Real estate": "You are tagged under real estate and routed to the practice lead for that industry. Pick a time to talk:", "Healthcare": "You are tagged under healthcare and routed to the practice lead for that industry. Pick a time to talk:", "Nonprofit": "You are tagged under nonprofit and routed to the practice lead for that industry. Pick a time to talk:", "Technology": "You are tagged under technology and routed to the practice lead for that industry. Pick a time to talk:"}, "cals": {"Manufacturing": "Manufacturing call with a practice lead", "Real estate": "Real estate call with a practice lead", "Healthcare": "Healthcare call with a practice lead", "Nonprofit": "Nonprofit call with a practice lead", "Technology": "Technology call with a practice lead"}}};</script>
+  <script>window.DEMO = {"biz": "SAX", "replyLine": "You are tagged by industry and routed to the right practice leader. Pick a time to talk:", "slots": ["Mon 11:00 AM", "Tue 3:00 PM", "Thu 10:30 AM"], "submit": "Follow up with me", "route": {"field": 2, "replies": {"Construction": "You are tagged under Construction and routed to the practice leader for that industry. Pick a time to talk:", "Real Estate": "You are tagged under Real Estate and routed to the practice leader for that industry. Pick a time to talk:", "Healthcare": "You are tagged under Healthcare and routed to the practice leader for that industry. Pick a time to talk:", "Nonprofit": "You are tagged under Nonprofit and routed to the practice leader for that industry. Pick a time to talk:", "Financial Services": "You are tagged under Financial Services and routed to the practice leader for that industry. Pick a time to talk:"}, "cals": {"Construction": "Construction call with a practice leader", "Real Estate": "Real Estate call with a practice leader", "Healthcare": "Healthcare call with a practice leader", "Nonprofit": "Nonprofit call with a practice leader", "Financial Services": "Financial Services call with a practice leader"}}};</script>
   <script src="/concepts/saxllp/gsap.min.js"></script>
   <script src="/concepts/saxllp/app.js"></script>
   <script src="/concepts/saxllp/cursor.js" defer></script>

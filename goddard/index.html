@@ -22,13 +22,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every new volunteer gets a warm welcome and a clear next step.</h1>
-      <p class="lede">Volunteers apply on one page and get a welcome email with what comes next. The coordinator sees who is waiting for orientation or clearance and only reaches out to people who are stuck.</p>
+      <p class="lede">Volunteers apply on one page and get a welcome email with what comes next. The coordinator sees who is waiting for a next step and only reaches out to people who are stuck.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Volunteer with us</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">I would like to help with</label><select id="f2"><option selected>Working with kids</option><option>Working with older adults</option><option>Helping at events</option></select></div>
+          <div class="fld wide"><label for="f2">I would like to help with</label><select id="f2"><option>Star Learning Center</option><option selected>Meals on Wheels</option><option>Food Pantry</option><option>Older Adult Lunches</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my application</button>
       </form>
@@ -65,7 +65,7 @@
       <article class="card cal" id="cal" aria-label="Calendar booking">
         <div class="calbar">Booked &#10003;</div>
         <p class="when" id="calWhen"></p>
-        <p class="what">Volunteer orientation</p>
+        <p class="what">Volunteer call</p>
         <p class="who">Goddard Riverside</p>
         <p class="rem">A reminder goes out the day before.</p>
       </article>
@@ -76,11 +76,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Welcome email with next steps</b>Every applicant hears what happens next right away.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>One tracker</b>The coordinator sees who is waiting for orientation or clearance.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>One tracker</b>The coordinator sees who is waiting for a next step.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudge only who is stuck</b>Reminders go to the people who need one, and no one else.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Goddard Riverside", "replyLine": "Your welcome email with the next steps is on its way. Pick an orientation time:", "slots": ["Tue 6:00 PM", "Thu 12:00 PM", "Sat 10:00 AM"], "submit": "Send my application", "route": {"field": 2, "replies": {"Working with kids": "Your welcome email for volunteering with kids has the next steps. Pick an orientation time:", "Working with older adults": "Your welcome email for volunteering with older adults has the next steps. Pick an orientation time:", "Helping at events": "Your welcome email for helping at events has the next steps. Pick an orientation time:"}, "cals": {"Working with kids": "Volunteer orientation", "Working with older adults": "Volunteer orientation", "Helping at events": "Volunteer orientation"}}};</script>
+  <script>window.DEMO = {"biz": "Goddard Riverside", "replyLine": "Your welcome email with the next steps is on its way. Pick a time for a short call:", "slots": ["Tue 10:00 AM", "Wed 1:00 PM", "Thu 11:00 AM"], "submit": "Send my application", "route": {"field": 2, "replies": {"Star Learning Center": "Your welcome email for tutoring at Star Learning Center has the next steps. Pick a time for a short call:", "Meals on Wheels": "Your welcome email for volunteering with Meals on Wheels has the next steps. Pick a time for a short call:", "Food Pantry": "Your welcome email for volunteering at the food pantry has the next steps. Pick a time for a short call:", "Older Adult Lunches": "Your welcome email for older adult lunches has the next steps. Pick a time for a short call:"}, "cals": {"Star Learning Center": "Tutoring call", "Meals on Wheels": "Meals on Wheels call", "Food Pantry": "Food pantry call", "Older Adult Lunches": "Older adult lunch call"}}};</script>
   <script src="/concepts/goddard/gsap.min.js"></script>
   <script src="/concepts/goddard/app.js"></script>
   <script src="/concepts/goddard/cursor.js" defer></script>

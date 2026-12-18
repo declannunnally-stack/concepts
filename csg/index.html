@@ -20,14 +20,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every inquiry goes to the right practice group and comes with a clear list of what to send.</h1>
-      <p class="lede">A visitor picks a practice group on one form. A what-we-need checklist goes back at once, and the group's assistant gets a nudge if no one has followed up after a day.</p>
+      <h1>Every inquiry goes to the right practice area and comes with a clear list of what to send.</h1>
+      <p class="lede">A visitor picks a practice area on one form. A what-we-need checklist goes back at once, and the practice's assistant gets a nudge if no one has followed up after a day.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Send us an inquiry</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Email</label><input id="f1" type="text" value="sam@example.com" /></div>
-          <div class="fld wide"><label for="f2">Practice group</label><select id="f2"><option selected>Corporate</option><option>Real estate</option><option>Litigation</option><option>Employment</option><option>Trusts and estates</option></select></div>
+          <div class="fld wide"><label for="f2">Practice area</label><select id="f2"><option selected>Corporate</option><option>Real Estate</option><option>Litigation</option><option>Employment &amp; Labor Law</option><option>Trusts &amp; Estates</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send inquiry</button>
       </form>
@@ -74,12 +74,12 @@
   </main>
 
   <ul class="extras" id="extras">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudge after 24 hours</b>If an inquiry sits for a day, the group's assistant gets a reminder.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudge after 24 hours</b>If an inquiry sits for a day, the practice's assistant gets a reminder.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>What-we-need checklist</b>Every inquiry gets a list of what to send, the moment it arrives.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with a link to the inquiry form.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "CSG Law", "replyLine": "Your inquiry is in. Pick a time to talk:", "slots": ["Mon 10:30 AM", "Wed 11:00 AM", "Fri 2:00 PM"], "submit": "Send inquiry", "route": {"field": 2, "replies": {"Corporate": "Your inquiry has gone to the corporate group. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Real estate": "Your inquiry has gone to the real estate group. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Litigation": "Your inquiry has gone to the litigation group. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Employment": "Your inquiry has gone to the employment group. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Trusts and estates": "Your inquiry has gone to the trusts and estates group. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:"}, "cals": {"Corporate": "Intro call: corporate group", "Real estate": "Intro call: real estate group", "Litigation": "Intro call: litigation group", "Employment": "Intro call: employment group", "Trusts and estates": "Intro call: trusts and estates group"}}};</script>
+  <script>window.DEMO = {"biz": "CSG Law", "replyLine": "Your inquiry is in. Pick a time to talk:", "slots": ["Mon 10:30 AM", "Wed 11:00 AM", "Fri 2:00 PM"], "submit": "Send inquiry", "route": {"field": 2, "replies": {"Corporate": "Your inquiry has gone to the Corporate practice. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Real Estate": "Your inquiry has gone to the Real Estate practice. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Litigation": "Your inquiry has gone to the Litigation practice. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Employment & Labor Law": "Your inquiry has gone to the Employment & Labor Law practice. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:", "Trusts & Estates": "Your inquiry has gone to the Trusts & Estates practice. To get started we need who is involved, a short summary and any key dates. Pick a time to talk:"}, "cals": {"Corporate": "Intro call: corporate", "Real Estate": "Intro call: real estate", "Litigation": "Intro call: litigation", "Employment & Labor Law": "Intro call: employment & labor law", "Trusts & Estates": "Intro call: trusts & estates"}}};</script>
   <script src="/concepts/csg/gsap.min.js"></script>
   <script src="/concepts/csg/app.js"></script>
   <script src="/concepts/csg/cursor.js" defer></script>

@@ -22,13 +22,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every inquiry reaches the right partner, and whoever referred it hears back within a day.</h1>
-      <p class="lede">Banks, accountants and lawyers who send us clients get a thank-you and a short status note, without anyone chasing.</p>
+      <p class="lede">Anyone who refers a client to us gets a thank-you and a short status note, without anyone chasing.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Start a conversation</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
-          <div class="fld wide"><label for="f1">Practice area</label><select id="f1"><option selected>Real estate</option><option>Corporate</option><option>Litigation</option><option>Trusts and estates</option></select></div>
-          <div class="fld wide"><label for="f2">Referred by</label><select id="f2"><option selected>A bank</option><option>An accountant</option><option>Another lawyer</option></select></div>
+          <div class="fld wide"><label for="f1">Practice area</label><select id="f1"><option selected>Real Estate</option><option>Corporate</option><option>Commercial Litigation</option><option>Trusts and Estates</option><option>Labor and Employment</option></select></div>
+          <div class="fld wide"><label for="f2">Referred by</label><input id="f2" type="text" value="A colleague" /></div>
         </div>
         <button type="submit" class="send" id="send">Send my inquiry</button>
       </form>
@@ -76,11 +76,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Sorted by practice area</b>Each inquiry goes to the team that handles it.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>A thank-you to the referrer</b>The bank, accountant or lawyer who sent you gets a note of thanks.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>A thank-you to the referrer</b>Whoever sent you gets a note of thanks.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A status note within a day</b>Referrers hear how things are moving, without having to ask.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Cullen and Dykman", "replyLine": "Your inquiry is sorted to the right team and a partner is ready to meet. Pick a time for a consult:", "slots": ["Mon 10:00 AM", "Wed 3:30 PM", "Thu 9:00 AM"], "submit": "Send my inquiry", "route": {"field": 1, "replies": {"Real estate": "Your inquiry is sorted to our real estate team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Corporate": "Your inquiry is sorted to our corporate team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Litigation": "Your inquiry is sorted to our litigation team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Trusts and estates": "Your inquiry is sorted to our trusts and estates team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:"}, "cals": {"Real estate": "Real estate consult", "Corporate": "Corporate consult", "Litigation": "Litigation consult", "Trusts and estates": "Trusts and estates consult"}}};</script>
+  <script>window.DEMO = {"biz": "Cullen and Dykman", "replyLine": "Your inquiry is sorted to the right team and a partner is ready to meet. Pick a time for a consult:", "slots": ["Mon 10:00 AM", "Wed 3:30 PM", "Thu 9:00 AM"], "submit": "Send my inquiry", "route": {"field": 1, "replies": {"Real Estate": "Your inquiry is sorted to our Real Estate team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Corporate": "Your inquiry is sorted to our Corporate team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Commercial Litigation": "Your inquiry is sorted to our Commercial Litigation team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Trusts and Estates": "Your inquiry is sorted to our Trusts and Estates team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:", "Labor and Employment": "Your inquiry is sorted to our Labor and Employment team and the right partner is ready to meet. We are also thanking whoever referred you. Pick a time for a consult:"}, "cals": {"Real Estate": "Real Estate consult", "Corporate": "Corporate consult", "Commercial Litigation": "Commercial Litigation consult", "Trusts and Estates": "Trusts and Estates consult", "Labor and Employment": "Labor and Employment consult"}}};</script>
   <script src="/concepts/cullen/gsap.min.js"></script>
   <script src="/concepts/cullen/app.js"></script>
   <script src="/concepts/cullen/cursor.js" defer></script>

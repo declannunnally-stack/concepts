@@ -21,14 +21,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every family gets their contract, a payment plan to choose from, and a clear tuition-assistance checklist.</h1>
+      <h1>Every family gets their financial contract, a payment plan to choose from, and a clear tuition-assistance checklist.</h1>
       <p class="lede">Friendly reminders keep the paperwork moving, and the business office sees what is still missing each day.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Start your paperwork</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Parent or guardian</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">Payment plan</label><select id="f2"><option selected>Pay in full</option><option>Two payments</option><option>Monthly payments</option></select></div>
+          <div class="fld wide"><label for="f2">Payment plan</label><select id="f2"><option selected>Annual</option><option>Semester</option><option>Quarterly</option><option>10-month</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my choice</button>
       </form>
@@ -80,7 +80,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A daily still-missing list</b>The business office sees who still owes what.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Eastern Christian School", "replyLine": "Your enrollment contract is ready, with your plan noted: {f2}. The tuition-assistance checklist is on its way. Pick a time to go over it with the business office:", "slots": ["Tue 3:15 PM", "Wed 8:30 AM", "Fri 1:00 PM"], "submit": "Send my choice"};</script>
+  <script>window.DEMO = {"biz": "Eastern Christian School", "replyLine": "Your financial contract is ready, with your plan noted: {f2}. The tuition-assistance checklist is on its way. Pick a time to go over it with the business office:", "slots": ["Tue 3:15 PM", "Wed 8:30 AM", "Fri 1:00 PM"], "submit": "Send my choice"};</script>
   <script src="/concepts/easternchristian/gsap.min.js"></script>
   <script src="/concepts/easternchristian/app.js"></script>
   <script src="/concepts/easternchristian/cursor.js" defer></script>

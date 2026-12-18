@@ -23,13 +23,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every business client gets a clear request list, and a gentle nudge for whatever is still missing.</h1>
-      <p class="lede">Staff see who is still missing what, and engagement letters go out for e-signature.</p>
+      <p class="lede">Staff see who is still missing what, and engagement letters are tracked until they are signed.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Tell us what you need</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Company</label><input id="f1" type="text" value="Example Industries" /></div>
-          <div class="fld wide"><label for="f2">I need help with</label><select id="f2"><option selected>Tax</option><option>Audit and review</option><option>Business advisory</option></select></div>
+          <div class="fld wide"><label for="f2">I need help with</label><select id="f2"><option selected>Tax Preparation and Planning Services</option><option>Audit and Assurance Services</option><option>Outsourced CFO Services</option><option>Business Valuation Services</option><option>Trust and Estate Planning</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -78,10 +78,10 @@
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudges on a schedule</b>Missing items are tracked and chased at the right times.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>See who is missing what</b>Staff get one view of every client and what is outstanding.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Engagement letters for e-signature</b>Letters go out electronically and are tracked until they are signed.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Engagement letters tracked</b>Letters are sent and followed until they are signed.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Mercadien", "replyLine": "Your request list is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "slots": ["Tue 10:30 AM", "Wed 2:00 PM", "Thu 9:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Tax": "Your request list for tax is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Audit and review": "Your request list for audit and review is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Business advisory": "Your request list for business advisory is on its way, with reminders for anything still missing. Pick a time for a kickoff call:"}, "cals": {"Tax": "Tax kickoff call", "Audit and review": "Audit kickoff call", "Business advisory": "Advisory kickoff call"}}};</script>
+  <script>window.DEMO = {"biz": "Mercadien", "replyLine": "Your request list is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "slots": ["Tue 10:30 AM", "Wed 2:00 PM", "Thu 9:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Tax Preparation and Planning Services": "Your request list for Tax Preparation and Planning Services is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Audit and Assurance Services": "Your request list for Audit and Assurance Services is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Outsourced CFO Services": "Your request list for Outsourced CFO Services is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Business Valuation Services": "Your request list for Business Valuation Services is on its way, with reminders for anything still missing. Pick a time for a kickoff call:", "Trust and Estate Planning": "Your request list for Trust and Estate Planning is on its way, with reminders for anything still missing. Pick a time for a kickoff call:"}, "cals": {"Tax Preparation and Planning Services": "Tax kickoff call", "Audit and Assurance Services": "Audit kickoff call", "Outsourced CFO Services": "Outsourced CFO kickoff call", "Business Valuation Services": "Valuation kickoff call", "Trust and Estate Planning": "Trust and estate kickoff call"}}};</script>
   <script src="/concepts/mercadien/gsap.min.js"></script>
   <script src="/concepts/mercadien/app.js"></script>
   <script src="/concepts/mercadien/cursor.js" defer></script>

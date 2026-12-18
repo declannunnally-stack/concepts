@@ -21,13 +21,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every new project starts with its folder, task list and billing codes already in place.</h1>
-      <p class="lede">One kickoff form sets up the project, flags permits and sign-offs by discipline, and keeps every director in the loop each week.</p>
+      <p class="lede">One kickoff form sets up the project, flags permits and sign-offs by service, and keeps every principal in the loop each week.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Start a new project</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Project lead</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Project name</label><input id="f1" type="text" value="Main Street Project" /></div>
-          <div class="fld wide"><label for="f2">Discipline</label><select id="f2"><option selected>Engineering</option><option>Environmental</option><option>Engineering and environmental</option></select></div>
+          <div class="fld wide"><label for="f2">Service</label><select id="f2"><option selected>Civil Engineering</option><option>Environmental Services</option><option>Survey &amp; 3D Measurement</option><option>Landscape Architecture</option><option>Planning</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Start the project</button>
       </form>
@@ -74,12 +74,12 @@
   </main>
 
   <ul class="extras" id="extras">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Permits and sign-offs flagged</b>Each discipline sees what is needed and by when.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Permits and sign-offs flagged</b>Each service sees what is needed and by when.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Folder and billing codes</b>The project folder, task list and billing codes appear on their own.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A weekly who-owes-what email</b>Every director gets one short email on what is outstanding.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A weekly who-owes-what email</b>Every principal gets one short email on what is outstanding.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Dresdner Robin", "replyLine": "Your project folder, task list and billing codes are set up. Pick a time for the kickoff meeting:", "slots": ["Mon 8:30 AM", "Tue 1:00 PM", "Thu 9:30 AM"], "submit": "Start the project", "route": {"field": 2, "replies": {"Engineering": "Your project folder, task list and billing codes are set up, and the engineering permits and sign-offs are flagged. Pick a time for the kickoff meeting:", "Environmental": "Your project folder, task list and billing codes are set up, and the environmental permits and sign-offs are flagged. Pick a time for the kickoff meeting:", "Engineering and environmental": "Your project folder, task list and billing codes are set up, and the engineering and environmental permits and sign-offs are flagged. Pick a time for the kickoff meeting:"}, "cals": {"Engineering": "Engineering kickoff", "Environmental": "Environmental kickoff", "Engineering and environmental": "Joint kickoff"}}};</script>
+  <script>window.DEMO = {"biz": "Dresdner Robin", "replyLine": "Your project folder, task list and billing codes are set up. Pick a time for the kickoff meeting:", "slots": ["Mon 8:30 AM", "Tue 1:00 PM", "Thu 9:30 AM"], "submit": "Start the project", "route": {"field": 2, "replies": {"Civil Engineering": "Your project folder, task list and billing codes are set up, and the permits and sign-offs for Civil Engineering are flagged. Pick a time for the kickoff meeting:", "Environmental Services": "Your project folder, task list and billing codes are set up, and the permits and sign-offs for Environmental Services are flagged. Pick a time for the kickoff meeting:", "Survey & 3D Measurement": "Your project folder, task list and billing codes are set up, and the permits and sign-offs for Survey & 3D Measurement are flagged. Pick a time for the kickoff meeting:", "Landscape Architecture": "Your project folder, task list and billing codes are set up, and the permits and sign-offs for Landscape Architecture are flagged. Pick a time for the kickoff meeting:", "Planning": "Your project folder, task list and billing codes are set up, and the permits and sign-offs for Planning are flagged. Pick a time for the kickoff meeting:"}, "cals": {"Civil Engineering": "Civil Engineering kickoff", "Environmental Services": "Environmental Services kickoff", "Survey & 3D Measurement": "Survey & 3D Measurement kickoff", "Landscape Architecture": "Landscape Architecture kickoff", "Planning": "Planning kickoff"}}};</script>
   <script src="/concepts/dresdnerrobin/gsap.min.js"></script>
   <script src="/concepts/dresdnerrobin/app.js"></script>
   <script src="/concepts/dresdnerrobin/cursor.js" defer></script>

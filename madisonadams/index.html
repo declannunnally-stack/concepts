@@ -21,13 +21,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every buyer and seller gets the next steps right away and the right agent on the phone.</h1>
-      <p class="lede">A visitor says whether they want to buy or sell on one form. The reply with next steps goes out at once, it is routed to the right agent, and reminders continue until someone has made contact.</p>
+      <p class="lede">A visitor picks what they need on one form, from selling and buying to a second opinion or advisory. The reply with next steps goes out at once, it is routed to the right agent, and reminders continue until someone has made contact.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Tell us what you are planning</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">I want to</label><select id="f2"><option selected>Sell my home</option><option>Buy a home</option><option>Sell and buy</option></select></div>
+          <div class="fld wide"><label for="f2">I am interested in</label><select id="f2"><option selected>Sell</option><option>Buy</option><option>Second Opinion Before You List</option><option>Advisory</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my inquiry</button>
       </form>
@@ -75,11 +75,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminders until contacted</b>Follow-up reminders continue until someone has reached the visitor.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Routed to the right agent</b>Buyers and sellers go to the agent who fits.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Routed to the right agent</b>Sellers, buyers and advisory clients go to the agent who fits.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with times to talk, so the caller is not left waiting.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Madison Adams", "replyLine": "Here are your next steps, and the right agent has your inquiry. Pick a time to talk:", "slots": ["Tue 10:00 AM", "Wed 4:30 PM", "Sat 11:00 AM"], "submit": "Send my inquiry", "route": {"field": 2, "replies": {"Sell my home": "Here are your next steps for selling, and the right agent has your inquiry. Pick a time to talk:", "Buy a home": "Here are your next steps for buying, and the right agent has your inquiry. Pick a time to talk:", "Sell and buy": "Here are your next steps for selling and buying, and the right agent has your inquiry. Pick a time to talk:"}, "cals": {"Sell my home": "Selling conversation", "Buy a home": "Buying conversation", "Sell and buy": "Selling and buying conversation"}}};</script>
+  <script>window.DEMO = {"biz": "Madison Adams", "replyLine": "Here are your next steps, and the right agent has your inquiry. Pick a time to talk:", "slots": ["Tue 10:00 AM", "Wed 4:30 PM", "Sat 11:00 AM"], "submit": "Send my inquiry", "route": {"field": 2, "replies": {"Sell": "Here are your next steps for selling, and the right agent has your inquiry. Pick a time to talk:", "Buy": "Here are your next steps for buying, and the right agent has your inquiry. Pick a time to talk:", "Second Opinion Before You List": "Here are your next steps for your second opinion before you list, and the right agent has your inquiry. Pick a time to talk:", "Advisory": "Here are your next steps for advisory, and the right agent has your inquiry. Pick a time to talk:"}, "cals": {"Sell": "Seller strategy consultation", "Buy": "Buyer strategy consultation", "Second Opinion Before You List": "Second opinion consultation", "Advisory": "Advisory consultation"}}};</script>
   <script src="/concepts/madisonadams/gsap.min.js"></script>
   <script src="/concepts/madisonadams/app.js"></script>
   <script src="/concepts/madisonadams/cursor.js" defer></script>

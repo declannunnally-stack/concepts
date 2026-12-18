@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>SterlingRisk Insurance: an automation concept</title>
-  <meta name="description" content="A concept for SterlingRisk Insurance: every certificate or policy-change request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="description" content="A concept for SterlingRisk Insurance: every certificate or coverage request gets an instant reply and a time to pick. Not their official site." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#1a3056" />
   <link rel="icon" href="/concepts/sterlingrisk/favicon.svg" type="image/svg+xml" />
@@ -20,14 +20,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every certificate or policy-change request reaches the right account team, with its turnaround tracked.</h1>
+      <h1>Every certificate request or change in insurance needs reaches your account manager, with its turnaround tracked.</h1>
       <p class="lede">Clients get an answer quickly, and a follow-up goes out on its own if a reply is slow to arrive.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Send a request</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Company</label><input id="f1" type="text" value="Example Corp" /></div>
-          <div class="fld wide"><label for="f2">Request</label><select id="f2"><option selected>Certificate of insurance</option><option>Policy change</option></select></div>
+          <div class="fld wide"><label for="f2">Request</label><select id="f2"><option selected>Certificate of Insurance</option><option>My insurance needs have changed</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -64,7 +64,7 @@
       <article class="card cal" id="cal" aria-label="Calendar booking">
         <div class="calbar">Booked &#10003;</div>
         <p class="when" id="calWhen"></p>
-        <p class="what">Account team call</p>
+        <p class="what">Account manager call</p>
         <p class="who">SterlingRisk Insurance</p>
         <p class="rem">A reminder goes out the day before.</p>
       </article>
@@ -74,12 +74,12 @@
   </main>
 
   <ul class="extras" id="extras">
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Routed to the account team</b>Each request goes to the team that manages that account.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Routed to your account manager</b>Each request goes to the person who manages that account.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Turnaround tracked</b>Every request has a clock, so it is easy to see how it is moving.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Follow-up after two days</b>If nobody has replied in two days, a follow-up goes out automatically.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "SterlingRisk Insurance", "replyLine": "Your request is with the right account team. Pick a time if you would like a call:", "slots": ["Mon 10:00 AM", "Tue 2:30 PM", "Thu 11:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Certificate of insurance": "Your certificate request is with the right account team and its turnaround is tracked. Pick a time if you would like a call:", "Policy change": "Your policy-change request is with the right account team and its turnaround is tracked. Pick a time if you would like a call:"}, "cals": {"Certificate of insurance": "Certificate request call", "Policy change": "Policy change call"}}};</script>
+  <script>window.DEMO = {"biz": "SterlingRisk Insurance", "replyLine": "Your request is with your account manager. Pick a time if you would like a call:", "slots": ["Mon 10:00 AM", "Tue 2:30 PM", "Thu 11:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Certificate of Insurance": "Your certificate request is with your account manager and its turnaround is tracked. Pick a time if you would like a call:", "My insurance needs have changed": "Your request about changed insurance needs is with your account manager and its turnaround is tracked. Pick a time if you would like a call:"}, "cals": {"Certificate of Insurance": "Certificate request call", "My insurance needs have changed": "Coverage change call"}}};</script>
   <script src="/concepts/sterlingrisk/gsap.min.js"></script>
   <script src="/concepts/sterlingrisk/app.js"></script>
   <script src="/concepts/sterlingrisk/cursor.js" defer></script>

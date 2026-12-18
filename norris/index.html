@@ -20,14 +20,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every inquiry reaches the right group and is offered consultation times automatically.</h1>
-      <p class="lede">A short intake sends each inquiry to the right group. Consultation slots go back at once, and a documents list arrives the day before.</p>
+      <h1>Every inquiry reaches the right practice and is offered consultation times automatically.</h1>
+      <p class="lede">A short intake sends each inquiry to the right practice. Consultation slots go back at once, and a documents list arrives the day before.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Request a consultation</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">Area</label><select id="f2"><option selected>Business</option><option>Real estate</option><option>Trusts and estates</option><option>Employment</option><option>Litigation</option></select></div>
+          <div class="fld wide"><label for="f2">Practice area</label><select id="f2"><option selected>Business Law</option><option>Real Estate, Finance, and Land Use</option><option>Estate Planning and Administration</option><option>Labor &amp; Employment</option><option>Litigation</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Request a consultation</button>
       </form>
@@ -75,11 +75,11 @@
 
   <ul class="extras" id="extras">
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder the day before</b>A reminder goes out with a list of documents to bring.</span></li>
-    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Short intake</b>Two quick questions send each inquiry to the right group.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Short intake</b>Two quick questions send each inquiry to the right practice.</span></li>
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with consultation times.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Norris McLaughlin", "replyLine": "Pick a time for a consultation:", "slots": ["Mon 9:00 AM", "Wed 12:30 PM", "Thu 3:30 PM"], "submit": "Request a consultation", "route": {"field": 2, "replies": {"Business": "Your inquiry is with our business group. Pick a time for a consultation:", "Real estate": "Your inquiry is with our real estate group. Pick a time for a consultation:", "Trusts and estates": "Your inquiry is with our trusts and estates group. Pick a time for a consultation:", "Employment": "Your inquiry is with our employment group. Pick a time for a consultation:", "Litigation": "Your inquiry is with our litigation group. Pick a time for a consultation:"}, "cals": {"Business": "Consultation: business group", "Real estate": "Consultation: real estate group", "Trusts and estates": "Consultation: trusts and estates group", "Employment": "Consultation: employment group", "Litigation": "Consultation: litigation group"}}};</script>
+  <script>window.DEMO = {"biz": "Norris McLaughlin", "replyLine": "Pick a time for a consultation:", "slots": ["Mon 9:00 AM", "Wed 12:30 PM", "Thu 3:30 PM"], "submit": "Request a consultation", "route": {"field": 2, "replies": {"Business Law": "Your inquiry is with our Business Law practice. Pick a time for a consultation:", "Real Estate, Finance, and Land Use": "Your inquiry is with our Real Estate, Finance, and Land Use practice. Pick a time for a consultation:", "Estate Planning and Administration": "Your inquiry is with our Estate Planning and Administration practice. Pick a time for a consultation:", "Labor & Employment": "Your inquiry is with our Labor & Employment practice. Pick a time for a consultation:", "Litigation": "Your inquiry is with our Litigation practice. Pick a time for a consultation:"}, "cals": {"Business Law": "Consultation: business law", "Real Estate, Finance, and Land Use": "Consultation: real estate, finance, and land use", "Estate Planning and Administration": "Consultation: estate planning and administration", "Labor & Employment": "Consultation: labor & employment", "Litigation": "Consultation: litigation"}}};</script>
   <script src="/concepts/norris/gsap.min.js"></script>
   <script src="/concepts/norris/app.js"></script>
   <script src="/concepts/norris/cursor.js" defer></script>

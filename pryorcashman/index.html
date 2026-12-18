@@ -27,7 +27,7 @@
         <div class="fields">
           <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Email</label><input id="f1" type="text" value="sam@example.com" /></div>
-          <div class="fld wide"><label for="f2">Event</label><select id="f2"><option selected>Morning briefing</option><option>Evening reception</option><option>Panel discussion</option></select></div>
+          <div class="fld wide"><label for="f2">Event type</label><select id="f2"><option selected>Panel</option><option>Fireside Chat</option><option>Conference</option><option>Webinar</option></select></div>
         </div>
         <button type="submit" class="send" id="send">RSVP</button>
       </form>
@@ -79,7 +79,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Note tagged to the host lawyer</b>Each RSVP is tagged to the host lawyer, so follow-up is easy.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Pryor Cashman", "replyLine": "You are on the list. Pick a time for a quick call with the host lawyer:", "slots": ["Tue 12:00 PM", "Wed 5:30 PM", "Fri 10:00 AM"], "submit": "RSVP", "route": {"field": 2, "replies": {"Morning briefing": "You are on the list for the morning briefing, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:", "Evening reception": "You are on the list for the evening reception, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:", "Panel discussion": "You are on the list for the panel discussion, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:"}, "cals": {"Morning briefing": "Call with the host lawyer", "Evening reception": "Call with the host lawyer", "Panel discussion": "Call with the host lawyer"}}};</script>
+  <script>window.DEMO = {"biz": "Pryor Cashman", "replyLine": "You are on the list. Pick a time for a quick call with the host lawyer:", "slots": ["Tue 12:00 PM", "Wed 5:30 PM", "Fri 10:00 AM"], "submit": "RSVP", "route": {"field": 2, "replies": {"Panel": "You are on the list for the panel, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:", "Fireside Chat": "You are on the list for the fireside chat, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:", "Conference": "You are on the list for the conference, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:", "Webinar": "You are on the list for the webinar, and a reminder will arrive before the day. Pick a time for a quick call with the host lawyer:"}, "cals": {"Panel": "Call with the host lawyer", "Fireside Chat": "Call with the host lawyer", "Conference": "Call with the host lawyer", "Webinar": "Call with the host lawyer"}}};</script>
   <script src="/concepts/pryorcashman/gsap.min.js"></script>
   <script src="/concepts/pryorcashman/app.js"></script>
   <script src="/concepts/pryorcashman/cursor.js" defer></script>

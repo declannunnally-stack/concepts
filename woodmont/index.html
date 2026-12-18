@@ -21,13 +21,13 @@
   <main class="stage">
     <section class="left">
       <h1>Every leasing inquiry gets an instant reply with a tour-booking link, from the right leasing contact.</h1>
-      <p class="lede">Space, move-in date and town go straight to the person who handles that property, with a follow-up if no tour is booked.</p>
+      <p class="lede">Space and town go straight to the person who handles that property, with a follow-up if no tour is booked.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Ask about a space</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Town</label><input id="f1" type="text" value="Fairfield, NJ" /></div>
-          <div class="fld wide"><label for="f2">Space</label><select id="f2"><option selected>Office</option><option>Retail</option><option>Apartment</option></select></div>
+          <div class="fld wide"><label for="f2">Space</label><select id="f2"><option selected>Industrial</option><option>Office / Retail</option><option>Luxury Apartments</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my inquiry</button>
       </form>
@@ -79,7 +79,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>A follow-up after 3 days</b>If no tour is booked in three days, a friendly note goes out.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Woodmont Properties", "replyLine": "Your inquiry is with the right leasing contact. Pick a time for a tour:", "slots": ["Tue 10:00 AM", "Thu 1:30 PM", "Sat 11:00 AM"], "submit": "Send my inquiry", "route": {"field": 2, "replies": {"Office": "Your office inquiry is with the leasing contact for {f1}. Pick a time for a tour:", "Retail": "Your retail inquiry is with the leasing contact for {f1}. Pick a time for a tour:", "Apartment": "Your apartment inquiry is with the leasing contact for {f1}. Pick a time for a tour:"}, "cals": {"Office": "Office tour", "Retail": "Retail tour", "Apartment": "Apartment tour"}}};</script>
+  <script>window.DEMO = {"biz": "Woodmont Properties", "replyLine": "Your inquiry is with the right leasing contact. Pick a time for a tour:", "slots": ["Tue 10:00 AM", "Thu 1:30 PM", "Fri 11:00 AM"], "submit": "Send my inquiry", "route": {"field": 2, "replies": {"Industrial": "Your Industrial inquiry is with the leasing contact for {f1}. Pick a time for a tour:", "Office / Retail": "Your Office / Retail inquiry is with the leasing contact for {f1}. Pick a time for a tour:", "Luxury Apartments": "Your Luxury Apartments inquiry is with the leasing contact for {f1}. Pick a time for a tour:"}, "cals": {"Industrial": "Industrial tour", "Office / Retail": "Office / Retail tour", "Luxury Apartments": "Luxury Apartments tour"}}};</script>
   <script src="/concepts/woodmont/gsap.min.js"></script>
   <script src="/concepts/woodmont/app.js"></script>
   <script src="/concepts/woodmont/cursor.js" defer></script>

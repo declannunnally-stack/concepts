@@ -21,14 +21,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every company or school group that asks to help gets date options right away, and knows what to bring.</h1>
+      <h1>Every company, school or community group that asks to help gets date options right away, and knows what to bring.</h1>
       <p class="lede">A group sends one request. Confirmation and date options arrive at once, a reminder says what to bring, and a thank-you follows with the impact number.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Volunteer as a group</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Contact name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Group</label><input id="f1" type="text" value="Our team" /></div>
-          <div class="fld wide"><label for="f2">We are a</label><select id="f2"><option selected>Company team</option><option>School group</option><option>Community group</option></select></div>
+          <div class="fld wide"><label for="f2">Interested in</label><select id="f2"><option selected>Corporate Engagement</option><option>Youth &amp; Student Engagement</option><option>Community Service</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -80,7 +80,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Thank-you with the impact number</b>After the day, the group sees what it made possible.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Feeding Westchester", "replyLine": "Your request is in, with date options below. Pick a day:", "slots": ["Tue 9:00 AM", "Thu 1:00 PM", "Sat 10:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Company team": "Your company team request is in, with date options below. Pick a day:", "School group": "Your school group request is in, with date options below. Pick a day:", "Community group": "Your community group request is in, with date options below. Pick a day:"}, "cals": {"Company team": "Company volunteer day", "School group": "School group volunteer day", "Community group": "Community group volunteer day"}}};</script>
+  <script>window.DEMO = {"biz": "Feeding Westchester", "replyLine": "Your request is in, with date options below. Pick a day:", "slots": ["Tue 9:00 AM", "Thu 1:00 PM", "Sat 10:00 AM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Corporate Engagement": "Your corporate engagement request is in, with date options below. Pick a day:", "Youth & Student Engagement": "Your youth and student engagement request is in, with date options below. Pick a day:", "Community Service": "Your community service request is in, with date options below. Pick a day:"}, "cals": {"Corporate Engagement": "Corporate volunteer day", "Youth & Student Engagement": "Student volunteer day", "Community Service": "Community service day"}}};</script>
   <script src="/concepts/feedingwestchester/gsap.min.js"></script>
   <script src="/concepts/feedingwestchester/app.js"></script>
   <script src="/concepts/feedingwestchester/cursor.js" defer></script>

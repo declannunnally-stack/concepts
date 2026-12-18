@@ -20,14 +20,14 @@
 
   <main class="stage">
     <section class="left">
-      <h1>Every trustee, attorney and business client gets a clear request list, and records are ticked off as they arrive.</h1>
+      <h1>Every attorney, business owner and bank gets a clear request list, and records are ticked off as they arrive.</h1>
       <p class="lede">A reminder goes out before each filing or report deadline, and engagement letters are tracked from send to signature.</p>
       <form id="req" class="form" autocomplete="off" novalidate>
         <h2>Request a list</h2>
         <div class="fields">
           <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
           <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
-          <div class="fld wide"><label for="f2">I am a</label><select id="f2"><option selected>Trustee</option><option>Attorney</option><option>Business client</option></select></div>
+          <div class="fld wide"><label for="f2">I am</label><select id="f2"><option selected>Attorney</option><option>Business owner</option><option>Bank</option></select></div>
         </div>
         <button type="submit" class="send" id="send">Send my request</button>
       </form>
@@ -64,7 +64,7 @@
       <article class="card cal" id="cal" aria-label="Calendar booking">
         <div class="calbar">Booked &#10003;</div>
         <p class="when" id="calWhen"></p>
-        <p class="what">Intro call</p>
+        <p class="what">Consultation</p>
         <p class="who">Bederson</p>
         <p class="rem">A reminder goes out the day before.</p>
       </article>
@@ -79,7 +79,7 @@
     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Engagement letters tracked</b>Letters are sent and followed until they are signed.</span></li>
   </ul>
 
-  <script>window.DEMO = {"biz": "Bederson", "replyLine": "Your request list is on its way, and records are ticked off as they arrive. Pick a time for an intro call:", "slots": ["Mon 11:00 AM", "Wed 9:30 AM", "Fri 2:30 PM"], "submit": "Send my request", "route": {"field": 2, "replies": {"Trustee": "Your request list for trustees is on its way, and records are ticked off as they arrive. Pick a time for an intro call:", "Attorney": "Your request list for attorneys is on its way, and records are ticked off as they arrive. Pick a time for an intro call:", "Business client": "Your request list for business clients is on its way, and records are ticked off as they arrive. Pick a time for an intro call:"}, "cals": {"Trustee": "Intro call for trustees", "Attorney": "Intro call for attorneys", "Business client": "Intro call for business clients"}}};</script>
+  <script>window.DEMO = {"biz": "Bederson", "replyLine": "Your request list is on its way, and records are ticked off as they arrive. Pick a time for a consultation:", "slots": ["Mon 11:00 AM", "Wed 9:30 AM", "Fri 2:30 PM"], "submit": "Send my request"};</script>
   <script src="/concepts/bederson/gsap.min.js"></script>
   <script src="/concepts/bederson/app.js"></script>
   <script src="/concepts/bederson/cursor.js" defer></script>
