@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>American Repertory Ballet: an automation concept</title>
+  <meta name="description" content="A concept for American Repertory Ballet: every class registration gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b2f5e" />
+  <link rel="icon" href="/concepts/arballet/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/arballet/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/arballet/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/arballet/styles.css" />
+</head>
+<body data-biz="American Repertory Ballet">
+  <p class="concept">A concept for American Repertory Ballet, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">American Repertory Ballet</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20American%20Repertory%20Ballet">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every class registration gets the schedule, the dress code and a first-class reminder.</h1>
+      <p class="lede">Parents and adult dancers sign up for classes and auditions. Each one gets an instant confirmation, and a nudge when it is time to re-enroll.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Register for a class</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Interested in</label><select id="f2"><option selected>Children's ballet</option><option>Teen and pre-professional</option><option>Adult open classes</option><option>Summer program</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Register</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">A</span><div><p class="bn"><b>American Repertory Ballet</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">A</span><b>American Repertory Ballet</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> American Repertory Ballet</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">First class</p>
+        <p class="who">American Repertory Ballet</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Waitlist note</b>When a level fills, families hear back the moment a spot opens.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Reminder before class</b>A note before the first class or audition.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Re-enrollment nudge</b>At the end of each term, a friendly note about the next one.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "American Repertory Ballet", "replyLine": "Here is the schedule and dress code. Pick a first class or audition:", "slots": ["Tue 4:30 PM", "Thu 5:00 PM", "Sat 10:00 AM"], "submit": "Register", "route": {"field": 2, "replies": {"Children's ballet": "Here is the schedule and dress code for children's ballet. Pick a first class:", "Teen and pre-professional": "Here is the audition schedule and dress code. Pick an audition time:", "Adult open classes": "Here is the adult class schedule. Pick a first class:", "Summer program": "Here are the summer program dates and dress code. Pick a placement class:"}, "cals": {"Children's ballet": "First class", "Teen and pre-professional": "Audition", "Adult open classes": "Adult class", "Summer program": "Placement class"}}};</script>
+  <script src="/concepts/arballet/gsap.min.js"></script>
+  <script src="/concepts/arballet/app.js"></script>
+  <script src="/concepts/arballet/cursor.js" defer></script>
+</body>
+</html>

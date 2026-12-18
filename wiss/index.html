@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Wiss &amp; Company: an automation concept</title>
+  <meta name="description" content="A concept for Wiss &amp; Company: every new engagement gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#101820" />
+  <link rel="icon" href="/concepts/wiss/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/wiss/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/wiss/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/wiss/styles.css" />
+</head>
+<body data-biz="Wiss &amp; Company">
+  <p class="concept">A concept for Wiss &amp; Company, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Wiss &amp; Company</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Wiss%20%26%20Company">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every new engagement starts with a clear document checklist, and gentle reminders until it is complete.</h1>
+      <p class="lede">A client picks the service on one form. The checklist goes back at once, reminders follow on day 3, 7 and 14, and the staff owner is alerted if anything is still missing.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Start your engagement</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Email</label><input id="f1" type="text" value="sam@example.com" /></div>
+          <div class="fld wide"><label for="f2">Service</label><select id="f2"><option selected>Individual tax return</option><option>Business tax return</option><option>Audit or review</option><option>Bookkeeping</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Start my engagement</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">W</span><div><p class="bn"><b>Wiss &amp; Company</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">W</span><b>Wiss &amp; Company</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Wiss &amp; Company</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Kickoff call</p>
+        <p class="who">Wiss &amp; Company</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminders at day 3, 7 and 14</b>Clients get a gentle note until every document is in.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Document checklist</b>Each client gets the list for their service the day the engagement begins.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Staff owner alerted</b>If documents are still missing, the person who owns the file is told.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Wiss & Company", "replyLine": "Your document checklist is on its way. Pick a time for a short kickoff call:", "slots": ["Mon 10:00 AM", "Wed 2:00 PM", "Fri 9:30 AM"], "submit": "Start my engagement", "route": {"field": 2, "replies": {"Individual tax return": "Your document checklist for your individual tax return is on its way. Pick a time for a short kickoff call:", "Business tax return": "Your document checklist for your business tax return is on its way. Pick a time for a short kickoff call:", "Audit or review": "Your document checklist for your audit or review is on its way. Pick a time for a short kickoff call:", "Bookkeeping": "Your document checklist for bookkeeping is on its way. Pick a time for a short kickoff call:"}, "cals": {"Individual tax return": "Kickoff call: individual tax return", "Business tax return": "Kickoff call: business tax return", "Audit or review": "Kickoff call: audit or review", "Bookkeeping": "Kickoff call: bookkeeping"}}};</script>
+  <script src="/concepts/wiss/gsap.min.js"></script>
+  <script src="/concepts/wiss/app.js"></script>
+  <script src="/concepts/wiss/cursor.js" defer></script>
+</body>
+</html>

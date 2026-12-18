@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hartmann Doherty Rosa Berman &amp; Bulbulia: an automation concept</title>
+  <meta name="description" content="A concept for Hartmann Doherty Rosa Berman &amp; Bulbulia: every new inquiry gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#1e355e" />
+  <link rel="icon" href="/concepts/hdrbb/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/hdrbb/fonts/libre-baskerville.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/hdrbb/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/hdrbb/styles.css" />
+</head>
+<body data-biz="Hartmann Doherty Rosa Berman &amp; Bulbulia">
+  <p class="concept">A concept for Hartmann Doherty Rosa Berman &amp; Bulbulia, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">HDRB&amp;B</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Hartmann%20Doherty%20Rosa%20Berman%20%26%20Bulbulia">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every new inquiry gets a reply with the right three questions, and the right team picks it up the same day.</h1>
+      <p class="lede">A new inquiry picks a practice group on one form. The reply goes out at once with three short questions for that group, the practice group's assistant takes it, and a nudge goes out after 24 hours without a reply.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Tell us how we can help</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Full name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Practice group</label><select id="f2"><option selected>Litigation</option><option>Real estate</option><option>Business and corporate</option><option>Trusts and estates</option><option>Family law</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Send my inquiry</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">H</span><div><p class="bn"><b>Hartmann Doherty Rosa Berman &amp; Bulbulia</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">H</span><b>Hartmann Doherty Rosa Berman &amp; Bulbulia</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Hartmann Doherty Rosa Berman &amp; Bulbulia</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Team call</p>
+        <p class="who">Hartmann Doherty Rosa Berman &amp; Bulbulia</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Nudge after 24 hours</b>If there is no reply in a day, a nudge goes out.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Routed to the group's assistant</b>The assistant for that practice group takes it from here.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Missed call, text back</b>A missed call gets a text with times to talk, so the caller is not left waiting.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Hartmann Doherty Rosa Berman & Bulbulia", "replyLine": "Three short questions are on their way, and the practice group's assistant has your inquiry. Pick a time to talk with the team:", "slots": ["Tue 10:00 AM", "Wed 2:00 PM", "Fri 11:00 AM"], "submit": "Send my inquiry", "route": {"field": 2, "replies": {"Litigation": "Three short questions are on their way, and the litigation group's assistant has your inquiry. Pick a time to talk with the team:", "Real estate": "Three short questions are on their way, and the real estate group's assistant has your inquiry. Pick a time to talk with the team:", "Business and corporate": "Three short questions are on their way, and the business and corporate group's assistant has your inquiry. Pick a time to talk with the team:", "Trusts and estates": "Three short questions are on their way, and the trusts and estates group's assistant has your inquiry. Pick a time to talk with the team:", "Family law": "Three short questions are on their way, and the family law group's assistant has your inquiry. Pick a time to talk with the team:"}, "cals": {"Litigation": "Litigation team call", "Real estate": "Real estate team call", "Business and corporate": "Business and corporate team call", "Trusts and estates": "Trusts and estates team call", "Family law": "Family law team call"}}};</script>
+  <script src="/concepts/hdrbb/gsap.min.js"></script>
+  <script src="/concepts/hdrbb/app.js"></script>
+  <script src="/concepts/hdrbb/cursor.js" defer></script>
+</body>
+</html>

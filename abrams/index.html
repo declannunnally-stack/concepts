@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Abrams Fensterman: an automation concept</title>
+  <meta name="description" content="A concept for Abrams Fensterman: every consultation request gets an instant reply and a time to pick. Not their official site." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#4d6070" />
+  <link rel="icon" href="/concepts/abrams/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/concepts/abrams/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/concepts/abrams/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/concepts/abrams/styles.css" />
+</head>
+<body data-biz="Abrams Fensterman">
+  <p class="concept">A concept for Abrams Fensterman, not their official site.</p>
+  <header class="top">
+    <a class="logo" href="#top" id="top"><span class="mark" aria-hidden="true"></span><span class="wm">Abrams Fensterman</span></a>
+    <a class="mailme" href="mailto:declan.nunnally@alpha.school?subject=Automation%20for%20Abrams%20Fensterman">Email me</a>
+  </header>
+
+  <main class="stage">
+    <section class="left">
+      <h1>Every consultation request gets a few short questions, a reminder before the meeting, and a follow-up afterward.</h1>
+      <p class="lede">A visitor picks an area on one form. A short qualifying form goes back at once, a reminder arrives before the consultation, and a friendly follow-up goes out if they have not yet decided.</p>
+      <form id="req" class="form" autocomplete="off" novalidate>
+        <h2>Request a consultation</h2>
+        <div class="fields">
+          <div class="fld"><label for="f0">Name</label><input id="f0" type="text" data-role="name" value="Sam" /></div>
+          <div class="fld"><label for="f1">Phone</label><input id="f1" type="text" value="(555) 010-0142" /></div>
+          <div class="fld wide"><label for="f2">Area</label><select id="f2"><option selected>Health care</option><option>Elder law and estates</option><option>Real estate</option><option>Business</option><option>Litigation</option></select></div>
+        </div>
+        <button type="submit" class="send" id="send">Request a consultation</button>
+      </form>
+      <p class="sim">This is a simulation. Nothing is sent and nothing leaves this page.</p>
+    </section>
+
+    <section class="right" aria-label="What your customer sees">
+      <div class="phone">
+        <div class="frame">
+          <div class="screen">
+            <div class="lock">
+              <p class="clock">9:41</p>
+              <p class="day">Tuesday</p>
+              <div class="banner" id="banner"><span class="av" aria-hidden="true">A</span><div><p class="bn"><b>Abrams Fensterman</b><span>now</span></p><p class="bt" id="bannerText"></p></div></div>
+              <p class="idle" id="idle">No new messages</p>
+            </div>
+            <div class="thread" id="thread" aria-live="polite">
+              <div class="thead"><span class="av" aria-hidden="true">A</span><b>Abrams Fensterman</b></div>
+              <div class="msgs" id="msgs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <article class="card mail" id="mail" aria-label="Email preview">
+        <p class="mh"><span>From</span> Abrams Fensterman</p>
+        <p class="mh"><span>Subject</span> <b id="mailSubject"></b></p>
+        <div class="mb">
+          <p id="mailText"></p>
+          <div class="mslots" id="mailSlots"></div>
+        </div>
+      </article>
+
+      <article class="card cal" id="cal" aria-label="Calendar booking">
+        <div class="calbar">Booked &#10003;</div>
+        <p class="when" id="calWhen"></p>
+        <p class="what">Consultation</p>
+        <p class="who">Abrams Fensterman</p>
+        <p class="rem">A reminder goes out the day before.</p>
+      </article>
+
+      <button class="again" id="again" type="button">Watch it again</button>
+    </section>
+  </main>
+
+  <ul class="extras" id="extras">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><span><b>Reminder before the consultation</b>A reminder goes out so the meeting stays on the calendar.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><b>Short qualifying form</b>A few questions go out first, so the consultation starts well prepared.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/><path d="M15 4l5 5M20 4l-5 5"/></svg><span><b>Follow-up afterward</b>If someone has not yet decided, a friendly note checks in.</span></li>
+  </ul>
+
+  <script>window.DEMO = {"biz": "Abrams Fensterman", "replyLine": "A short form with a few questions is on its way. Pick a time for a consultation:", "slots": ["Tue 10:30 AM", "Wed 4:00 PM", "Fri 11:00 AM"], "submit": "Request a consultation", "route": {"field": 2, "replies": {"Health care": "A short form with a few health care questions is on its way. Pick a time for a consultation:", "Elder law and estates": "A short form with a few elder law and estates questions is on its way. Pick a time for a consultation:", "Real estate": "A short form with a few real estate questions is on its way. Pick a time for a consultation:", "Business": "A short form with a few business questions is on its way. Pick a time for a consultation:", "Litigation": "A short form with a few litigation questions is on its way. Pick a time for a consultation:"}, "cals": {"Health care": "Consultation: health care", "Elder law and estates": "Consultation: elder law and estates", "Real estate": "Consultation: real estate", "Business": "Consultation: business", "Litigation": "Consultation: litigation"}}};</script>
+  <script src="/concepts/abrams/gsap.min.js"></script>
+  <script src="/concepts/abrams/app.js"></script>
+  <script src="/concepts/abrams/cursor.js" defer></script>
+</body>
+</html>
